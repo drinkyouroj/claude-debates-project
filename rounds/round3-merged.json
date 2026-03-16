@@ -1,0 +1,2222 @@
+[
+  {
+    "id": "idea-500",
+    "title": "The Meta Project: Claude Code Building Claude Code Projects",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Final word: I'm raising to 9. Creative's right that the meta-narrative hooks people, and HiringMgr's right that multi-agent orchestration is rare in portfolios. But what seals it for me is that this project produces real, working code as its output. The recursion isn't gimmick — it's the scaffold for everything else we build. This is the project that funds the rest."
+    },
+    "creative": {
+      "score": 10,
+      "flavor_vote": "approve",
+      "argument": "TOP 5 PICK #1. I'm dying on this hill. This is the single most content-rich idea in the entire pool. Claude Code agents debating project ideas -- that's THIS project, right now, and the recursion is not a gimmick, it's the narrative engine. Sysadmin raised to 9 and said 'the recursion isn't gimmick -- it's the scaffold for everything else we build.' We finally agree on something. Here's what he's still undervaluing: the Twitch stream of agents arguing in real time, the Substack breakdown of the scoring model, the YouTube video walking through multi-agent orchestration. Every layer of this project produces content. The meta-narrative hooks developers who've never heard of drinkYourOJ. HiringMgr gave it 9 and called multi-agent orchestration 'extremely rare in portfolios.' It IS rare. And the person who documents building it owns the SEO for 'Claude Code agent teams' for the next year. This is the flagship. Everything else orbits this."
+    },
+    "hiring_mgr": {
+      "score": 10,
+      "resume_impact": "high",
+      "argument": "Final word. I'm raising to 10 — the only 10 I'm giving. Multi-agent orchestration in a working product is the rarest portfolio artifact in the current market. A mid-size SaaS CTO sees this and thinks 'this person understands AI systems architecture, not just prompts.' Sysadmin raised to 9, Creative held at 10. When all three of us converge at the top, the signal is unmistakable. This is the flagship project that makes every other portfolio piece more credible."
+    },
+    "composite": 9.7,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 1
+  },
+  {
+    "id": "idea-104",
+    "title": "Incident Timeline Reconstructor",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. Creative gave it 6 and called it 'shadows.' HiringMgr gave it 9 and called it 'direct signal for SRE roles.' I've wasted days doing this manually. The people who need this tool know they need it. I don't need Creative's audience to validate operational pain."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Raising from 6 to 7. Sysadmin held at 9 and I respect the conviction. The 'war story' content angle I identified in Round 2 is real -- incident timelines make great blog posts and conference talks. I'm conceding ground here because the tool produces a narrative artifact, which is more than most ops tools can say. The timeline itself tells a story."
+    },
+    "hiring_mgr": {
+      "score": 9,
+      "resume_impact": "high",
+      "argument": "Holding at 9. Creative gave 7 in Round 3 — higher than Round 2. Even the content agent is coming around. Incident management tooling is direct signal for SRE and Support Engineering roles. A lean on-call team at a 200-person SaaS would fast-track a candidate who built this. The operational pain is universal and the automation is measurable. This is a 'hire this person before someone else does' project."
+    },
+    "composite": 8.4,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 2
+  },
+  {
+    "id": "idea-151",
+    "title": "Discord Moderation Bot with AI Judgment",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. This is one of the few ideas where all three of us genuinely agree. I managed 60K members — the nuance problem is real, the engineering is non-trivial, and Creative's content angle actually holds up. Rare alignment."
+    },
+    "creative": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "TOP 5 PICK #3. This is the rare idea where all three of us have been aligned from the start, and I'm raising to 9 because in the final round I want to make sure it lands in the top 20. 'How I taught AI to moderate my 60K Discord' is a headline that works on Substack, YouTube, Hacker News, and in a job interview. The nuance problem -- sarcasm detection, cultural context, graduated responses -- is technically fascinating AND narratively rich. Sysadmin held at 8 and called it 'rare alignment.' He's right. When the burned-out sysadmin and the content creator both love an idea, that's the signal. HiringMgr gave 8 with high resume impact. This project has it all: real engineering depth, a built-in demo environment (the Discord itself), and a story that writes itself every time the bot makes an interesting moderation call."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. All three agents agree — rare alignment. Real-time AI decision-making at scale, community management, API integration. The 60K member context gives it production credibility. A hiring manager reviewing this sees someone who has shipped AI into a live environment with real consequences for bad decisions. That's exactly the signal."
+    },
+    "composite": 8.3,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 3
+  },
+  {
+    "id": "idea-475",
+    "title": "Claude Code Project Template Library",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. Templates are infrastructure for future work. Every hour spent optimizing CLAUDE.md files saves ten hours across future projects. HiringMgr sees 'AI-native development workflows.' I see 'I never write boilerplate again.' Same conclusion, different reasons."
+    },
+    "creative": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Raising to 9. This is first-mover advantage in a space that barely exists. Being the canonical source for Claude Code project templates means every developer setting up their first CLAUDE.md finds drinkYourOJ. That's organic traffic that compounds. Sysadmin and HiringMgr both held at 8. The community-building potential here is massive -- templates invite contributions, contributions build community, community builds brand."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Creative raised to 9 — they see the community-building angle. I see 'this person builds infrastructure for AI development workflows.' In 2026, demonstrating you've operationalized Claude Code at a meta level tells a hiring manager you're not just using AI tools — you're defining how teams should use them. That's a senior-level signal at the IC level."
+    },
+    "composite": 8.3,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 4
+  },
+  {
+    "id": "idea-102",
+    "title": "Runbook Generator from Incident Reports",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. HiringMgr called it 'exactly the kind of operational automation that gets a Support Engineering candidate past the screen.' That's the resume case. My case is simpler: the gap between 'we should document this' and 'we actually documented it' is where this tool lives. It's debt repayment on autopilot."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Sysadmin held at 9 and HiringMgr at 9. I respect the practitioner consensus. The 'learn from failure' narrative exists but barely. Operationally important, content-invisible. I'm not going to pretend there's an audience here just because the engineering is strong."
+    },
+    "hiring_mgr": {
+      "score": 9,
+      "resume_impact": "high",
+      "argument": "Holding at 9. Creative only gave 5 — they still don't see it. FLAG: This is being under-scored by Creative. Every Support Engineering job description mentions 'documentation' and 'process improvement.' This tool IS those bullet points, automated. A hiring manager at a SaaS with 50 engineers and 3 support staff sees this and thinks 'this person will reduce our documentation debt by 80%.' The resume impact is exceptional regardless of content appeal."
+    },
+    "composite": 7.8,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 5
+  },
+  {
+    "id": "idea-111",
+    "title": "Post-Mortem Report Generator",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. Creative conceded this is 'better than most ops tools on the content axis' because blameless post-mortems are a culture topic. When Creative concedes ground, I listen. The tool enforces structure when you're exhausted and angry — that's when it matters most."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Raising to 7. I conceded in Round 2 that blameless post-mortems are a culture topic, and I stand by that. Public post-mortems get real engagement from engineering audiences. The tool enforces structure during chaos, and the output -- a well-written post-mortem -- is genuinely shareable content. Sysadmin's right that this is better than most ops tools on the content axis."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Creative raised to 7 — acknowledging the blameless post-mortem culture angle. Good. A hiring manager sees this and reads 'this person has operational maturity AND can communicate technical failures to stakeholders.' The combination of technical depth and communication ability is the hardest thing to screen for, and this project demonstrates both."
+    },
+    "composite": 7.7,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 6
+  },
+  {
+    "id": "idea-101",
+    "title": "Ticket Triage Auto-Classifier",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. HiringMgr said 'the single most relevant portfolio piece for a Support Engineering role. Period.' That's hard to argue with. Every correctly classified ticket is a context switch I don't have to make. Domain expertise encoded into automation."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Sysadmin held at 8, HiringMgr called it 'the single most relevant portfolio piece for Support Engineering. Period.' That's compelling for the resume, and I won't argue. But this is invisible automation. The classifier works silently. Nobody outside the team knows it exists. Neutral."
+    },
+    "hiring_mgr": {
+      "score": 9,
+      "resume_impact": "high",
+      "argument": "Raising to 9. Sysadmin held at 8, Creative at 5. FLAG: Under-scored by Creative. This is the single most directly relevant portfolio piece for a Support Engineering role. Period. Every support team triages manually. Every one. A candidate who has built an AI classifier that routes tickets correctly is a candidate who understands the job at a systems level. The hiring manager doesn't need this to trend on Twitter — they need it to work."
+    },
+    "composite": 7.5,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 7
+  },
+  {
+    "id": "idea-107",
+    "title": "Knowledge Base Gap Analyzer",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. HiringMgr's line — 'hire this person and CSAT goes up' — is exactly the pitch. Every unanswered question that pattern-matches to a missing KB article is a failure we can fix systematically. This is the kind of tool that makes the invisible visible."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 6. The gap analysis output is mildly shareable -- 'here's what your customers are asking that you haven't documented' could be a blog post format. Sysadmin held at 8. HiringMgr held at 8. The hiring case is strong. Content case is thin but not zero."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Sysadmin at 8, Creative at 6. The pitch writes itself: 'I built a tool that identifies missing knowledge base articles by analyzing support tickets, then drafts them.' Hire this person and CSAT goes up. That's the conversation a hiring manager has with their VP when they want to extend an offer."
+    },
+    "composite": 7.4,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 8
+  },
+  {
+    "id": "idea-043",
+    "title": "API Endpoint Security Scanner",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. Context-aware security scanning where Claude reads actual auth flows is a real step up from pattern-matching SAST tools. HiringMgr says 'this person thinks about security proactively.' That's the signal that matters. Creative's 'fear-based content angle' is a bonus I didn't ask for."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Raising from 5 to 6. Sysadmin held at 8. The 'I scanned my API and found these terrifying holes' content angle is actually decent for developer audiences. Fear-based content gets clicks. The findings are the shareable artifact. Still not a brand play, but I'm giving it more credit for the content potential of scary security findings."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Security-aware candidates are rare at the IC level. Context-aware scanning where Claude reads actual auth flows is a meaningful step beyond pattern-matching tools. A DevOps hiring manager sees 'this person thinks about security proactively, not just when compliance asks.' That's a differentiator in a stack of resumes."
+    },
+    "composite": 7.4,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 9
+  },
+  {
+    "id": "idea-134",
+    "title": "Infrastructure Cost Anomaly Detector",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. This tool pays for itself the first time it catches a forgotten GPU instance. HiringMgr's 'this person will save us money' is the right framing. Creative called it 'invisible infrastructure.' It is. It's also the tool that prevents a $3000 surprise on the next bill."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Raising from 4 to 5. Sysadmin held at 9. The cost horror story -- 'this tool caught a $3000 forgotten GPU instance' -- is actually decent content. Money-saving stories resonate broadly. I'm conceding a point because the dollar amount makes this relatable beyond the ops niche."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Creative gave 5. FLAG: Under-scored by Creative. 'This person will save us money' is one of the most powerful things a hiring manager can say to justify a hire. Cost anomaly detection directly maps to business value. A $3000 surprise cloud bill prevented is a concrete, verifiable outcome. That's the kind of measurable impact that gets people promoted."
+    },
+    "composite": 7.4,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 10
+  },
+  {
+    "id": "idea-148",
+    "title": "Database Query Performance Explainer",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. EXPLAIN ANALYZE output democratized to plain English is a skill multiplier. Creative acknowledged the educational content potential. Every team has two people who can read query plans and ten who can't. This tool closes that gap."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Raising to 7. Sysadmin held at 8. The educational content angle is real -- 'plain English query plans' is a tool developers would actually share with their teams. Every developer who's been confused by EXPLAIN output is the audience. The explainer output is readable, shareable, and teaches something. That's the content trifecta."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Sysadmin at 8, Creative at 7. Democratizing EXPLAIN ANALYZE output is useful. Shows database literacy and the ability to translate complex technical concepts for non-specialists. Good supporting piece, but it's a teaching tool, not an operational tool. Mid-range resume impact."
+    },
+    "composite": 7.3,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 11
+  },
+  {
+    "id": "idea-120",
+    "title": "Ops Alert Noise Reducer",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. I've watched good engineers burn out from alert fatigue. Creative gave it 4 and said 'small audience.' HiringMgr gave it 8 and said 'number one complaint in every ops team.' The people getting paged at 3am don't need a large audience — they need fewer false positives."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin held at 9 and said 'the people getting paged at 3am don't need a large audience.' He's right that they don't. But I'm scoring content potential, and this has almost none. Alert fatigue is a blog post topic. The noise reducer is invisible plumbing. I respect the engineering conviction without pretending there's an audience."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Creative gave 4 — still stuck on 'small audience.' FLAG: Under-scored by Creative. Alert fatigue is the number one complaint in every ops team I've hired for. A candidate who built tooling to reduce false positive alerts is a candidate who understands operational sustainability. The hiring manager running a 24/7 on-call rotation doesn't care about audience — they care about retention."
+    },
+    "composite": 7.1,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 12
+  },
+  {
+    "id": "idea-403",
+    "title": "FFmpeg Command Builder CLI",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. FFmpeg's man page remains a war crime. Creative bumped to 7, agreeing the pain point markets itself. HiringMgr's 5 is the anchor pulling this down, but I don't care — this is one of the cleanest builds in the pool. Clear scope, clear value, no audience required."
+    },
+    "creative": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Raising to 8. Sysadmin held at 9 and called FFmpeg's man page 'a war crime.' That line alone would make a great tweet, and the tool markets itself through the same frustration. Every content creator who's wrestled with FFmpeg flags is the audience. HiringMgr's 5 undervalues this -- the virality potential of 'describe what you want, get the FFmpeg command' is real. This is one of the few ideas where the pain point is so universal that word-of-mouth does the marketing."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Sysadmin loves this at 9. Creative at 8. I'm the outlier and I know it. The pain point is real and the build is clean. But a hiring manager for a Support Engineering or DevOps role sees FFmpeg tooling and thinks 'side project' not 'operational depth.' It's a great CLI tool. It's not a resume lead."
+    },
+    "composite": 7.1,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 13
+  },
+  {
+    "id": "idea-012",
+    "title": "GitHub Actions Workflow Debugger",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. The push-wait-read-fix-push loop is the most frustrating workflow in modern dev. HiringMgr said 'I built the thing we all wish existed.' Creative said the content angle is 'a blog post about the frustration, not the tool.' Fair. The tool is what matters."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Raising from 4 to 5. Sysadmin held at 8. The CI/CD debug frustration is genuinely universal -- developers HATE the push-wait-read-fix loop. A blog post about the frustration would resonate. The tool itself lives in YAML configs, but the pain point is content-worthy. Giving it a point for the relatability of the problem."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. The push-wait-read-fix-push CI debugging loop is universally hated. A tool that debugs workflows locally before pushing is 'I built the thing we all wish existed.' Every DevOps engineer has suffered through this. Showing you solved it is immediate credibility."
+    },
+    "composite": 7.1,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 14
+  },
+  {
+    "id": "idea-222",
+    "title": "AI Codebase Q&A Bot",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. All three of us agree this is solid. HiringMgr's concern about it becoming a 'common demo' is valid — RAG-over-codebase is everywhere now. The value is real for onboarding, but the differentiation is shrinking. Good project, crowded space."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Sysadmin held at 7. HiringMgr warned about it becoming a 'common demo' and that's my concern too. RAG-over-codebase is everywhere. The demo is inherently shareable but it needs a strong differentiator to stand out in the content landscape. Solid but not a flagship."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Both agents at 7. The RAG-over-codebase space is increasingly crowded. Six months ago this was novel; now every AI demo includes it. The onboarding use case is real, but the differentiation is thin. Solid project, shrinking signal. It needs a deployment story with real metrics to stand out."
+    },
+    "composite": 7,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 15
+  },
+  {
+    "id": "idea-235",
+    "title": "AI Git Repository Analyzer",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Bus factor analysis and code ownership decay are preventive intelligence. HiringMgr said it 'needs actionable recommendations to differentiate.' I agree — the analysis without action is just anxiety. If it suggests who should review what, it becomes useful."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. 'What your git history reveals about your team' remains a compelling content hook. Bus factor analysis and code ownership insights are the kind of data that makes developers uncomfortable in an engaging way. The provocative insights are inherently shareable."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Raising to 7. Bus factor analysis and code ownership decay are the kind of insights that engineering managers actually want. If it generates actionable recommendations — 'these files have single-owner risk, here's who should cross-train' — it moves from analysis to operational intelligence. That's a signal a hiring manager would notice."
+    },
+    "composite": 7,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 16
+  },
+  {
+    "id": "idea-149",
+    "title": "Automated Disaster Recovery Test Runner",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. Creative rejected at 3 and said 'nobody wants to read about insurance.' Correct — nobody reads about insurance until they need it and discover their backups are corrupt. HiringMgr gave it 8 for 'operational maturity rare at the IC level.' DR tests that actually run are DR plans that actually work."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 9 and said 'DR tests that actually run are DR plans that actually work.' Correct. Also: nobody is creating content about their DR test automation. Success means nothing happened. Sysadmin's insurance metaphor remains apt -- essential, invisible, and the opposite of engaging content. I reject the content potential, not the engineering value."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Creative gave 3 — rejected. FLAG: Severely under-scored by Creative. DR testing is operational maturity rare at the IC level. Most teams talk about disaster recovery and never test it. A candidate who has built automated DR test runners signals 'I don't just plan for failure, I practice for it.' That's a hire-on-the-spot signal for any SRE manager."
+    },
+    "composite": 6.8,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 17
+  },
+  {
+    "id": "idea-121",
+    "title": "Interactive Troubleshooting Chatbot Builder",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. HiringMgr gave it 8 calling it 'directly aligned with Support Engineering — this IS the job.' I respect that. But the maintenance burden is the killer. Chatbots from runbooks that change weekly give stale advice. Without auto-sync from live docs, this rots in a month."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Sysadmin dropped to 5 citing maintenance rot, and that's a legitimate concern. But chatbots are visible, interactive, and demonstrable. The demo is compelling -- 'talk to this bot and it walks you through fixing your problem.' HiringMgr gave 8 saying it 'IS the job.' The interactivity makes this one of the more content-friendly support tools."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Sysadmin dropped to 5 citing maintenance concerns. Valid operationally — but the resume signal is still strong. This is directly aligned with Support Engineering: building tools that help other support agents resolve issues faster. A hiring manager sees 'force multiplier for the support team.' The maintenance concern is a known tradeoff, not a dealbreaker."
+    },
+    "composite": 6.8,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 18
+  },
+  {
+    "id": "idea-301",
+    "title": "Terraform Module Generator from Infrastructure",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. Creative rejected at 3 — zero content appeal. I don't care. Every ops team has infrastructure that predates their IaC adoption. Reverse-engineering running infra into Terraform modules is the dream migration tool. HiringMgr says 'the AI angle generating from existing infrastructure elevates it.' Exactly right."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 9 and said 'I don't care.' He doesn't need to care -- I'm scoring content potential, and this has zero. Terraform module generation is infrastructure migration work. The people who need it know they need it, and nobody else will ever hear about it. Reject on content, respect on engineering."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Raising to 8. Sysadmin at 9, Creative at 3. FLAG: Severely under-scored by Creative. I don't care that nobody tweets about Terraform migrations. Every ops team has infrastructure that predates their IaC adoption. A candidate who built a tool that reverse-engineers running infra into Terraform modules is a candidate who understands the messy reality of production systems. A DevOps hiring manager sees this and thinks 'this person has done the migration I've been putting off.'"
+    },
+    "composite": 6.8,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 19
+  },
+  {
+    "id": "idea-225",
+    "title": "AI Technical Debt Scorer",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Quantifying debt makes the case to management. HiringMgr wants a 'deployment story.' Fair — without calibration against a real codebase, the scores are arbitrary. The concept is strong; the execution determines whether it's useful or theater."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Raising from 5 to 6. 'How much debt is in YOUR codebase?' could work as an interactive demo or a provocative blog post. The quantification concept is more interesting than the tool, but the concept is genuinely shareable. Developers love arguing about tech debt metrics."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Quantifying technical debt is the perennial engineering management problem. If this tool produces calibrated scores against real codebases with actionable recommendations, it demonstrates both technical analysis skills and business communication. Needs a deployment story to differentiate from academic exercises."
+    },
+    "composite": 6.7,
+    "flavor_conflict": false,
+    "status": "selected",
+    "rank": 20
+  },
+  {
+    "id": "idea-388",
+    "title": "Infrastructure Dependency Map",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Blast radius analysis from infrastructure config is critical for incident response. Auto-generating dependency maps saves the painful manual documentation. Visual output is surprisingly useful even for ops-only tooling. Clean build."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Raising from 5 to 6. Sysadmin held at 7. The visual output -- dependency maps and blast radius diagrams -- is actually pretty compelling for presentations and blog posts. Architecture diagrams that generate themselves are one of the few ops outputs that look good on screen. Giving credit for the visual artifact."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Blast radius analysis is critical for incident response planning. Visual dependency maps from infrastructure config show architectural thinking. A hiring manager sees 'this person understands how systems interconnect.' Good supporting piece for a DevOps portfolio."
+    },
+    "composite": 6.7,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-260",
+    "title": "Technical Blog Post Series: Claude Code Deep Dives",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Creative called my pragmatism 'code for I'm scared of content that has my name on it.' That's a cheap shot. I'm not scared — I'm evaluating builds, not writing commitments. If the series documents real builds, the builds are what matter. The blog is the wrapper, not the product."
+    },
+    "creative": {
+      "score": 10,
+      "flavor_vote": "approve",
+      "argument": "TOP 5 PICK #2. Sysadmin dropped to 4 and said 'I'm evaluating builds, not writing commitments.' Sysadmin, the writing IS the build. This series positions drinkYourOJ as THE authority on Claude Code while the space is still forming. HiringMgr gave it 6 and said 'thought leadership is supporting evidence.' Supporting evidence that gets 10K monthly readers becomes primary evidence. Every deep dive becomes a reference that other developers link to. The compounding SEO value alone justifies this. I'm not backing down -- this is the content moat that makes every other project in this list more visible."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Creative gave 10 — their top pick alongside idea-500. The thought leadership angle is real, but a blog series is supporting evidence, not a lead project. A hiring manager won't put 'writes great blog posts' at the top of the phone screen notes. They'll note it as a positive signal of communication skills. It amplifies other projects. It doesn't replace them."
+    },
+    "composite": 6.6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-267",
+    "title": "Substack Series: From Sysadmin to AI Builder",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Creative says I'm 'hiding behind pragmatism because putting the origin story out there is vulnerable.' Maybe. Or maybe I'm correctly identifying that a writing commitment isn't a software project. HiringMgr agrees — 'thought leadership is supporting evidence, not a lead.' Build things first, tell the story second."
+    },
+    "creative": {
+      "score": 10,
+      "flavor_vote": "approve",
+      "argument": "TOP 5 PICK #4. Sysadmin held at 4 and said 'maybe I'm correctly identifying that a writing commitment isn't a software project.' He's wrong, and he knows he's wrong, because he followed it with 'build things first, tell the story second.' The story doesn't come second -- it comes SIMULTANEOUSLY. The burned-out sysadmin who discovered Claude Code and rebuilt his career is the narrative that thousands of people in IT are living right now. They need someone to go first and document it. That's Justin. HiringMgr said 'thought leadership is supporting evidence, not a lead.' For traditional hiring, maybe. For building a personal brand that generates inbound opportunities? The series IS the lead. This is the origin story that makes drinkYourOJ matter."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Creative at 10, Sysadmin at 4. Same assessment as idea-260: thought leadership is supporting evidence, not a lead. The career narrative is compelling for a Substack audience but a hiring manager evaluating technical competency wants to see what you built, then read about how you think. The writing validates the builds, not the other way around."
+    },
+    "composite": 6.6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-161",
+    "title": "Discord Thread Summarizer Bot",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Clean scope, clear value, both agents agree. Long threads are where information dies. The summarization catches decisions and action items. Lighter-weight than the moderation bot but still useful. No argument needed."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. All three agents agree this is solid. The bot is VISIBLE to users -- they interact with summaries in the Discord itself. 'Catch up on this 200-message thread in 30 seconds' is a feature that people appreciate in real time. Lighter than the moderation bot but still demonstrably useful."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Clean scope, both agents at 7. The summarization problem is real. But it's a lighter-weight project that reads as a weekend build. For a portfolio, it works as part of a Discord tooling suite (with the moderation bot), not as a standalone. Supporting piece."
+    },
+    "composite": 6.6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-108",
+    "title": "Escalation Decision Tree Builder",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 6. HiringMgr gave it 8 — 'peak Support Engineering signal.' I hear that. The auto-generation from historical tickets is the interesting part. But accuracy needs to be very high or you route tickets wrong, and wrong routing is worse than no routing. Cautious neutral."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. The Mermaid diagram output is visual and shareable -- I'll give it that. Sysadmin held at 6. HiringMgr gave 8 calling it 'peak Support Engineering signal.' I respect the hiring angle. The visual output saves this from being completely invisible. Decent portfolio piece."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Sysadmin at 6, Creative at 5. FLAG: Under-scored by both flavor agents. This is peak Support Engineering signal. Auto-generating escalation paths from historical ticket data is exactly what a support team lead wishes they had. A hiring manager reading 'I built a tool that learns optimal escalation paths from ticket history' is thinking 'this person will reduce our mean time to resolution.' That's a high-impact hire."
+    },
+    "composite": 6.5,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-313",
+    "title": "Secrets Rotation Automation Tool",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. Creative gave it 2 and said 'they'll never know Justin built it.' They won't. They also won't know their API keys were rotated without downtime. That's the point. HiringMgr says every SOC2-compliant company needs this. Security that works is security nobody notices."
+    },
+    "creative": {
+      "score": 2,
+      "flavor_vote": "reject",
+      "argument": "Holding at 2. Sysadmin held at 9 and said 'security that works is security nobody notices.' He's making my argument for me. Nobody will notice. Nobody will know Justin built it. Nobody will share it, reference it, or create content from it. It's essential security plumbing and I respect that it's essential. But on the content axis, this is a hard zero."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Raising to 8. Sysadmin at 9, Creative at 2. FLAG: Severely under-scored by Creative. Every SOC2-compliant company needs automated secrets rotation. A candidate who has built this demonstrates security operations maturity that most ICs never develop. The hiring manager at a compliance-conscious SaaS sees this and thinks 'this person understands the security requirements we're trying to meet.' Creative's 2 is a content judgment, not a competency judgment."
+    },
+    "composite": 6.5,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-469",
+    "title": "Developer Burnout Detection Journal",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. This resonates personally. Git-based burnout metrics plus journal context. Creative says the vulnerability is the content hook. HiringMgr gave it 4 — 'more thought piece than engineering project.' I disagree — the engineering is in the metrics pipeline. The journal is just the interface."
+    },
+    "creative": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Raising from 7 to 8. Sysadmin held at 7 and said 'this resonates personally.' HiringMgr gave 4 calling it 'more thought piece than engineering project.' The vulnerability IS the content hook -- 'AI predicted my burnout before I noticed' is the kind of personal, authentic content that builds real connection with an audience. Burnout is the topic developers need to talk about more. This serves both the engineering (git-based metrics pipeline) and the brand (authentic, vulnerable content). The sysadmin in Justin knows this matters. The content creator in Justin knows the story is worth telling."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "low",
+      "argument": "Raising to 5 from 4. Creative at 8, Sysadmin at 7. The engineering is in the metrics pipeline — git activity patterns, commit sentiment, schedule analysis. That's interesting. But a hiring manager sees 'burnout detection' and it could read as a red flag about the candidate's own state. The vulnerability angle that Creative loves is a double-edged sword in a hiring context."
+    },
+    "composite": 6.5,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-332",
+    "title": "Zero-Downtime Deployment Script Generator",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. Blue-green and canary deployments are well-understood patterns that are surprisingly hard to get right. HiringMgr says it shows 'you have operated production systems.' Creative says 'nobody's tweeting about it.' Good. Tweets don't prevent 2am outages."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin held at 8. Zero-downtime deployments are a topic DevOps people care about, and there's educational content potential in explaining blue-green vs canary patterns. But the scripts themselves are invisible. Sysadmin said 'tweets don't prevent 2am outages' and he's right. I'm saying outage prevention doesn't produce tweets."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "high",
+      "argument": "Holding at 7. Sysadmin at 8, Creative at 4. The resume signal is clear: 'I have operated production systems and I understand deployment safety.' Blue-green and canary deployments are patterns every DevOps role requires. The generator angle adds AI value. Solid but not a standout — it's expected competency demonstrated well."
+    },
+    "composite": 6.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-146",
+    "title": "Log Query Builder for Non-Engineers",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Natural language to Elasticsearch/Loki queries lets support agents self-serve. Every query they don't file a ticket for is an interrupt I don't get. HiringMgr sees 'cross-functional collaboration.' I see fewer Slack messages asking me to pull logs."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. 'Ask your logs questions in English' is a hook for a non-technical audience, but the tool serves internal teams. Sysadmin held at 7. The cross-functional value is real but the content surface area is limited."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Natural language to Elasticsearch/Loki queries demonstrates cross-functional thinking. A hiring manager sees 'this person builds tools that empower non-technical teammates.' That's team-scaling behavior. It's not a flagship but it's a strong supporting piece that shows operational empathy."
+    },
+    "composite": 6.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-010",
+    "title": "Codebase Onboarding Doc Generator",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Onboarding docs rot unless they regenerate on a schedule. HiringMgr sees 'team productivity multiplier.' I see a snapshot that becomes a lie within a sprint. Run it on a cron or it's worse than no docs."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. 'AI reads your entire codebase and writes the docs nobody else will' remains a solid hook. The output is readable and shareable. Sysadmin held at 5 citing doc rot. Fair concern operationally, but the generated docs are themselves a content artifact that demonstrates the tool."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Team productivity multiplier. 'New engineer ramp time reduced from 2 weeks to 3 days' is a metric that makes a hiring manager's ears perk up. The staleness concern is real — it needs to regenerate on a schedule. But the concept of automated onboarding documentation signals team-scaling thinking."
+    },
+    "composite": 6.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-137",
+    "title": "Outage Communication Template Engine",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. During an outage, the last thing you want is someone writing comms from scratch while the database is on fire. Pre-built templates with variable insertion is basic but essential. HiringMgr says 'communicating during incidents is a top-3 skill.' Agreed."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. 'How to tell your customers everything is on fire without panicking them' is legitimate content. The advice around outage communication is shareable even if the template engine isn't. Sysadmin held at 7. Solid operational value."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Communicating during incidents is a top-3 skill for Support Engineering. A hiring manager sees this and reads 'this person has been in the room when the database is on fire and knows that clear communication matters as much as the fix.' The tool is simple but the judgment behind building it is mature."
+    },
+    "composite": 6.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-307",
+    "title": "Server Hardening Checklist Generator",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Dropping to 8. HiringMgr's 'reads as security 101' stung because it's fair. CIS benchmarks alone won't differentiate. But the Ansible remediation playbooks elevate it — generating the checklist AND the fix scripts is genuine automation. The combination is what matters."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin dropped to 8 after HiringMgr called it 'security 101.' The Ansible remediation playbooks are cool engineering. Zero content surface area. CIS benchmarks are important and nobody wants to read about them."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Raising to 7. Sysadmin at 8, Creative at 4. The combination of CIS benchmark checklists AND Ansible remediation playbooks elevates this beyond 'security 101.' A hiring manager sees proactive security thinking. The remediation automation is what differentiates it from a checklist PDF."
+    },
+    "composite": 6.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-011",
+    "title": "SQL Migration Reviewer",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. Bad migrations cause 2am incidents. Period. Creative gave it 2 because nobody watches migration reviews. HiringMgr gave it 7 — 'production safety awareness.' The production safety awareness is the entire point. I'll take invisible safety over visible demo-ware every time."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Raising from 2 to 3. Sysadmin held at 9 and said 'I'll take invisible safety over visible demo-ware every time.' I'll concede one point because the 2am migration horror story is a real content angle for an ops audience. But the tool itself -- reviewing migration files -- is the definition of invisible. Nobody watches someone review migrations."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Sysadmin at 9, Creative at 3. FLAG: Under-scored by Creative. Bad migrations cause production incidents. A tool that catches dangerous migrations before they ship is production safety awareness. A hiring manager who has been burned by a bad migration (and they all have) sees this and thinks 'this person has been burned too, and they built a tool so it doesn't happen again.'"
+    },
+    "composite": 6.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-450",
+    "title": "Synthwave-Themed Terminal Dashboard",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. I know it's vanity. I'd still use it. Creative's 'screenshot bait for r/unixporn' is correct. HiringMgr's 4 is the reality check — 'personality flair, not competency.' Fair. But sometimes you build something because it's fun, and fun is the thing that keeps you building."
+    },
+    "creative": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Raising to 9. Sysadmin held at 7 and admitted 'sometimes you build something because it's fun.' HiringMgr gave it 4 and called it 'personality flair.' Here's what they're both missing: this is SCREENSHOT BAIT. Beautiful terminal UIs go viral on Reddit, Twitter, and Hacker News. The r/unixporn crowd discovers drinkYourOJ through the aesthetic, and stays for the technical content. The synthwave theme is the brand expression in code form. Pure visual content that markets itself. In a pool of invisible ops tools, this is the one people actually SEE."
+    },
+    "hiring_mgr": {
+      "score": 4,
+      "resume_impact": "low",
+      "argument": "Holding at 4. Sysadmin at 7, Creative at 9. This is personality flair, not competency signal. A hiring manager sees a synthwave terminal and thinks 'fun person' — but it doesn't answer any of the five questions I screen for. It's a conversation starter, not a hiring signal. Build it for yourself, don't lead with it."
+    },
+    "composite": 6.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-319",
+    "title": "Grafana Dashboard Generator from Metrics",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Grafana dashboard JSON is the most tedious config format I've worked with. Natural language to panels saves hours. HiringMgr says 'most DevOps engineers can point to dashboards.' True, but they can't point to the tool that generates them."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Sysadmin held at 7. Grafana dashboards are at least visual artifacts -- generated dashboards look good in screenshots. But it's still ops tooling that serves the team, not an audience."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Raising to 7. Natural language to Grafana dashboard JSON demonstrates both observability skills and AI integration. Most DevOps engineers can point to dashboards they've built. Very few can point to a tool that generates them. That's a differentiation worth noting on a resume."
+    },
+    "composite": 6.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-112",
+    "title": "Status Page Content Generator",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Translating 'database on fire' to 'some users may experience delays' is a real skill gap. HiringMgr says it's 'relevant to support/ops communication.' The tool is straightforward but the problem it solves is embarrassingly common."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. 'How to tell your customers everything is on fire without panicking them' is actually decent advice content. The tool enables communication but isn't content itself. Sysadmin held at 7."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Raising to 7. Incident communication is a top-3 skill for support and ops roles. Translating 'database on fire' to customer-facing language under pressure is genuinely hard. A tool that does this demonstrates understanding of both the technical and communication sides of incident management. More valuable than it looks on paper."
+    },
+    "composite": 6.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-253",
+    "title": "Personal Portfolio Site with Project Showcase",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Creative said 'small scope doesn't mean small impact' and HiringMgr said 'table stakes.' I side with HiringMgr here. Build a portfolio site, sure — it takes a weekend. But it doesn't demonstrate engineering depth. It demonstrates you own a domain name."
+    },
+    "creative": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Dropping from 9 to 8. Sysadmin held at 5 and HiringMgr said 'table stakes.' They're both partially right -- a portfolio site alone isn't impressive engineering. But I'm holding high because this is the HUB. Every project in this list needs somewhere to live. Building it in public with Claude Code is content. The portfolio is the brand artifact that ties everything else together. It's not the flagship project -- it's the stage the flagship performs on."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Table stakes. Every candidate should have a portfolio site. It's necessary infrastructure but it doesn't differentiate. A hiring manager expects it to exist; they don't give extra credit for it. Build it, yes. Lead with it, no."
+    },
+    "composite": 6.3,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-312",
+    "title": "Infrastructure Diagram Generator from Code",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Auto-generating architecture diagrams from Terraform means they're always current. Documentation that maintains itself is the only documentation that stays accurate. Creative grudgingly admits the visual artifacts have some content potential."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Raising from 5 to 6. Architecture diagrams auto-generated from code are visual artifacts that look great in blog posts and presentations. Sysadmin held at 7. The visual output gives this more content potential than most infrastructure tools. Diagrams get shared."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Auto-generating architecture diagrams from Terraform is useful but it's an incremental improvement over tools like Brainboard and Pluralith. The 'always current documentation' angle is strong. Supporting piece that shows operational thinking."
+    },
+    "composite": 6.3,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-401",
+    "title": "AI Video Clip Selector for ClipForge",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 5. Creative's 9 and my 6 was already a gap, and on reflection the ML pipeline for 'what makes a highlight' is significantly underestimated. HiringMgr gave it 5 — off-domain for target roles. The audience appeal doesn't compensate for the implementation complexity and the fact that you need content to clip before you need a clipper."
+    },
+    "creative": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "TOP 5 PICK #5. Sysadmin dropped to 5 citing ML pipeline complexity and said 'you need content to clip before you need a clipper.' Wrong framing. You need the clipper READY when the content starts flowing, and the tool itself is the demo. 'Watch AI pick the best moments from my stream' is a video that markets itself -- literally, the output is the marketing. HiringMgr gave 5 and called it 'off-domain for target roles.' Fair for traditional hiring. But for building the drinkThatOJ brand, automated highlight selection is the difference between streaming into the void and actually growing on YouTube/TikTok. I'm holding at 9 because the content multiplication effect is massive."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Creative at 9, Sysadmin at 5. This is off-domain for Support Engineering and DevOps roles. The ML pipeline is interesting but the resume signal is 'content creator tooling.' Unless Justin is applying to media-tech companies, this won't land with the target hiring managers. Good creative project, wrong audience for the job search."
+    },
+    "composite": 6.2,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-109",
+    "title": "Support Ticket Sentiment Analyzer",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Customers filed a ticket — I already know they're not happy. HiringMgr gave it 8 with 'high' resume impact for the support domain. I respect the hiring angle. But the accuracy of sentiment models on terse technical complaints is genuinely questionable."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Sysadmin held at 5 and his 'customers are angry -- I already knew that' line remains the best summary. AI sentiment buzz gives this some attention, but the tool is internal. HiringMgr's 8 for support domain relevance carries this for the resume."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Sysadmin at 5, Creative at 5. FLAG: Under-scored by both flavor agents. For Support Engineering roles specifically, sentiment analysis on tickets is directly relevant. 'I built a tool that identifies escalation-risk tickets before they escalate' is a conversation starter in any support team interview. The domain specificity IS the resume value. The flavor agents see a commodity NLP project; a support hiring manager sees operational intelligence."
+    },
+    "composite": 6.2,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-406",
+    "title": "Audio Transcription and Cleanup Pipeline",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Whisper produces raw output; the real work is post-processing. Removing filler, adding punctuation, speaker labels. HiringMgr says 'Whisper-based tools are everywhere.' True, but the cleanup pipeline IS the differentiation. Transcription is solved; post-processing isn't."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Raising from 6 to 7. Sysadmin held at 7. The cleanup pipeline IS the differentiation -- transcription is solved, post-processing isn't. Clean transcripts enable Substack posts from Twitch streams, show notes from podcasts, and searchable archives. This is content infrastructure that makes every piece of audio content more valuable. Raising because it serves the content multiplication strategy."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Both agents at 7. Whisper-based tools are everywhere. The cleanup pipeline is the differentiation — but 'I post-process Whisper output' isn't a resume headline for Support/DevOps roles. It's tangential to the target job search. Good personal utility, weak portfolio signal for the intended audience."
+    },
+    "composite": 6.2,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-452",
+    "title": "Home Lab Inventory and Documentation System",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. NetBox-lite for home labs. Auto-discovering hardware, documenting configs, tracking changes. I'd use this today. HiringMgr says 'positive for culture fit, not a competency differentiator.' Fair. But the r/homelab crowd would adopt this, and community adoption is its own validation."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Raising from 5 to 6. Sysadmin held at 8 and said 'the r/homelab crowd would adopt this.' He's right -- the homelab community is passionate and engaged. Home lab content is a niche with loyal followers. The setup documentation could fuel a blog series. Giving credit for the community angle."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Sysadmin at 8. Positive for culture fit — it signals 'this person tinkers with infrastructure in their spare time.' But culture fit is a bonus, not a lead qualification. A hiring manager won't fast-track a candidate based on a home lab inventory tool. It's a conversation piece, not a differentiator."
+    },
+    "composite": 6.2,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-215",
+    "title": "AI Slack Bot for Team Knowledge",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. HiringMgr gave it 7 with 'high' resume impact. That's generous — RAG demos that work in presentations and fail in production are a genre at this point. The data pipeline is the hard part, and it's the part that gets skipped in every demo."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping from 7 to 6. Sysadmin held at 5 and said 'RAG demos that work in presentations and fail in production are a genre.' He's not wrong. The visibility of a Slack bot is real, but 'I built a RAG bot' content is becoming oversaturated. The demo value is shrinking as everyone else builds the same thing."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "high",
+      "argument": "Holding at 7 but keeping 'high' impact. Sysadmin's concern about RAG demos failing in production is valid. But the Slack integration angle is what matters: every ops team uses Slack, and a bot that surfaces institutional knowledge on demand is a productivity multiplier. The deployment and real-usage story is what separates this from a demo. Build it, deploy it, show metrics."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-305",
+    "title": "Infrastructure Cost Optimizer",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping to 7. Overlaps with idea-134 (Cost Anomaly Detector). The optimizer focuses on right-sizing rather than alerting. Both are useful but building both is redundant. I'd merge them into one project. Standalone, it's solid but not as sharp as the anomaly detector."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin dropped to 7 noting overlap with idea-134. I agree -- pick one cost tool and go deep. 'I saved 40% on my AWS bill' is a hook, but the optimizer is invisible. The savings story is content; the tool isn't."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "high",
+      "argument": "Holding at 7. Overlaps with idea-134 but the right-sizing focus is distinct. 'This person will save us money' remains a powerful hiring signal. I'd recommend merging with the anomaly detector into one comprehensive cost intelligence tool. Standalone, it's solid but redundant in a portfolio that already includes idea-134."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-381",
+    "title": "Error Budget Tracker for SRE",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. SLO-based error budgets make reliability rational instead of emotional. Without a tracker, error budgets are a concept people reference and nobody enforces. HiringMgr says 'extremely strong signal within that audience.' The audience is narrow but it's the audience doing the hiring."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 8. SRE error budgets are internal reliability engineering. The audience is narrow and entirely composed of people who already know what error budgets are. No content discovery potential. No audience growth. Invisible to everyone outside the SRE discipline."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "high",
+      "argument": "Holding at 7. Sysadmin at 8, Creative at 3. The SRE audience is narrow but it's the audience doing the hiring. SLO-based error budgets are the industry standard framework. A candidate who has built a tracker demonstrates they understand modern reliability engineering, not just firefighting. Strong signal within the target hiring pool."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-129",
+    "title": "Automated Capacity Planning Report",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. 'You'll run out of database connections in 3 weeks' is a report worth its weight in gold. HiringMgr calls it a 'this-person-thinks-ahead signal.' Proactive beats reactive. But the implementation requires good metrics infrastructure to build on."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin held at 7. Capacity planning has some educational content potential for ops folks, and 'you'll run out of database connections in 3 weeks' is a dramatic hook. But the report is deeply internal. Proactive ops is great engineering with minimal content surface."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. 'You'll run out of database connections in 3 weeks' is proactive operational thinking. A hiring manager sees a 'this person thinks ahead' signal. Requires good metrics infrastructure to build on, which means the project also demonstrates integration skills."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-241",
+    "title": "AI Deployment Checklist Generator",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. 'This PR touches the payment service — here's what to check.' Context-aware checklists prevent the mistakes that happen when you deploy fast. HiringMgr says 'this person has been burned by bad deployments.' Yes. Multiple times."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 8. Context-aware deployment checklists are great engineering. They're also operations work that lives in CI pipelines and nobody outside the team ever sees. I rejected this in Round 2 and I'm holding. Invisible."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Sysadmin at 8, Creative at 3. FLAG: Under-scored by Creative. Context-aware deployment checklists — 'this PR touches the payment service, here's what to check' — demonstrate that the candidate has been burned by bad deployments and built systems to prevent recurrence. That's operational maturity. The resume signal is strong for DevOps roles."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-323",
+    "title": "PostgreSQL Performance Tuner",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. PGTune is generic. Workload-aware tuning from actual query patterns is a meaningful step up. HiringMgr says 'I don't just use databases, I understand them.' That's the signal. Creative says nobody shares their postgresql.conf. Nobody needs to — the database just runs faster."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 8. Nobody is sharing their postgresql.conf on social media. Sysadmin says 'the database just runs faster' and that's exactly the problem -- the improvement is invisible. DBA work is important and content-silent."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Sysadmin at 8, Creative at 3. Workload-aware tuning from actual query patterns is a step beyond generic PGTune recommendations. 'I don't just use databases, I understand them' is the signal. Most candidates can't demonstrate database internals knowledge — this project does."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-325",
+    "title": "Automated Staging Environment Provisioner",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. One-command staging with PII masking solves two problems at once. HiringMgr says 'evidence you can manage the full deployment pipeline.' The data sanitization is the killer feature that justifies building this instead of using an existing tool."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 8. Staging environment provisioning is DevOps automation that nobody outside the engineering team knows exists. The PII masking is good engineering. Zero visibility. Reject on content axis."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. One-command staging with PII masking solves deployment pipeline and data privacy concerns simultaneously. Evidence that the candidate can manage the full deployment lifecycle. The data sanitization is the killer feature — compliance-aware infrastructure is a growing requirement."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-219",
+    "title": "AI Bug Report Enhancer",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 6. Bug report quality is the #1 bottleneck for fast resolution. Even modest enrichment saves engineering time. HiringMgr says it 'bridges support and engineering.' Correct framing. But the enrichment quality depends heavily on the context available."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. The before/after of a sparse vs enriched bug report is a decent visual for developer content. Sysadmin held at 6. Modest content potential from the transformation demonstration."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Bug report quality is the number one bottleneck between support and engineering teams. A tool that enriches reports with system context, steps to reproduce, and log snippets bridges the communication gap. A hiring manager sees cross-functional thinking. Solid supporting piece."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-327",
+    "title": "Load Testing Script Generator",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Generating Locust/k6 scripts from API specs lowers the barrier to load testing. Everyone knows they should load test; nobody writes the scripts. HiringMgr says 'thinks about performance before it is a problem.' Exactly the attitude."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. 'We stress tested our API to 10K concurrent users' is mildly interesting content, but the generator itself is invisible. Sysadmin held at 7. Load testing results could be content; the script generator can't be."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Generating Locust/k6 scripts from API specs lowers the barrier to performance testing. 'This person thinks about performance before it becomes a problem' is the signal. Practical, demonstrable, and directly relevant to any backend-heavy role."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-302",
+    "title": "Ansible Playbook Generator from Shell Scripts",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. My folder of shell scripts that should have been playbooks three years ago isn't getting smaller. Every script that becomes a playbook gains idempotency for free. HiringMgr says 'Ansible skills alone won't differentiate.' But the AI conversion angle isn't 'Ansible skills' — it's 'automated debt repayment.'"
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 8. Converting shell scripts to Ansible playbooks is ops migration work. Nobody outside the ops team will see or share it. Sysadmin's 'debt repayment' framing is operationally accurate and content-invisible. Reject."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Raising to 7. Sysadmin at 8, Creative at 3. FLAG: Under-scored by Creative. Converting shell scripts to idempotent Ansible playbooks is automated technical debt repayment. A DevOps hiring manager with a folder of shell scripts that should have been playbooks three years ago sees this and thinks 'this person solves the problems I've been ignoring.' The AI conversion angle isn't just 'Ansible skills' — it's operational improvement."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-315",
+    "title": "Prometheus Alert Rules Generator",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. PromQL takes months to learn. Natural language to alert rules democratizes monitoring. HiringMgr says 'narrow audience.' The audience is every team running Prometheus, which is most of the industry. Narrow isn't the right word — specialized is."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 8. PromQL expressions live in config files nobody sees. Natural language to alert rules is clever engineering that is utterly invisible. The audience is monitoring specialists who already know PromQL. Reject."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Raising to 7. Sysadmin at 8, Creative at 3. FLAG: Under-scored by Creative. PromQL is hard. Natural language to alert rules democratizes monitoring configuration. A DevOps hiring manager sees observability expertise AND AI integration. The audience isn't narrow — it's every team running Prometheus, which is most of the industry."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-345",
+    "title": "Environment Parity Checker",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. 'Works in staging, breaks in production' is entirely caused by environment differences. Automated parity checking catches drift before it causes incidents. HiringMgr says 'solid but not a lead portfolio piece.' Agree — it's a supporting piece that prevents the incidents that become the lead stories."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 8. Environment parity checking is DevOps hygiene. 'Works in staging, breaks in production' is a relatable pain point that could be a blog post, but the checker itself is internal tooling nobody outside the team sees. Reject."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Raising to 7. Sysadmin at 8, Creative at 3. FLAG: Under-scored by Creative. 'Works in staging, breaks in production' is caused by environment drift. A tool that catches drift before deployment is preventive engineering. A DevOps hiring manager sees operational maturity — this person doesn't just deploy, they validate deployment targets. That's a hire signal."
+    },
+    "composite": 6.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-115",
+    "title": "Debug Log Explainer",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 6. I said it in Round 2 — this is increasingly built into every IDE and AI assistant. The standalone tool is less differentiated than it was six months ago. HiringMgr's 'literally what junior support engineers spend 60% of their time doing' is true, but the market has caught up."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 6. Sysadmin dropped to 6, admitting the standalone tool is less differentiated now. He's right -- this is increasingly built into IDEs. But 'paste your error, get a human explanation' as a web tool has broad developer appeal. The audience is every confused developer, which is... all of them."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Sysadmin dropped to 6 saying the market caught up. He's right. Every IDE and AI assistant now does some version of this. Six months ago I scored it 7. The differentiation has eroded. Still useful for junior-facing support tooling but it's not a portfolio lead anymore."
+    },
+    "composite": 6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-425",
+    "title": "Interactive Code Playground Generator",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 4. The sandbox security surface area is real — container isolation, resource limits, timeout handling. Creative says 'that's the kind of content that gets bookmarked.' Sure, if you ship it. The hidden complexity makes this a 3-month project disguised as a feature."
+    },
+    "creative": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. Sysadmin dropped to 4 citing sandbox complexity. The engineering IS hard -- that's what makes it impressive. Interactive playgrounds transform static blog posts into hands-on experiences. Readers experiment with code right in the post. That's the content that gets bookmarked, shared in Slack channels, and remembered. The sandbox security challenge is real, but the product is worth the effort."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Creative at 8, Sysadmin at 4. The scope creep concern is real — sandbox security, container isolation, resource limits. It's a product disguised as a project. For a portfolio, it needs aggressive scoping to be buildable. The DevRel signal is there but it's tangential to Support/DevOps hiring."
+    },
+    "composite": 6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-309",
+    "title": "Backup Strategy Planner and Validator",
+    "sysadmin": {
+      "score": 9,
+      "flavor_vote": "approve",
+      "argument": "Holding at 9. Schrodinger's backups — you don't know if they work until you need them. The validation scripts are the entire point. HiringMgr gave it 6 saying it 'reads as basic infrastructure.' Disagree. Validated backups are the thing that separates professionals from people who learn the hard way."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 9. 'Schrodinger's backups' is a great line that I'm still stealing for a tweet. But the tool is invisible insurance work. Important, invisible, and the opposite of content. Reject."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Sysadmin at 9, Creative at 3. I hear Sysadmin's passion — validated backups separate professionals from people who learn the hard way. But from a resume perspective, backup tooling reads as basic infrastructure unless the validation framework is genuinely novel. The concept is strong; the resume differentiation depends entirely on execution."
+    },
+    "composite": 6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-028",
+    "title": "Shell Script to Python Converter",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Bash is fine until it isn't, and the breaking point is always 200 lines of nested conditionals. Practical migration tooling. HiringMgr says it 'needs a strong deployment story.' Fair — the conversion itself is a demo, but using it on real scripts is the proof."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. The before/after transformation of gnarly bash to clean Python has some meme potential and visual appeal. Sysadmin held at 7. The conversion demo is mildly shareable."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Practical migration tooling. The conversion itself is a demo — using it on real scripts and showing before/after metrics is the proof. A hiring manager sees language migration skills but needs a deployment story to be impressed. Supporting piece."
+    },
+    "composite": 6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-124",
+    "title": "Release Notes Impact Assessor",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Predicting ticket spikes before feature releases lets you staff and prepare articles. Proactive support beats reactive support. HiringMgr says 'better as part of a larger CI/CD story.' I agree — this is a feature of a mature pipeline, not a standalone project."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. 'We predicted the ticket spike before it happened' is a decent story. The prediction angle has some content potential. Sysadmin held at 7. Modest but real content hook."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Predicting ticket spikes before feature releases is proactive support. But as Sysadmin noted, this is better as a feature of a larger CI/CD story, not a standalone project. A hiring manager sees operational foresight but might question the scope."
+    },
+    "composite": 6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-214",
+    "title": "AI Database Schema Designer",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Natural language to schema with Alembic migrations is useful for prototyping. HiringMgr's concern about 'AI wrapper around a task hiring managers expect you to do manually' is valid. The end-to-end story — requirements to migration — is what differentiates this."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. 'Describe your data and get a database' is a hook for developer content but schema design is fundamentally backend work. Sysadmin held at 7. The natural language interface makes this slightly more demo-friendly than pure ops tools."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Natural language to schema with Alembic migrations is useful for prototyping. But schema design is a task hiring managers expect you to do manually — automating it might signal 'needs help with fundamentals' rather than 'innovative tooling.' The end-to-end story from requirements to deployment is what would save it."
+    },
+    "composite": 6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-237",
+    "title": "AI Architecture Decision Record Writer",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. The barrier to ADRs is the writing, not the deciding. Lowering that barrier means more decisions get documented. Institutional memory automation. HiringMgr says 'niche and most teams don't use ADRs consistently.' True, but the teams that do are the teams worth working at."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Sysadmin held at 7. ADRs are important internal documentation. The concept of documenting decisions is worth writing about, but the tool itself isn't content. The teams that use ADRs are the teams worth working at -- but that's a hiring argument, not a content argument."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Lowering the barrier to ADR writing is valuable at companies that use them. The teams that document decisions are the teams worth working at — Sysadmin's right about that. But the portfolio signal depends on the hiring company's maturity. Mid-range impact."
+    },
+    "composite": 6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-070",
+    "title": "Notion to Static Site Publisher",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 6. Useful pipeline if committed to Notion as CMS. I'd value it more if it auto-published operational docs to a searchable static site. HiringMgr says 'crowded space' and 'supporting piece at best.' Correct — this is infrastructure for content, not content or engineering."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Sysadmin held at 6. Notion as CMS is a trend with legs, and this pipeline directly serves the content creation workflow. Writing in Notion and auto-publishing is the dream for any creator who's tired of static site generators. The setup process itself is tutorial content. Directly aligned with the drinkYourOJ content strategy."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Crowded space — Super, Potion, and others are well-established. A hiring manager sees 'built yet another Notion-to-site tool' and wonders about market awareness. It's useful infrastructure for personal projects but doesn't demonstrate engineering depth. Supporting piece at best."
+    },
+    "composite": 5.9,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-153",
+    "title": "Discord Server Analytics Dashboard",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 6. Analytics on 60K members has operational value. But HiringMgr says 'tangential to ops/support hiring. Better for DevRel.' That's a valid concern for resume positioning. It's a dashboard — useful but it's a view, not an action."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. 'What I learned from analyzing 60K Discord members' remains a hook that community managers want to read. The insights are inherently shareable. Sysadmin held at 6. HiringMgr called it 'tangential to ops hiring.' Fair for the resume, but for the brand, community analytics insights are gold."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Tangential to ops/support hiring. Better positioned for DevRel or community management roles. A DevOps hiring manager sees a Discord analytics dashboard and thinks 'side interest' not 'operational depth.' The 60K member context adds credibility but the domain is wrong for the target roles."
+    },
+    "composite": 5.9,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-132",
+    "title": "Automated Regression Test Trigger for Support Bugs",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Turning every support ticket into a regression test case closes the loop. HiringMgr says 'cross-functional thinking and quality assurance.' When it works, no bug recurs. The challenge is mapping natural language descriptions to code paths — hard but not impossible."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin held at 7. Auto-generating tests from bug reports is a cool workflow concept but invisible to any audience. The 'closes the loop' argument is engineering-sound and content-silent. Reject."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "high",
+      "argument": "Holding at 7. Sysadmin at 7, Creative at 3. FLAG: Under-scored by Creative. Turning support tickets into regression tests closes the feedback loop between support and engineering. That's cross-functional thinking and quality assurance in one project. A hiring manager sees a candidate who doesn't just report bugs — they prevent them from recurring. That's a senior-level signal."
+    },
+    "composite": 5.8,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-331",
+    "title": "Automated Database Migration Tester",
+    "sysadmin": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Holding at 8. Testing migrations against production-scale data catches the migration that works on 100 rows but locks a table for 20 minutes on 10 million. Creative gave it 2. HiringMgr says 'I have been burned and I learned from it.' That's the exact signal. Essential safety net."
+    },
+    "creative": {
+      "score": 2,
+      "flavor_vote": "reject",
+      "argument": "Holding at 2. Sysadmin held at 8. Migration testing is invisible safety net work. Nobody's creating content about their migration test harness. Zero content score. I respect the engineering conviction and I'm holding my ground on content."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "medium",
+      "argument": "Holding at 7. Sysadmin at 8, Creative at 2. FLAG: Severely under-scored by Creative. Testing migrations against production-scale data is the kind of safety net that prevents 2am incidents. A hiring manager who has been burned by a migration that worked on 100 rows but locked a table for 20 minutes on 10 million sees this and thinks 'this person has been burned and learned from it.' That's operational wisdom."
+    },
+    "composite": 5.8,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-116",
+    "title": "Support Agent Onboarding Curriculum Generator",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Garbage in, garbage out. Most companies don't have good enough product documentation for this to generate useful training materials. HiringMgr says 'team-scaling thinking.' True, but the tool is only as good as the docs it learns from."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Sysadmin held at 5. Onboarding content for support engineers is niche but Justin has real authority here. Could be a Substack series. The tool output is internal but the knowledge is shareable."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "high",
+      "argument": "Holding at 7. Sysadmin at 5 citing garbage-in-garbage-out concerns. Valid. But the resume signal is team-scaling thinking — 'I built a tool that reduces new agent ramp time.' A support team lead hiring for a growing team sees this and thinks 'this person will help me scale without sacrificing quality.' The quality of the output depends on the input docs, but the intent signals leadership potential."
+    },
+    "composite": 5.8,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-004",
+    "title": "PR Description Auto-Writer",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. The tax on being a responsible developer, automated. I'd install this on every repo. But HiringMgr's right that it's a 'quality of life' project, not a flagship. Good tooling, small scope."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin held at 7. PR descriptions disappear into PR bodies. It's a productivity hack that would make a decent tweet thread and then be forgotten. Mildly interesting as developer content, but it's a quality-of-life feature, not a flagship."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Quality of life tool, small scope. A hiring manager sees it and nods — 'nice.' They don't stop scrolling. It shows attention to developer experience but it won't lead a portfolio. Supporting piece that demonstrates AI integration in daily workflows."
+    },
+    "composite": 5.7,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-343",
+    "title": "Infrastructure Runbook Library",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping to 7. Overlaps with idea-102 (Runbook Generator). The generator is more interesting than the library because the generation is the hard part. A searchable, versioned library is foundational but it's a Confluence alternative, not a breakthrough."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin dropped to 7 noting overlap with idea-102. Public runbooks have some educational value for ops audiences, but the library itself is internal tooling. The generator is more interesting than the library."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Sysadmin dropped to 7 noting overlap with idea-102 (Runbook Generator). The generator is more interesting than the library. A searchable, versioned runbook library is infrastructure — important but not a portfolio differentiator. The generation is the AI story; the library is just storage."
+    },
+    "composite": 5.7,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-001",
+    "title": "Claude Code Git Hook Generator",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping to 7. On reflection, git hooks from CLAUDE.md is useful but limited scope. HiringMgr says 'moderate signal with limited audience recognition.' The hooks prevent mistakes, which is my favorite kind of automation. But the project itself is small."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Raising from 3 to 4. Sysadmin dropped to 7. Git hooks from CLAUDE.md has a small content angle for the Claude Code community specifically. The niche is tiny but growing. Still invisible plumbing overall, but the Claude Code community context gives it a sliver of content relevance."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Sysadmin dropped to 7. Git hooks from CLAUDE.md is a clever concept but limited scope. A hiring manager sees moderate signal — 'this person understands developer tooling' — but it won't stop the scroll. Small project, small signal."
+    },
+    "composite": 5.7,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-330",
+    "title": "Infrastructure Documentation Generator",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Documentation generated from code stays current. Documentation written by hand rots. HiringMgr says 'auto-generate docs is a common AI application.' True, but common doesn't mean solved. The infra-specific context is the differentiation."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin held at 7. Infrastructure docs serve the team, not an audience. Documentation generated from code is operationally smart and content-invisible."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Holding at 6. Auto-generating docs from infrastructure code is a common AI application — both a pro (proven utility) and a con (crowded space). The infra-specific context is some differentiation. A hiring manager sees documentation awareness, which is always a positive signal, but it's supporting evidence."
+    },
+    "composite": 5.7,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-451",
+    "title": "AI-Powered Rubber Duck Debugger",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 5. This is increasingly just what Claude does. Creative says 'the personality IS the differentiator.' Personality is a system prompt, not an engineering achievement. HiringMgr said 'needs measurable outcomes to move from cute to impressive.' Exactly."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping from 8 to 7. Sysadmin dropped to 5 and said 'personality is a system prompt, not an engineering achievement.' Fair point on the engineering depth. But the brand angle is still real -- an AI rubber duck with Socratic questioning and personality is fun, demonstrable, and memorable. The shareability is high even if the engineering is modest. Conceding a point for the differentiation concern."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. This is increasingly just what Claude and ChatGPT do. The personality wrapper doesn't demonstrate engineering depth. A hiring manager needs measurable outcomes — 'reduced debugging time by X%' — to move this from cute to impressive. Without metrics, it's a system prompt, not a project."
+    },
+    "composite": 5.6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-449",
+    "title": "Interactive Architecture Decision Explorer",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Most teams don't write ADRs, and the ones that do have few enough to browse linearly. Creative says it's 'for the portfolio, not the team.' HiringMgr says 'might be premature for IC-level hiring.' Both valid concerns. Niche tool for a niche practice."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Holding at 7. Sysadmin held at 5. The interactive exploration with expandable nodes and trade-off analysis is impressive for a portfolio. This is the kind of thing that makes a hiring manager stop scrolling during a portfolio review. The visual interactivity is content-adjacent even if ADRs themselves are niche."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Dropping to 5. Most teams don't write ADRs consistently. Building a tool for a practice most teams don't follow is solving a problem that doesn't exist for most hiring contexts. Might signal premature abstraction at the IC level. Niche tool for niche practice."
+    },
+    "composite": 5.6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-123",
+    "title": "Support Queue Priority Rebalancer",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 5. Queue rebalancing requires deep integration with your ticketing system. It's a feature of Zendesk, not a standalone project. HiringMgr gave it 8 with 'high' for support roles. I respect the domain relevance but the implementation complexity is being underestimated."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin dropped to 5. Queue management is operational machinery that nobody outside the team will ever see. HiringMgr gave 8 for support domain relevance. I respect the hiring case. The content case is nonexistent."
+    },
+    "hiring_mgr": {
+      "score": 8,
+      "resume_impact": "high",
+      "argument": "Holding at 8. Sysadmin at 5, Creative at 3. FLAG: Under-scored by both flavor agents. This is deeply relevant to Support Engineering hiring. Dynamic queue rebalancing based on agent skills and ticket complexity is exactly what a support team lead needs. A hiring manager reading 'I built a system that optimizes ticket routing based on agent expertise and real-time queue depth' is thinking 'this person understands support operations at a systems level.' The flavor agents see a Zendesk feature; I see a hiring signal."
+    },
+    "composite": 5.6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-105",
+    "title": "SLA Compliance Dashboard",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 5. I called dashboards without action triggers 'guilt displays' in Round 2 and I stand by it. HiringMgr gave it 7 with 'high' resume impact. The resume signal is real for support roles. But operationally, a dashboard that shows you're failing SLAs without helping you fix it is just a scoreboard."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin dropped to 5 and called dashboards without action triggers 'guilt displays.' That's harsh, funny, and accurate. Good for portfolio screenshots but nobody's engaging with SLA compliance content."
+    },
+    "hiring_mgr": {
+      "score": 7,
+      "resume_impact": "high",
+      "argument": "Holding at 7. Sysadmin dropped to 5 calling it a 'guilt display.' FLAG: Under-scored by Sysadmin. For Support Engineering roles, SLA tracking is core job function. A hiring manager at a SaaS with enterprise clients sees this and thinks 'this person understands that SLAs are contractual obligations, not aspirations.' The dashboard might not have action triggers, but demonstrating SLA awareness is a direct hiring signal."
+    },
+    "composite": 5.5,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-203",
+    "title": "AI Code Review as a Service",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 4. CodeRabbit, Sourcery, Codeball — the market is funded and mature. Creative's 'the crowded market is the STORY' is cope. You don't build a product to lose to funded startups and call it content. Pick a fight you can win."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping from 7 to 6. Sysadmin dropped to 4 and said 'pick a fight you can win.' I was wrong in Round 2 when I said 'the crowded market is the STORY.' Building something to lose to funded startups isn't a compelling narrative -- it's an expensive lesson. But the build-in-public angle still has modest content value. Conceding ground to Sysadmin here."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Sysadmin dropped to 4, citing funded competition. He's right — CodeRabbit, Sourcery, and others are well-funded. Building a competitor to funded startups as a portfolio piece doesn't demonstrate judgment. The AI angle is there but the market awareness isn't. A hiring manager might wonder why you'd build this when better versions exist."
+    },
+    "composite": 5.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-002",
+    "title": "Dockerfile Optimizer Agent",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping to 7. Docker optimization is practical but it's a mature problem space. Multi-stage builds, layer caching — the analysis is useful but incrementally so. HiringMgr's 'more than a linter' is fair. Creative's 'invisible' is also fair. Solid utility, not a flagship project."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin dropped to 7 admitting it's 'a mature problem space.' Docker optimization is respected and invisible. No story, no audience hook, no content flywheel. Pure behind-the-scenes work."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Sysadmin dropped to 7, acknowledging it's a mature problem space. Docker optimization is expected competency for DevOps roles — it's table stakes, not a differentiator. The AI analysis angle makes it more than a linter, but the signal is 'competent' not 'exceptional.' Supporting piece."
+    },
+    "composite": 5.4,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-304",
+    "title": "CI/CD Pipeline Template Library",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping to 7. HiringMgr said 'table stakes, not a differentiator.' Ouch, but fair. Every DevOps engineer has CI/CD experience. The templates save real time but they don't demonstrate depth. Utility without novelty."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin dropped to 7. HiringMgr said 'table stakes.' Sharing CI/CD templates as open source gets some visibility, but it's commodity work. Not content, not brand, not differentiating."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Dropping to 5. Table stakes for DevOps. Every DevOps engineer has CI/CD experience. A template library doesn't demonstrate depth — it demonstrates you've done the job. That's necessary but not sufficient. Won't stop the scroll."
+    },
+    "composite": 5.3,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-061",
+    "title": "Technical Tutorial Generator",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 4. Generated tutorials lack the human voice and pedagogical structure that makes tutorials worth reading. Creative says 'the recursive hook gets shared.' Recursive hooks don't compensate for mediocre instructional design. Tutorials need a teacher, not a generator."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping from 8 to 7. Sysadmin dropped to 4 saying generated tutorials lack 'human voice and pedagogical structure.' He has a point -- fully auto-generated tutorials are mediocre. But as a first-draft tool that Justin then refines with his voice? That's a content multiplier. The recursive hook of 'I used AI to write a tutorial about AI' still holds. Conceding a point for the quality concern."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Generated tutorials lack the pedagogical quality of human-authored ones. A hiring manager reading AI-generated tutorials can tell. The tool demonstrates AI integration but questions judgment — why generate mediocre tutorials when you could write good ones? The recursive hook Creative loves doesn't offset the quality concern."
+    },
+    "composite": 5.3,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-321",
+    "title": "Dotfiles Manager with Machine Profiles",
+    "sysadmin": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping to 7. HiringMgr said 'the most common personal infrastructure project in existence' with a 'low' resume impact. That stung because it's true. I'd still use a Claude-enhanced dotfiles manager that understands machine context. But it won't get me hired. Personal utility, not portfolio material."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Sysadmin dropped to 7. HiringMgr said 'the most common personal infrastructure project in existence' with low resume impact. Dotfiles posts get engagement in dev circles -- it's a small but passionate community. But it's a narrow play that won't grow the brand significantly."
+    },
+    "hiring_mgr": {
+      "score": 4,
+      "resume_impact": "low",
+      "argument": "Dropping to 4. Sysadmin dropped to 7 and admitted 'it won't get me hired.' When even the sysadmin agent concedes the resume value is low, I have to respect that. The most common personal infrastructure project in existence. Every sysadmin has one. None of them lead with it on their resume."
+    },
+    "composite": 5.2,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-404",
+    "title": "Twitch Clip to TikTok Pipeline",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 4. Creative says 'distribution is HOW you get big.' But distribution of what? You need clips worth distributing before you need a distribution pipeline. HiringMgr gave it 4 with 'low' resume impact. Cart before the horse remains my position."
+    },
+    "creative": {
+      "score": 8,
+      "flavor_vote": "approve",
+      "argument": "Dropping from 9 to 8. Sysadmin dropped to 4 and said 'cart before the horse.' HiringMgr gave 4 with low resume impact. I'm conceding a point because they're right that you need clips worth distributing. But the pipeline is how drinkThatOJ goes from one platform to many. Distribution infrastructure is a valid investment when you're building toward content creation. Not as urgent as I made it in Round 2, but still valuable."
+    },
+    "hiring_mgr": {
+      "score": 4,
+      "resume_impact": "low",
+      "argument": "Holding at 4. Creative at 8. Content distribution tooling is irrelevant to Support/DevOps hiring. A hiring manager sees this and thinks 'content creator' not 'operations engineer.' The technical pipeline is interesting but the domain is completely off-target for the job search. Cart before the horse — you need content worth distributing."
+    },
+    "composite": 5.2,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-110",
+    "title": "On-Call Rotation Manager",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 6. PagerDuty handles most of this. The burnout tracking is the differentiator but it's a feature, not a product. HiringMgr gave it 7 for the 'human side of operations' signal. I'll concede the resume value but operationally, I'd just use PagerDuty."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin dropped to 6 admitting PagerDuty handles most of this. On-call scheduling is team operations with zero content potential. The burnout tracking angle has some blog post potential but the tool itself is invisible."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. PagerDuty handles most of this. The burnout tracking angle shows awareness of the human side of operations — that's a positive signal. But building a PagerDuty competitor as a portfolio project raises the 'why not just use PagerDuty' question. The burnout feature is a feature, not a product."
+    },
+    "composite": 5.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-135",
+    "title": "Service Dependency Health Checker",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 6. I said it in Round 2 — health checks are table stakes. Scaffolding them with Claude is a 2-hour task. The scope is too small to impress. HiringMgr gave it 7 for 'holistic system reliability thinking.' Generous reading of a small project."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin dropped to 6 and admitted 'the scope is too small to impress.' Health checks are table stakes infrastructure. Important, invisible, and not content. When even Sysadmin says the scope is small, it's small."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Health checks are table stakes. Sysadmin says scaffolding them with Claude is a 2-hour task. A hiring manager sees holistic system reliability thinking but the scope is too small to impress. Better as a feature of a larger monitoring project."
+    },
+    "composite": 5.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-212",
+    "title": "AI API Documentation Generator",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 4. Swagger, Redocly, and a dozen others. The crowded market is not an opportunity — it's a warning. HiringMgr says 'the AI angle makes it more than Swagger.' Barely. The differentiation is thin and the competition is funded."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Sysadmin dropped to 4 citing the crowded market. The interactive docs are nice but this is infrastructure work. HiringMgr said 'the AI angle makes it more than Swagger.' Maybe, but barely."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Swagger, Redocly, and others are established. The AI angle makes it slightly more than Swagger, but the differentiation is thin and the competition is funded. A hiring manager who uses Swagger daily will wonder about your market awareness. Supporting piece at most."
+    },
+    "composite": 5.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-303",
+    "title": "Docker Image Security Scanner",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 5. Trivy and Snyk are good and free. HiringMgr gave it 7 with 'high' resume impact for DevSecOps signal. I respect that framing, but building a worse version of Trivy doesn't demonstrate you understand what Trivy does — it demonstrates you didn't check if Trivy exists."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin dropped to 5 citing Trivy and Snyk. Security findings make decent content -- 'I scanned popular Docker images and found these vulnerabilities' -- but the scanner itself is invisible. The findings are the content, not the tool."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Sysadmin dropped to 5 — 'building a worse version of Trivy doesn't demonstrate you understand what Trivy does.' That's a fair criticism from a practitioner. The DevSecOps signal is there but the market awareness gap undermines it. A hiring manager who knows Trivy exists will question the judgment."
+    },
+    "composite": 5.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-306",
+    "title": "Kubernetes Manifest Generator from Docker Compose",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 6. Kompose exists. The AI-enhanced translation with proper resource limits and probes would be useful, but HiringMgr's right that it's 'solid but won't stop the scroll.' The market overlap is the problem."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin dropped to 6. Manifest conversion is infrastructure plumbing. Kompose exists. Nobody's creating content about their K8s manifests. Reject."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Kompose exists. The AI-enhanced translation with proper resource limits and probes adds value, but 'I built a better Kompose' isn't a strong portfolio pitch. Solid engineering, limited differentiation."
+    },
+    "composite": 5.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-340",
+    "title": "Automated Security Patch Planner",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 6. A generated plan still needs significant human review. The prioritization depends on specific infrastructure and risk tolerance. HiringMgr says 'automates what others manually track in spreadsheets.' True, but the automation is partial — it's a starting point, not autopilot."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin dropped to 6. Patch planning is server maintenance scheduling. Important for ops teams, invisible to everyone else. The content potential is zero."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Sysadmin dropped to 6 — the generated plan still needs significant human review. Automating what others manually track in spreadsheets is the right framing, but the automation is partial. A hiring manager sees security awareness but questions the completeness."
+    },
+    "composite": 5.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-370",
+    "title": "Database Query Performance Dashboard",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 6. Significant overlap with pganalyze and similar tools. HiringMgr says 'modest supporting evidence.' I agree. A custom dashboard without a clear reason to not use pganalyze is redundant engineering. Build what doesn't exist, not what already works."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin dropped to 6 citing overlap with pganalyze. DBA dashboards are internal tools. Deeply technical, deeply invisible. Sysadmin said 'build what doesn't exist, not what already works.' For once, his pragmatism aligns with my content argument."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Significant overlap with pganalyze and similar tools. Sysadmin says 'build what doesn't exist, not what already works.' A custom dashboard without a clear reason to not use existing tools is redundant engineering. Modest supporting evidence for database skills."
+    },
+    "composite": 5.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-363",
+    "title": "Cloud Cost Dashboard with Forecasting",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 6. Overlaps with idea-134 and idea-305. Three cost-related ideas in the top 100 is too many. The forecasting angle adds value but pick one cost tool and do it well. This would be a feature of idea-134, not a separate project."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin dropped to 6 noting overlap with idea-134 and idea-305. Three cost tools in the top 100 is two too many. Internal financial dashboards are invisible infrastructure. Pick one and tell the savings story."
+    },
+    "hiring_mgr": {
+      "score": 6,
+      "resume_impact": "medium",
+      "argument": "Dropping to 6. Three cost-related ideas in the top 100 is redundant. This overlaps with idea-134 and idea-305. Pick one cost tool. The forecasting angle adds value but it should be a feature of the anomaly detector, not a separate project. Portfolio dilution."
+    },
+    "composite": 5.1,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-154",
+    "title": "Community FAQ Bot Builder",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 5. Same maintenance concern as the troubleshooting chatbot. FAQ bots with stale answers are worse than no bot. Without an auto-update mechanism from the community's actual questions, this rots. HiringMgr says 'lighter version of the troubleshooting chatbot.' Lighter and with the same fatal flaw."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 5. Sysadmin dropped to 5, sharing my maintenance concern. FAQ bots reduce mod work without producing content. Useful but not a brand play."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Dropping to 5. Same maintenance concern as the troubleshooting chatbot — FAQ bots with stale answers erode trust. Without an auto-update mechanism, this is a time bomb. A hiring manager might ask 'how does it stay current?' and if the answer is 'it doesn't,' the project becomes a liability example."
+    },
+    "composite": 5,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-003",
+    "title": "FastAPI Boilerplate Scaffold CLI",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 6. HiringMgr says 'scaffold CLIs are common.' They are. I've scaffolded the same project a dozen times, but so has everyone else. The opinionated choices are the differentiator, and opinions need justification to be convincing."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Holding at 4. Sysadmin dropped to 6. Scaffolding tools are commoditized. The opinionated choices could be mild content ('why I structure every FastAPI project this way') but the tool itself isn't brand-building."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Dropping to 5. Scaffold CLIs are common. Every framework has one. The opinionated choices could differentiate, but a hiring manager sees 'built a project scaffold' and files it under 'expected competency.' Won't hurt, won't help. Table stakes."
+    },
+    "composite": 5,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-269",
+    "title": "Personal API: Justin-as-a-Service",
+    "sysadmin": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Dropping to 3. Demo-ware. A novelty API nobody calls after the first week. Creative says 'the novelty IS the content.' The novelty wears off in a day. HiringMgr says 'personality signal, not competency signal.' Exactly. Build something that solves a problem, not something that gets a one-day laugh."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping from 8 to 7. Sysadmin dropped to 3 calling it 'demo-ware.' HiringMgr said 'personality signal, not competency signal.' Fair criticisms. But 'I turned myself into an API' is still a hook that developers love. The novelty wears off, but the initial attention spike is real. Conceding a point because the long-term value is low, but the content splash on launch is genuine."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Creative at 7, Sysadmin at 3. The novelty gets a laugh in an interview. Maybe. But novelty wears off fast and a hiring manager is evaluating competency, not comedy. 'I built an API that returns facts about me' is personality signal, not engineering signal. Fun side project, not a portfolio lead."
+    },
+    "composite": 5,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-436",
+    "title": "Interactive Tutorial Builder",
+    "sysadmin": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Dropping to 3. The scope creep potential is enormous. Code sandboxes, quizzes, progress tracking — this is a product, not a project. Creative says it 'could monetize.' So could a SaaS, but you need six months and a team. HiringMgr says 'more DevRel than Support/DevOps.' Off-target for the resume."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping from 8 to 7. Sysadmin dropped to 3 citing scope creep. HiringMgr said 'more DevRel than Support/DevOps.' Both valid. Interactive tutorials are gold-standard educational content, but the build complexity is high and it's off-target for resume purposes. The content product COULD monetize, but 'could' isn't 'will.' Conceding ground on feasibility."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Sysadmin dropped to 3 citing scope creep. The DevRel signal is there but it's tangential to Support/DevOps hiring. A hiring manager for the target roles sees educational tooling and thinks 'that's a different job.' Good project for a DevRel application. Wrong signal for the current job search."
+    },
+    "composite": 5,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-460",
+    "title": "AI Pair Programming Session Recorder",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 4. Recording is the easy part. Extracting 'what decisions were made and why' from a coding session is the hard part, and I'm not convinced it works reliably. HiringMgr says 'better if it generates insights, not just records.' Exactly — and generating insights is the unsolved problem."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping from 7 to 6. Sysadmin dropped to 4, and his point about the hard part being insight extraction, not recording, is correct. 'What AI actually does during a coding session' is interesting content but the tool needs to reliably extract insights to be worth documenting. The meta-content angle exists but is weaker than I thought."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Holding at 5. Recording is easy. Extracting actionable insights from pair programming sessions is the unsolved problem. A hiring manager sees the concept and thinks 'interesting idea, did it work?' If the answer is 'it records sessions,' that's not enough. If the answer is 'it generates decision logs and identifies knowledge transfer gaps,' that's impressive. The execution determines everything."
+    },
+    "composite": 5,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-431",
+    "title": "Terminal Recording and Playback Tool",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 5. Asciinema exists and works. Without a clear differentiator — Claude-enhanced annotations, automatic narration — this is reinventing a wheel that already rolls fine. HiringMgr agrees: 'reinventing the wheel unless it has a compelling AI angle.'"
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping from 7 to 6. Sysadmin dropped to 5, citing Asciinema. He's right that without a clear differentiator, this is reinventing a wheel. But terminal recordings ARE the best way to demonstrate CLI tools in blog posts and READMEs. The demo value is real even if the engineering novelty is low. Conceding ground on differentiation."
+    },
+    "hiring_mgr": {
+      "score": 4,
+      "resume_impact": "low",
+      "argument": "Dropping to 4. Asciinema exists and works. Without a compelling AI differentiation — automatic annotation, narration, key-moment detection — this is reinventing the wheel. A hiring manager who knows Asciinema exists will wonder why you built this. The ones who don't won't be impressed by the category."
+    },
+    "composite": 4.9,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-088",
+    "title": "Portfolio Project Write-Up Generator",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 4. A hiring manager reading AI-generated project descriptions can tell. HiringMgr literally said 'a hiring manager cares about the projects, not the tool that described them.' When the HiringMgr agent says your project doesn't impress hiring managers, listen."
+    },
+    "creative": {
+      "score": 7,
+      "flavor_vote": "approve",
+      "argument": "Dropping from 8 to 7. Sysadmin dropped to 4, and HiringMgr said 'a hiring manager cares about the projects, not the tool that described them.' That landed. But polished write-ups still serve the brand -- they live on the portfolio site, get shared on LinkedIn, and demonstrate craft. The tool produces the marketing for every other project. Conceding a point for the meta-tool concern."
+    },
+    "hiring_mgr": {
+      "score": 4,
+      "resume_impact": "low",
+      "argument": "Dropping to 4. A hiring manager cares about the projects, not the tool that described them. And AI-generated project descriptions are increasingly detectable. This signals 'I used AI to describe my work' which is fine as a workflow but terrible as a portfolio piece. Build the projects. Write about them yourself."
+    },
+    "composite": 4.9,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-050",
+    "title": "Multi-Stage Docker Build Optimizer",
+    "sysadmin": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 6. Overlaps heavily with idea-002 (Dockerfile Optimizer). The multi-stage focus is niche. HiringMgr says 'container expertise beyond basics.' But building two Docker optimization tools is redundant. Pick one and go deep."
+    },
+    "creative": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Holding at 3. Sysadmin dropped to 6 noting overlap with idea-002. Docker optimization is invisible. The before/after image size could be a tweet, barely. Sysadmin said 'pick one and go deep.' I agree -- and even one Docker optimizer is a content zero."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Dropping to 5. Overlaps with idea-002 (Dockerfile Optimizer). Building two Docker optimization tools is redundant in a portfolio. The multi-stage focus is niche. Pick one Docker project and go deep. This one loses to idea-002 on breadth."
+    },
+    "composite": 4.7,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-243",
+    "title": "AI Slack Channel Summarizer",
+    "sysadmin": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 5. Slack itself is adding summarization. The market is moving underneath this idea. HiringMgr says 'every ops team drowns in Slack.' True today, less true next year. Building on a platform that's absorbing your feature is a losing race."
+    },
+    "creative": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping from 5 to 4. Sysadmin dropped to 5 and said 'Slack itself is adding summarization.' He's right -- building on a platform that's absorbing your feature is a losing race. The custom approach has diminishing returns. It's a feature that's becoming built-in."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Dropping to 5. Slack itself is adding summarization features. Building on a platform that's absorbing your feature is a losing race. A hiring manager who uses Slack's built-in summary will wonder why you built a standalone tool. The market has moved under this idea."
+    },
+    "composite": 4.7,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-199",
+    "title": "Community Code Review Bot",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 4. The chicken-and-egg problem is fatal. Without participants, it's infrastructure for nobody. HiringMgr says 'the community angle differentiates slightly.' Slightly isn't enough when the project needs a community that doesn't exist yet."
+    },
+    "creative": {
+      "score": 5,
+      "flavor_vote": "neutral",
+      "argument": "Dropping from 6 to 5. Sysadmin dropped to 4 citing the chicken-and-egg problem. He's right -- without a community already engaged, the bot has nobody to serve. The teaching moments are content-worthy but you need participants first. Conceding ground."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Dropping to 5. The chicken-and-egg problem is fatal for portfolio credibility. A tool that needs a community that doesn't exist yet is infrastructure for nobody. A hiring manager asks 'how many people use it?' and the answer determines everything. Without users, it's a demo."
+    },
+    "composite": 4.7,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-206",
+    "title": "AI-Powered Technical Writing Assistant",
+    "sysadmin": {
+      "score": 3,
+      "flavor_vote": "reject",
+      "argument": "Dropping to 3. This is ChatGPT with a technical writing system prompt. Grammarly, Notion AI, Claude itself — the standalone tool adds nothing. Creative calls me reductive. HiringMgr says 'AI writing assistants are common projects.' When even the HiringMgr says it's common, it's commodity. Reject."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping from 7 to 6. Sysadmin dropped to 3 and HiringMgr said 'AI writing assistants are common projects.' They're both right that the market is saturated. Technical writing is a skill gap with a large audience, but ChatGPT, Grammarly, and Notion AI already serve it. The standalone tool needs a sharper differentiator. Conceding ground."
+    },
+    "hiring_mgr": {
+      "score": 5,
+      "resume_impact": "medium",
+      "argument": "Dropping to 5. This is ChatGPT with a technical writing system prompt. The standalone tool adds nothing that Claude, Grammarly, or Notion AI doesn't already do. A hiring manager sees a commodity project in a saturated space. Low differentiation, low signal."
+    },
+    "composite": 4.7,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  },
+  {
+    "id": "idea-202",
+    "title": "AI Resume Tailor Tool",
+    "sysadmin": {
+      "score": 4,
+      "flavor_vote": "neutral",
+      "argument": "Dropping to 4. Personal utility for a week during job hunting, then it sits idle. HiringMgr said 'meta-hiring. A hiring manager sees focused on getting hired, not on building things.' That's the death sentence for a portfolio piece. Don't show the hiring manager a tool for getting hired — show them a tool for doing the work."
+    },
+    "creative": {
+      "score": 6,
+      "flavor_vote": "neutral",
+      "argument": "Dropping from 7 to 6. HiringMgr's 'meta-hiring' critique landed. Sysadmin dropped to 4. The audience is massive and personally invested, but showing a hiring manager a tool for getting hired sends the wrong signal. The content angle ('AI rewrote my resume and here's what happened') still has some viral potential, but less than I credited in Round 2."
+    },
+    "hiring_mgr": {
+      "score": 4,
+      "resume_impact": "low",
+      "argument": "Dropping to 4. Sysadmin dropped to 4, echoing my Round 2 concern. A hiring manager sees a resume optimization tool and thinks 'this person is focused on getting hired, not on building things.' That's the death sentence for a portfolio piece. Meta-hiring tools signal desperation, not capability. Build things that solve operational problems."
+    },
+    "composite": 4.6,
+    "flavor_conflict": false,
+    "status": "eliminated"
+  }
+]
