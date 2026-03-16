@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "idea-001",
+    "title": "Claude Code Git Hook Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "A 200-person SaaS would see this and think 'understands developer workflow automation.' Solid CLI tool but every dev has one. The Claude Code integration elevates it slightly."
+  },
+  {
+    "id": "idea-002",
+    "title": "Dockerfile Optimizer Agent",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "A DevOps hiring manager at a growth-stage startup sees this and immediately thinks 'this person understands container optimization at a production level.' Docker + AI integration is 2025 gold."
+  },
+  {
+    "id": "idea-003",
+    "title": "FastAPI Boilerplate Scaffold CLI",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Shows FastAPI depth which is on every modern Python job req. But scaffolding tools are common portfolio items. The production-readiness angle (auth, CORS, migrations) saves it."
+  },
+  {
+    "id": "idea-004",
+    "title": "PR Description Auto-Writer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "GitHub Actions + AI = exactly what a lean engineering team wants to see. A mid-size SaaS would see this and think 'this person automates the tedious stuff that slows us down.'"
+  },
+  {
+    "id": "idea-005",
+    "title": "Dependency Upgrade Planner",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Shows operational maturity. Any support engineer who has dealt with dependency hell would appreciate this. Practical but not flashy enough to lead a portfolio."
+  },
+  {
+    "id": "idea-006",
+    "title": "Environment Variable Auditor",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "A founder-led startup would see this and think 'this person has been burned by missing env vars in prod.' Shows operational thinking. Good texture piece."
+  },
+  {
+    "id": "idea-007",
+    "title": "Test Coverage Gap Finder",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Testing tools show maturity. A hiring manager sees this and thinks 'they care about quality.' But coverage tools are well-trodden ground."
+  },
+  {
+    "id": "idea-008",
+    "title": "Regex Explainer and Builder CLI",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Cute utility but a hiring manager at a 100-person company won't stop scrolling for a regex tool. It's a weekend project signal, not a portfolio lead."
+  },
+  {
+    "id": "idea-009",
+    "title": "API Rate Limiter Config Generator",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Rate limiting + Redis + FastAPI is exactly the stack a mid-size SaaS runs. Shows production systems thinking. A support engineer who understands rate limiting is rare and valuable."
+  },
+  {
+    "id": "idea-010",
+    "title": "Codebase Onboarding Doc Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Shows communication skills alongside technical depth. A hiring manager would think 'this person helps teams scale.' Good for support engineering roles specifically."
+  },
+  {
+    "id": "idea-011",
+    "title": "SQL Migration Reviewer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Any company running Postgres in production has been burned by bad migrations. This screams 'I understand production databases.' A DevOps manager would love to see this."
+  },
+  {
+    "id": "idea-012",
+    "title": "GitHub Actions Workflow Debugger",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "CI/CD debugging is a daily pain point at every company. A 200-person SaaS would see this and think 'this person lives in the infrastructure we actually use.'"
+  },
+  {
+    "id": "idea-013",
+    "title": "Config File Translator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Useful utility but feels like a feature, not a product. Docker-compose to K8s is the only translation that would make a DevOps manager pause."
+  },
+  {
+    "id": "idea-014",
+    "title": "Dead Code Eliminator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Static analysis is interesting but existing tools (vulture, etc.) cover this. Shows code quality awareness but won't differentiate."
+  },
+  {
+    "id": "idea-015",
+    "title": "Error Message Style Guide Enforcer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "This is sneaky good for support engineering roles. A hiring manager would think 'this person understands the end-user experience of errors.' Unique portfolio angle."
+  },
+  {
+    "id": "idea-016",
+    "title": "Changelog Generator from Git History",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Standard dev tooling. Every team needs it but there are dozens of these. Won't make a hiring manager stop scrolling."
+  },
+  {
+    "id": "idea-017",
+    "title": "Mock Data Factory CLI",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Useful for testing but feels like a utility. A hiring manager would note it adds texture but wouldn't lead with it."
+  },
+  {
+    "id": "idea-018",
+    "title": "README Template Engine",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "READMEs are important but a README generator is meta and unexciting to a hiring committee. Shows documentation awareness at least."
+  },
+  {
+    "id": "idea-019",
+    "title": "Makefile Generator for Python Projects",
+    "hiring_score": 5,
+    "resume_impact": "low",
+    "argument": "Too small for portfolio impact. Every Python dev has Makefile opinions. This is table stakes, not differentiating."
+  },
+  {
+    "id": "idea-020",
+    "title": "API Client SDK Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Shows understanding of API design patterns. A platform team hiring manager would appreciate this. The typed output with error handling shows production thinking."
+  },
+  {
+    "id": "idea-021",
+    "title": "Git Bisect Automation Helper",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Clever but niche. A debugging tool shows problem-solving skills but the audience who would be impressed by this is narrow."
+  },
+  {
+    "id": "idea-022",
+    "title": "Monorepo Dependency Graph Visualizer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Architecture visualization tools show systems thinking. A tech lead reviewing portfolios would appreciate this. The visual output makes it demo-friendly."
+  },
+  {
+    "id": "idea-023",
+    "title": "CLI Argument Parser Generator",
+    "hiring_score": 5,
+    "resume_impact": "low",
+    "argument": "Too generic. Every CLI tool needs argument parsing but generating the parser isn't impressive enough to a hiring manager screening 50 resumes."
+  },
+  {
+    "id": "idea-024",
+    "title": "Code Review Checklist Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Shows process awareness. A support engineering manager would think 'this person understands quality gates.' But it's a small tool."
+  },
+  {
+    "id": "idea-025",
+    "title": "Python Type Annotation Backfiller",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Type safety is a real concern at scale. A 200-person company migrating to typed Python would see this and think 'this person can help with our migration.'"
+  },
+  {
+    "id": "idea-026",
+    "title": "Docker Compose Service Diagram Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Visual infrastructure documentation is always valuable. Shows Docker depth and communication ability. Good complement to other DevOps portfolio pieces."
+  },
+  {
+    "id": "idea-027",
+    "title": "Commit Message Linter and Rewriter",
+    "hiring_score": 5,
+    "resume_impact": "low",
+    "argument": "Git hooks are table stakes. Conventional commits tooling exists everywhere. Won't move the needle on a resume."
+  },
+  {
+    "id": "idea-028",
+    "title": "Shell Script to Python Converter",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "A sysadmin-to-DevOps transition story in one project. A hiring manager would think 'this person modernizes legacy infrastructure.' Relevant to the target roles."
+  },
+  {
+    "id": "idea-029",
+    "title": "Postman Collection to pytest Converter",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Shows testing maturity and API understanding. A QA-adjacent support engineer role would value this highly. Practical and demonstrable."
+  },
+  {
+    "id": "idea-030",
+    "title": "Cron Expression Builder and Explainer",
+    "hiring_score": 5,
+    "resume_impact": "low",
+    "argument": "Small utility. Hiring managers have seen dozens of these. It's a nice CLI toy but won't differentiate in a portfolio review."
+  },
+  {
+    "id": "idea-031",
+    "title": "SQLAlchemy Model Generator from Existing DB",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Database tooling shows backend depth. A company running Postgres + SQLAlchemy (which is many) would see direct relevance."
+  },
+  {
+    "id": "idea-032",
+    "title": "Pydantic Model Generator from JSON Samples",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Pydantic v2 is everywhere in modern Python. Shows you're current with the ecosystem. A FastAPI shop would appreciate this."
+  },
+  {
+    "id": "idea-033",
+    "title": "Local Dev SSL Certificate Manager",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Shows infrastructure awareness but local dev tools are hard to verify impact. A sysadmin would appreciate the thinking."
+  },
+  {
+    "id": "idea-034",
+    "title": "React Component Prop Documenter",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "React documentation tools are common. Unless applying to a frontend-heavy role, this won't resonate with DevOps/support hiring managers."
+  },
+  {
+    "id": "idea-035",
+    "title": "FastAPI to OpenAPI Spec Enhancer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "API documentation quality matters to every team. Shows FastAPI depth and communication skills. A platform team would value this."
+  },
+  {
+    "id": "idea-036",
+    "title": "VS Code Extension Settings Sync Tool",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Personal productivity tool. A hiring manager can't verify it works or that anyone uses it. VS Code already has settings sync built in."
+  },
+  {
+    "id": "idea-037",
+    "title": "Feature Flag Configuration Generator",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Feature flags are how modern SaaS companies ship safely. A 200-person company would see this and think 'this person understands progressive delivery.' High signal."
+  },
+  {
+    "id": "idea-038",
+    "title": "HTTP Request Replay Tool",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Debugging production issues with request replay shows operational maturity. A support engineer who can replay and diagnose is valuable."
+  },
+  {
+    "id": "idea-039",
+    "title": "Multi-Repo Changelog Aggregator",
+    "hiring_score": 5,
+    "resume_impact": "low",
+    "argument": "Niche utility. Most companies use monorepos or have existing solutions. Won't make a hiring manager pause."
+  },
+  {
+    "id": "idea-040",
+    "title": "Python Poetry to UV Migration Script",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Shows you're current with Python tooling trends. UV is hot right now. But migration scripts are one-shot tools, hard to showcase ongoing value."
+  },
+  {
+    "id": "idea-041",
+    "title": "JWT Debugger and Generator CLI",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Auth tooling shows security awareness. Every support engineer deals with JWT issues. Useful but jwt.io exists."
+  },
+  {
+    "id": "idea-042",
+    "title": "Database Seed File Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Development workflow tool. Shows database understanding but seed generators don't excite hiring managers."
+  },
+  {
+    "id": "idea-043",
+    "title": "API Endpoint Security Scanner",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "Security scanning is gold on a resume. A CISO or engineering manager would see this and think 'this person proactively finds vulnerabilities.' Extremely relevant for support/DevOps."
+  },
+  {
+    "id": "idea-044",
+    "title": "WebSocket Testing Harness Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "WebSocket testing is a real gap in most teams. Shows modern protocol understanding. A real-time app company would value this highly."
+  },
+  {
+    "id": "idea-045",
+    "title": "Nginx Config Generator for FastAPI",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Production deployment knowledge. A DevOps manager sees Nginx + FastAPI + SSL and thinks 'this person can ship to production.' Practical and relevant."
+  },
+  {
+    "id": "idea-046",
+    "title": "Python Async Refactor Assistant",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Async Python is a real skill gap. A company with async performance issues would see this and think 'this person can help us scale.'"
+  },
+  {
+    "id": "idea-047",
+    "title": "GitHub Issue Template Generator",
+    "hiring_score": 5,
+    "resume_impact": "low",
+    "argument": "Too small. Issue templates are important but generating them isn't a portfolio-worthy project. It's a feature, not a product."
+  },
+  {
+    "id": "idea-048",
+    "title": "Log Format Standardizer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Structured logging is operationally critical. A DevOps manager would see this and think 'this person understands observability.' Good ops signal."
+  },
+  {
+    "id": "idea-049",
+    "title": "CORS Policy Generator and Tester",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "CORS is a common support ticket topic. Shows understanding of web security basics but the scope is small."
+  },
+  {
+    "id": "idea-050",
+    "title": "Multi-Stage Docker Build Optimizer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Container optimization is a real DevOps skill. A hiring manager would see this and think 'this person will reduce our Docker image sizes and CI times.' Production-grade thinking."
+  },
+  {
+    "id": "idea-051",
+    "title": "Substack Post Scheduler Pipeline",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Content automation shows initiative but a hiring manager at a SaaS company won't weight this heavily. It demonstrates Notion API skills which adds some technical texture."
+  },
+  {
+    "id": "idea-052",
+    "title": "Blog Post to Twitter Thread Converter",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Content repurposing tools are pure content creator territory. A DevOps hiring manager would skip past this. No technical depth signal."
+  },
+  {
+    "id": "idea-053",
+    "title": "YouTube Video Script Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Script generation is content work, not engineering. A technical hiring manager wouldn't see this as relevant to support or DevOps roles."
+  },
+  {
+    "id": "idea-054",
+    "title": "Substack Analytics Dashboard",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "The dashboard-building aspect shows data pipeline skills. If it uses FastAPI + Postgres + React, it demonstrates a real stack. The Substack angle is secondary."
+  },
+  {
+    "id": "idea-055",
+    "title": "Newsletter Content Repurposer",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Pure content tooling. A hiring manager screening for support engineer roles would see this as a hobby project, not a professional signal."
+  },
+  {
+    "id": "idea-056",
+    "title": "Podcast Show Notes Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Whisper integration shows AI pipeline skills. The audio processing angle has some technical merit. A hiring manager might note the ML integration."
+  },
+  {
+    "id": "idea-057",
+    "title": "Content Calendar Auto-Planner",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Planning content isn't engineering. A technical hiring manager would see zero relevance to the support or DevOps roles they're filling."
+  },
+  {
+    "id": "idea-058",
+    "title": "Twitch Stream Recap Generator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Transcript processing has some technical merit but the Twitch angle reads as hobby, not professional. A hiring manager would move on."
+  },
+  {
+    "id": "idea-059",
+    "title": "SEO Blog Post Optimizer",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "SEO optimization is marketing, not engineering. No signal for support or DevOps roles. Would actually dilute a technical portfolio."
+  },
+  {
+    "id": "idea-060",
+    "title": "Ghost to Substack Migration Tool",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Data migration tools show real engineering skill. A hiring manager might think 'this person can handle platform migrations.' The content angle is secondary to the migration engineering."
+  },
+  {
+    "id": "idea-061",
+    "title": "Technical Tutorial Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Shows communication skills alongside code reading ability. A support engineering role values people who can write docs. But it's content, not tooling."
+  },
+  {
+    "id": "idea-062",
+    "title": "Email Course Drip Sequence Builder",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Email marketing automation isn't relevant to DevOps or support roles. A hiring manager would see this as off-target."
+  },
+  {
+    "id": "idea-063",
+    "title": "Markdown to Slide Deck Converter",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Shows technical communication skills. A hiring manager would note the tooling aspect. reveal.js/Marp knowledge isn't useless but won't lead."
+  },
+  {
+    "id": "idea-064",
+    "title": "Content Idea Brainstorm Pipeline",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "Idea generation isn't engineering. A hiring manager would skip this entirely. No technical depth to evaluate."
+  },
+  {
+    "id": "idea-065",
+    "title": "Substack Series Outline Generator",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "Content planning is invisible to a technical hiring manager. This signals 'content creator' not 'engineer.'"
+  },
+  {
+    "id": "idea-066",
+    "title": "Cross-Platform Content Syndication Bot",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "API integration across multiple platforms shows real engineering. A hiring manager would see multi-API orchestration skills. The content angle is just the domain."
+  },
+  {
+    "id": "idea-067",
+    "title": "Writing Voice Consistency Checker",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "NLP analysis has technical merit but the application is too niche for a technical portfolio. A hiring manager wouldn't know what to do with this."
+  },
+  {
+    "id": "idea-068",
+    "title": "Interview Content Extractor",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Transcript processing is mildly technical but the output is content. A hiring manager filling a DevOps role would skip past this."
+  },
+  {
+    "id": "idea-069",
+    "title": "Product Hunt Launch Content Kit",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Marketing content generation. Zero relevance to support or DevOps roles. Would confuse a hiring manager about your career focus."
+  },
+  {
+    "id": "idea-070",
+    "title": "Notion to Static Site Publisher",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Full-stack project with API integration, static site generation, and deployment pipeline. A hiring manager would see this as a real shipping project. The Notion angle shows integration skills."
+  },
+  {
+    "id": "idea-071",
+    "title": "Case Study Template Engine",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Portfolio presentation skills matter. A hiring manager would appreciate someone who can write case studies, but the tool itself is small."
+  },
+  {
+    "id": "idea-072",
+    "title": "DevLog Auto-Formatter",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Dev logging is personal productivity. A hiring manager can't evaluate the impact. Too personal to be a portfolio piece."
+  },
+  {
+    "id": "idea-073",
+    "title": "Changelog to Blog Post Converter",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Content transformation is lightweight engineering. A hiring manager would note communication awareness but wouldn't weight it heavily."
+  },
+  {
+    "id": "idea-074",
+    "title": "Micro-Content Batch Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Social media content generation is marketing work. No signal for technical hiring. Would dilute a DevOps portfolio."
+  },
+  {
+    "id": "idea-075",
+    "title": "Technical Glossary Builder",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Documentation tooling shows thoroughness but a glossary builder is too small for portfolio impact. Nice texture, not a lead."
+  },
+  {
+    "id": "idea-076",
+    "title": "AI Image Prompt Library for Blog Posts",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "Prompt engineering for images isn't systems engineering. A DevOps hiring manager would see zero relevance."
+  },
+  {
+    "id": "idea-077",
+    "title": "Substack A/B Subject Line Tester",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "A/B testing infrastructure has some merit but the email subject line application is too narrow for a technical portfolio."
+  },
+  {
+    "id": "idea-078",
+    "title": "Content Pillar Strategy Builder",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "Marketing strategy isn't engineering. A hiring manager would skip this. No technical depth."
+  },
+  {
+    "id": "idea-079",
+    "title": "RSS Feed Aggregator and Summarizer",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Data pipeline with AI summarization shows real engineering. RSS processing, scheduling, and NLP integration are legitimate technical work."
+  },
+  {
+    "id": "idea-080",
+    "title": "Conference Talk Proposal Generator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Shows ambition but generating CFPs isn't engineering. A hiring manager might note the initiative but wouldn't weight it technically."
+  },
+  {
+    "id": "idea-081",
+    "title": "Landing Page Copy Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Copywriting tools are marketing domain. A DevOps or support hiring manager wouldn't see relevance."
+  },
+  {
+    "id": "idea-082",
+    "title": "Video Description and Tag Optimizer",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "YouTube SEO is content marketing. No technical signal for support or DevOps roles."
+  },
+  {
+    "id": "idea-083",
+    "title": "Weekly Digest Email Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Multi-source aggregation shows data pipeline skills. If built with proper API integrations, it demonstrates real engineering."
+  },
+  {
+    "id": "idea-084",
+    "title": "Notion Knowledge Base Article Writer",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Knowledge base tooling is directly relevant to support engineering. A hiring manager would think 'this person builds the tools support teams need.'"
+  },
+  {
+    "id": "idea-085",
+    "title": "Comment Response Template Library",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Template generation is lightweight. A hiring manager wouldn't see this as a meaningful technical project."
+  },
+  {
+    "id": "idea-086",
+    "title": "Long-Form to Short-Form Video Script Adapter",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Content adaptation isn't engineering. No signal for technical roles."
+  },
+  {
+    "id": "idea-087",
+    "title": "Automated Proofreader for Technical Posts",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Technical accuracy validation shows depth. Code validation and API checking have real engineering merit."
+  },
+  {
+    "id": "idea-088",
+    "title": "Portfolio Project Write-Up Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Meta but useful. Shows self-awareness about portfolio presentation. A hiring manager would appreciate the communication focus."
+  },
+  {
+    "id": "idea-089",
+    "title": "Content Performance Comparison Report",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Analytics reporting has some merit but the content focus makes it feel off-target for DevOps/support roles."
+  },
+  {
+    "id": "idea-090",
+    "title": "Guest Post Pitch Generator",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "Outreach email generation is marketing. Zero technical signal for a support engineer or DevOps role."
+  },
+  {
+    "id": "idea-091",
+    "title": "Automated Blog Post Featured Image Text Overlay",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Image processing with Pillow shows some Python skills but the application is too content-focused for technical hiring."
+  },
+  {
+    "id": "idea-092",
+    "title": "Content Audit Spreadsheet Generator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Web scraping has technical merit but content auditing is marketing. Mixed signal for a technical portfolio."
+  },
+  {
+    "id": "idea-093",
+    "title": "Competitive Content Analysis Tool",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Market research tooling is business, not engineering. A DevOps hiring manager would skip this."
+  },
+  {
+    "id": "idea-094",
+    "title": "Evergreen Content Updater Pipeline",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Automated monitoring and content validation shows pipeline engineering skills. The monitoring aspect is relevant to ops roles."
+  },
+  {
+    "id": "idea-095",
+    "title": "Thread-Based Writing App",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Full React app shows frontend capability. But a writing app is crowded space and not operationally relevant."
+  },
+  {
+    "id": "idea-096",
+    "title": "Content Licensing and Syndication Tracker",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Content management is not engineering. A hiring manager would see this as off-domain for DevOps/support."
+  },
+  {
+    "id": "idea-097",
+    "title": "Quote Card Generator for Social Media",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Image generation for social media is creative work, not engineering. No hiring signal."
+  },
+  {
+    "id": "idea-098",
+    "title": "Publishing Workflow Notion Template Pack",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Notion API integration shows automation skills. A hiring manager at a Notion-heavy company would notice. But templates are small-scope."
+  },
+  {
+    "id": "idea-099",
+    "title": "Automated Copyright and Attribution Checker",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Compliance tooling has some merit but the content focus is too narrow. A legal tech company might care; most wouldn't."
+  },
+  {
+    "id": "idea-100",
+    "title": "Content Backlink Opportunity Finder",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "SEO tooling is marketing. No signal for support or DevOps hiring managers."
+  },
+  {
+    "id": "idea-101",
+    "title": "Ticket Triage Auto-Classifier",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "This is the holy grail for support engineering portfolios. A mid-size SaaS would see this and think 'this person will reduce our ticket handling time by 30%.' AI + support ops = instant interview."
+  },
+  {
+    "id": "idea-102",
+    "title": "Runbook Generator from Incident Reports",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "Incident management tooling is directly relevant to every DevOps and support role. A hiring manager would think 'this person turns chaos into process.' Production-grade ops thinking."
+  },
+  {
+    "id": "idea-103",
+    "title": "Support Response Template Library Builder",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Support tooling that scales team efficiency. A support engineering manager would see direct value. Shows understanding of support operations at scale."
+  },
+  {
+    "id": "idea-104",
+    "title": "Incident Timeline Reconstructor",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "Log correlation and incident analysis is elite ops work. A hiring manager at a 200-person SaaS would see this and think 'this person has done real incident response.'"
+  },
+  {
+    "id": "idea-105",
+    "title": "SLA Compliance Dashboard",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "SLA tracking is a core ops concern. PostgreSQL + React dashboard shows full-stack capability. A support engineering manager would see immediate applicability."
+  },
+  {
+    "id": "idea-106",
+    "title": "Customer Health Score Calculator",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Customer health scoring sits at the intersection of support and data engineering. A CS-focused company would see this and think 'this person understands retention.'"
+  },
+  {
+    "id": "idea-107",
+    "title": "Knowledge Base Gap Analyzer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Every support team has KB gaps. This shows you can identify and fix systemic support issues. A support engineering manager would love to see this in a portfolio."
+  },
+  {
+    "id": "idea-108",
+    "title": "Escalation Decision Tree Builder",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Process tooling for support teams. A hiring manager would see operational maturity. The Mermaid visualization adds demo value."
+  },
+  {
+    "id": "idea-109",
+    "title": "Support Ticket Sentiment Analyzer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "NLP + FastAPI + real-time alerting is a powerful technical combo. A support engineering manager would think 'this person builds the early warning systems we need.'"
+  },
+  {
+    "id": "idea-110",
+    "title": "On-Call Rotation Manager",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "On-call management is a daily pain point for every ops team. PagerDuty/Opsgenie integration shows real-world tooling knowledge. Directly relevant to target roles."
+  },
+  {
+    "id": "idea-111",
+    "title": "Post-Mortem Report Generator",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Blameless post-mortems are a hallmark of mature ops culture. A hiring manager sees this and thinks 'this person has been through incidents and learned from them.'"
+  },
+  {
+    "id": "idea-112",
+    "title": "Status Page Content Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Customer-facing communication during incidents is a critical skill. Shows both technical and communication ability. Support engineering managers value this."
+  },
+  {
+    "id": "idea-113",
+    "title": "Support Metrics Weekly Report Automator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "API integration with Zendesk/Intercom shows familiarity with the support stack. Automated reporting shows operational efficiency thinking."
+  },
+  {
+    "id": "idea-114",
+    "title": "Customer Feedback Categorizer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "NLP categorization of feedback shows data processing skills. A product-led company would value someone who can systematize feedback."
+  },
+  {
+    "id": "idea-115",
+    "title": "Debug Log Explainer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Every support engineer debugs logs daily. This tool shows you understand the problem space deeply. But log explanation tools are common."
+  },
+  {
+    "id": "idea-116",
+    "title": "Support Agent Onboarding Curriculum Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Shows leadership and training mindset. A support manager would appreciate the thinking but it's more process than engineering."
+  },
+  {
+    "id": "idea-117",
+    "title": "API Error Response Standardizer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "RFC 7807 compliance shows API design maturity. A platform team would see this and think 'this person understands API contracts.' High signal for senior roles."
+  },
+  {
+    "id": "idea-118",
+    "title": "Support Ticket Deduplicator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Semantic matching shows NLP skills beyond keyword matching. A high-volume support team would see direct value in this."
+  },
+  {
+    "id": "idea-119",
+    "title": "Customer Communication Audit Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Quality assurance for support communications. Shows process thinking but the engineering depth is moderate."
+  },
+  {
+    "id": "idea-120",
+    "title": "Ops Alert Noise Reducer",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "Alert fatigue is the #1 ops problem. A DevOps manager would see this and think 'this person will save my team hours per week.' PagerDuty integration is directly relevant."
+  },
+  {
+    "id": "idea-121",
+    "title": "Interactive Troubleshooting Chatbot Builder",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "AI-powered support automation is exactly what companies are investing in right now. Chatbot + Slack deployment shows production-ready thinking."
+  },
+  {
+    "id": "idea-122",
+    "title": "Customer Journey Mapper from Support Data",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Data visualization from support interactions shows analytical thinking. A CS-focused company would value this perspective."
+  },
+  {
+    "id": "idea-123",
+    "title": "Support Queue Priority Rebalancer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Queue optimization with multi-factor scoring shows algorithmic thinking applied to real ops problems. A support manager would see immediate ROI."
+  },
+  {
+    "id": "idea-124",
+    "title": "Release Notes Impact Assessor",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Predicting support ticket spikes from releases shows cross-functional thinking. A support engineering manager would appreciate this proactive approach."
+  },
+  {
+    "id": "idea-125",
+    "title": "Internal Wiki Search Enhancer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Semantic search with embeddings shows modern AI integration. Every company struggles with internal knowledge discovery."
+  },
+  {
+    "id": "idea-126",
+    "title": "Support Macro Optimizer",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Data-driven macro optimization shows analytical skills but the scope is narrow. A support manager would appreciate the thinking."
+  },
+  {
+    "id": "idea-127",
+    "title": "Change Management Checklist Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "ITIL-adjacent tooling shows process maturity. A regulated industry company would see this and think 'this person understands change control.'"
+  },
+  {
+    "id": "idea-128",
+    "title": "Cross-Team Dependency Tracker for Ops",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Service ownership mapping is critical for incident response. Shows systems thinking at an organizational level."
+  },
+  {
+    "id": "idea-129",
+    "title": "Automated Capacity Planning Report",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Capacity planning shows senior-level ops thinking. A growing SaaS company needs people who can forecast infrastructure needs."
+  },
+  {
+    "id": "idea-130",
+    "title": "Support SOP Document Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "SOP creation shows process orientation. A support team lead would value this but the engineering depth is moderate."
+  },
+  {
+    "id": "idea-131",
+    "title": "Customer Account Health Dashboard",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Full-stack dashboard with API aggregation and risk scoring. A CS-focused company would see this and think 'this person builds the tools our team needs.'"
+  },
+  {
+    "id": "idea-132",
+    "title": "Automated Regression Test Trigger for Support Bugs",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Bridging support and engineering with automated test generation. A hiring manager would think 'this person closes the feedback loop between support and dev.'"
+  },
+  {
+    "id": "idea-133",
+    "title": "Support Agent Performance Coach",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "AI-powered coaching shows innovation but the application feels like a feature of an existing tool, not a standalone portfolio piece."
+  },
+  {
+    "id": "idea-134",
+    "title": "Infrastructure Cost Anomaly Detector",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "Cost anomaly detection saves companies real money. A CFO would champion hiring someone who built this. Cloud billing + AI = high-impact portfolio piece."
+  },
+  {
+    "id": "idea-135",
+    "title": "Service Dependency Health Checker",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Health checking across service dependencies shows production ops maturity. Docker + Slack alerting makes it deployable and demonstrable."
+  },
+  {
+    "id": "idea-136",
+    "title": "Support Ticket to Bug Report Converter",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Bridging support and engineering communication. A support engineering manager would see this as directly useful. Shows cross-functional understanding."
+  },
+  {
+    "id": "idea-137",
+    "title": "Outage Communication Template Engine",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Multi-channel incident communication shows crisis management experience. Every ops team needs this."
+  },
+  {
+    "id": "idea-138",
+    "title": "Third-Party API Status Aggregator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Proactive monitoring of dependencies shows mature ops thinking. A company with many integrations would value this."
+  },
+  {
+    "id": "idea-139",
+    "title": "Support Coverage Gap Analyzer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Staffing optimization shows management-level thinking. A support director would appreciate this analytical approach."
+  },
+  {
+    "id": "idea-140",
+    "title": "Feature Request Vote Aggregator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Product feedback aggregation shows product thinking. But it's more PM tooling than engineering."
+  },
+  {
+    "id": "idea-141",
+    "title": "Ops Playbook Version Controller",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Git-based runbook management shows DevOps culture understanding. CI checks for playbooks is clever."
+  },
+  {
+    "id": "idea-142",
+    "title": "Customer Churn Risk Predictor",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Prediction modeling shows data science skills. A customer success team would value this but it's adjacent to the target roles."
+  },
+  {
+    "id": "idea-143",
+    "title": "Automated SSL Certificate Monitor",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "SSL monitoring is basic ops hygiene but every team needs it. A DevOps manager would see this as evidence of operational awareness."
+  },
+  {
+    "id": "idea-144",
+    "title": "Support Channel Routing Optimizer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Channel optimization shows data-driven support operations thinking. A multi-channel support team would see direct value."
+  },
+  {
+    "id": "idea-145",
+    "title": "Compliance Audit Preparation Kit",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "SOC2/GDPR compliance is a real pain point for growing companies. A hiring manager at a company approaching their first audit would see this and fast-track the candidate."
+  },
+  {
+    "id": "idea-146",
+    "title": "Log Query Builder for Non-Engineers",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Bridging the gap between support agents and log systems is extremely valuable. Natural language to Elasticsearch/Loki shows both NLP and ops skills."
+  },
+  {
+    "id": "idea-147",
+    "title": "Support Handoff Document Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Shift handoff automation shows ops process awareness. Practical but small in scope for a portfolio piece."
+  },
+  {
+    "id": "idea-148",
+    "title": "Database Query Performance Explainer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "PostgreSQL query optimization is a critical DevOps skill. Plain-English explanation shows communication ability. A database-heavy company would love this."
+  },
+  {
+    "id": "idea-149",
+    "title": "Automated Disaster Recovery Test Runner",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "DR testing automation is senior-level ops work. A hiring manager would see this and think 'this person takes reliability seriously.' Compliance reporting is a bonus."
+  },
+  {
+    "id": "idea-150",
+    "title": "Support Team OKR Generator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "OKR generation is management work, not engineering. A hiring manager would see this as process consulting, not technical contribution."
+  },
+  {
+    "id": "idea-151",
+    "title": "Discord Moderation Bot with AI Judgment",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "AI-powered moderation for a 60K community shows real production scale. A hiring manager would think 'this person handles complexity at scale.' NLP + community management is rare."
+  },
+  {
+    "id": "idea-152",
+    "title": "Discord Welcome Funnel Automator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Event-driven bot development shows async programming skills. But Discord bots are common portfolio items. The analytics tracking elevates it."
+  },
+  {
+    "id": "idea-153",
+    "title": "Discord Server Analytics Dashboard",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Full-stack dashboard with PostgreSQL + React. A hiring manager would see the data pipeline engineering, not the Discord context. Good stack demonstration."
+  },
+  {
+    "id": "idea-154",
+    "title": "Community FAQ Bot Builder",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "RAG implementation shows current AI engineering skills. A company building AI features would see this as relevant experience."
+  },
+  {
+    "id": "idea-155",
+    "title": "Discord Event Scheduler and RSVP Tracker",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Timezone handling and calendar integration show practical engineering. But event bots are commodity Discord features."
+  },
+  {
+    "id": "idea-156",
+    "title": "Community Content Highlight Bot",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Engagement scoring algorithms show data thinking. But the application is too Discord-specific to generalize to most hiring contexts."
+  },
+  {
+    "id": "idea-157",
+    "title": "Discord Role Progression System",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Gamification shows product thinking but Discord bots are crowded. A hiring manager might wonder about transferable skills."
+  },
+  {
+    "id": "idea-158",
+    "title": "Community Pulse Survey Bot",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Survey tooling shows data collection skills. The analytics angle adds some value but the scope is narrow."
+  },
+  {
+    "id": "idea-159",
+    "title": "Discord Moderation Action Logger",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "PostgreSQL backend with search API shows real engineering. A hiring manager would see database design and API skills."
+  },
+  {
+    "id": "idea-160",
+    "title": "Community Member CRM for Discord",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "CRM development shows full-stack skills. The Discord context limits portfolio appeal but the architecture transfers."
+  },
+  {
+    "id": "idea-161",
+    "title": "Discord Thread Summarizer Bot",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "AI summarization is a hot skill. A hiring manager at any company using Slack or Teams would see the transferable value of this approach."
+  },
+  {
+    "id": "idea-162",
+    "title": "Anti-Spam ML Filter for Discord",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "ML classification pipeline shows data science skills. Training from real data is production-level work. The Discord context is secondary to the ML engineering."
+  },
+  {
+    "id": "idea-163",
+    "title": "Discord Ticket System Bot",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Support ticketing in Discord shows the exact skills a support engineering role needs. SLA tracking and transcript export are production features."
+  },
+  {
+    "id": "idea-164",
+    "title": "Community Contributor Spotlight Automator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Automation is nice but the scope is too narrow. A hiring manager wouldn't see meaningful technical depth."
+  },
+  {
+    "id": "idea-165",
+    "title": "Discord Channel Archiver and Search Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Full-text search with PostgreSQL shows real engineering. The archival pipeline demonstrates data management skills."
+  },
+  {
+    "id": "idea-166",
+    "title": "Community Growth Tracker Dashboard",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Analytics dashboards are good portfolio pieces but community metrics are niche. The charting and data pipeline skills transfer."
+  },
+  {
+    "id": "idea-167",
+    "title": "Discord Auto-Responder for Common Questions",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Semantic matching for automated responses is directly applicable to support automation. A hiring manager would see the support engineering angle."
+  },
+  {
+    "id": "idea-168",
+    "title": "Community Challenge and Contest Bot",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Event management shows product development skills but contests are niche. The submission and voting system shows some engineering."
+  },
+  {
+    "id": "idea-169",
+    "title": "Discord Server Template Exporter",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Configuration serialization shows infrastructure thinking. But Discord-specific tooling has limited portfolio appeal."
+  },
+  {
+    "id": "idea-170",
+    "title": "Twitch Chat to Discord Bridge",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Bidirectional API bridge shows integration engineering. Platform bridging is a real skill. A hiring manager would note the async event handling."
+  },
+  {
+    "id": "idea-171",
+    "title": "Community Resource Library Bot",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "CRUD app with tagging and search. Functional but not differentiated enough for portfolio impact."
+  },
+  {
+    "id": "idea-172",
+    "title": "Discord Raid Protection System",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Security detection and automated response shows production thinking. Rate limiting and pattern detection transfer to any security context."
+  },
+  {
+    "id": "idea-173",
+    "title": "Community Mentorship Matching Bot",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Matching algorithms show some engineering but the scope is limited. A hiring manager would see it as a nice side project."
+  },
+  {
+    "id": "idea-174",
+    "title": "Discord Server Health Report Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Reporting automation shows data analysis skills. The Discord context limits broad appeal."
+  },
+  {
+    "id": "idea-175",
+    "title": "Community Onboarding Drip Message System",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Scheduled messaging shows async job processing. The engineering is real but the application is niche."
+  },
+  {
+    "id": "idea-176",
+    "title": "Discord Reaction Role Manager",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Reaction roles are the most common Discord bot feature. Every bot tutorial covers this. Not differentiating."
+  },
+  {
+    "id": "idea-177",
+    "title": "Community Project Showcase Board",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Submission flow + moderation queue + static site shows full-stack thinking. The web gallery output makes it demo-friendly."
+  },
+  {
+    "id": "idea-178",
+    "title": "Discord Webhook Integration Hub",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Webhook management shows integration engineering. GitHub + Notion + Substack connectors show real API experience."
+  },
+  {
+    "id": "idea-179",
+    "title": "Community Conflict Resolution Tracker",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Moderation tooling shows community management. The pattern detection aspect has some engineering merit."
+  },
+  {
+    "id": "idea-180",
+    "title": "Discord Channel Topic Rotation Bot",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Too simple. A hiring manager would see this as a trivial cron job. Not portfolio-worthy."
+  },
+  {
+    "id": "idea-181",
+    "title": "Community Feedback Collection Pipeline",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Feedback pipeline with Notion sync shows real integration engineering. Categorization logic adds AI merit. The data pipeline transfers broadly."
+  },
+  {
+    "id": "idea-182",
+    "title": "Discord Stream Notification System",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Twitch API integration shows third-party API skills. But stream notifications are common bot features."
+  },
+  {
+    "id": "idea-183",
+    "title": "Community Leaderboard and Achievements System",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Gamification system shows product engineering. But Discord-specific gamification has limited portfolio transfer value."
+  },
+  {
+    "id": "idea-184",
+    "title": "Discord Moderation Playbook Generator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Document generation from rules is lightweight engineering. A hiring manager would see this as content work, not engineering."
+  },
+  {
+    "id": "idea-185",
+    "title": "Community AMA Bot",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Event management bot shows real-time interaction handling. Question deduplication adds some NLP merit."
+  },
+  {
+    "id": "idea-186",
+    "title": "Discord AutoMod Rule Optimizer",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Data-driven rule optimization shows analytical engineering. A hiring manager would see the pattern analysis skills."
+  },
+  {
+    "id": "idea-187",
+    "title": "Community Newsletter from Discord Activity",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Content aggregation shows data pipeline skills. The newsletter output is a nice touch but the scope is narrow."
+  },
+  {
+    "id": "idea-188",
+    "title": "Discord Bot Command Framework Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Framework/scaffold generation shows meta-engineering skills. The deployment config aspect adds DevOps merit."
+  },
+  {
+    "id": "idea-189",
+    "title": "Community Partner Management Dashboard",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Partnership tracking is business ops, not engineering. A hiring manager would see limited technical depth."
+  },
+  {
+    "id": "idea-190",
+    "title": "Discord Message Formatting Helper Bot",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Too simple for portfolio impact. A hiring manager would see this as a weekend project."
+  },
+  {
+    "id": "idea-191",
+    "title": "Community Skill Tree Tracker",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Gamification design shows product thinking. The verification workflow has some engineering merit but scope is limited."
+  },
+  {
+    "id": "idea-192",
+    "title": "Discord Scheduled Message Manager",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Cron-based scheduling with timezone handling shows backend engineering. But message scheduling is a commodity feature."
+  },
+  {
+    "id": "idea-193",
+    "title": "Community Voice Channel Activity Tracker",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Event tracking and analytics show data engineering. Voice state tracking is more complex than it appears."
+  },
+  {
+    "id": "idea-194",
+    "title": "Discord Server Backup and Restore Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Config serialization and restore shows infrastructure thinking. A hiring manager would see backup/restore skills as directly relevant to ops."
+  },
+  {
+    "id": "idea-195",
+    "title": "Community Polls and Governance Bot",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Voting algorithms show engineering depth. Ranked choice implementation is non-trivial but the application is niche."
+  },
+  {
+    "id": "idea-196",
+    "title": "Discord Link Preview Enhancer",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Web scraping and embed generation shows practical engineering. GitHub repo previews are useful but scope is limited."
+  },
+  {
+    "id": "idea-197",
+    "title": "Community Timezone Coordinator Bot",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Timezone overlap calculation is basic math. A hiring manager wouldn't see meaningful engineering depth."
+  },
+  {
+    "id": "idea-198",
+    "title": "Discord Engagement Heatmap Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Data visualization from event data shows analytics engineering. Heatmaps are visually compelling for demos."
+  },
+  {
+    "id": "idea-199",
+    "title": "Community Code Review Bot",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "AI code review in a community context shows both AI integration and mentorship mindset. A hiring manager would see teaching ability alongside technical skills."
+  },
+  {
+    "id": "idea-200",
+    "title": "Discord Server Migration Planner",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Migration planning shows operational thinking. Batch scripting for changes shows automation skills. But very Discord-specific."
+  },
+  {
+    "id": "idea-201",
+    "title": "AI Meeting Notes Summarizer SaaS",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Full-stack SaaS with Whisper + FastAPI + React is a portfolio powerhouse. A hiring manager sees end-to-end product development. Shipping a real SaaS is the strongest signal."
+  },
+  {
+    "id": "idea-202",
+    "title": "AI Resume Tailor Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Shows AI integration but the 'resume helper' space is crowded. A hiring manager might find it awkwardly self-referential on a resume."
+  },
+  {
+    "id": "idea-203",
+    "title": "AI Code Review as a Service",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "GitHub App development with webhook handlers and AI integration is exactly what modern engineering teams build. A hiring manager would think 'this person ships developer tools.'"
+  },
+  {
+    "id": "idea-204",
+    "title": "AI Customer Email Drafting Tool",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Support team tooling with AI is the intersection of every skill a support engineering role needs. A hiring manager would see direct applicability to their team's workflow."
+  },
+  {
+    "id": "idea-205",
+    "title": "AI Changelog Writer SaaS",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "GitHub integration SaaS shows real product development. Hosted changelog pages show deployment skills. But changelogs are not the most exciting domain."
+  },
+  {
+    "id": "idea-206",
+    "title": "AI-Powered Technical Writing Assistant",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Documentation tooling shows communication focus. But technical writing assistants are a crowded AI application space."
+  },
+  {
+    "id": "idea-207",
+    "title": "AI Commit Message Generator SaaS",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "VS Code extension development is a useful skill signal. But commit message generators are common AI demos. Team style learning adds differentiation."
+  },
+  {
+    "id": "idea-208",
+    "title": "AI Interview Prep Coach",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Shows AI conversation design but a hiring manager might find it odd seeing interview prep tools on a candidate's portfolio. Self-referential risk."
+  },
+  {
+    "id": "idea-209",
+    "title": "AI SOW and Proposal Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Business document generation is more consulting than engineering. A DevOps hiring manager wouldn't see strong relevance."
+  },
+  {
+    "id": "idea-210",
+    "title": "AI Documentation Translator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Technical translation preserving code blocks shows understanding of both NLP and developer experience. Niche but solid technical work."
+  },
+  {
+    "id": "idea-211",
+    "title": "AI Standup Report Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Multi-source data aggregation (Git, Jira, Calendar) shows integration engineering. A team lead would appreciate the automation thinking."
+  },
+  {
+    "id": "idea-212",
+    "title": "AI API Documentation Generator",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Documentation generation from actual code shows deep code analysis skills. Interactive docs with SDKs is a complete product. Platform teams would value this highly."
+  },
+  {
+    "id": "idea-213",
+    "title": "AI Privacy Policy Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Code scanning for data collection points shows security awareness. Compliance tooling has niche but real value."
+  },
+  {
+    "id": "idea-214",
+    "title": "AI Database Schema Designer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Schema design from natural language shows database expertise. Alembic migration generation adds production relevance. A backend team would see value."
+  },
+  {
+    "id": "idea-215",
+    "title": "AI Slack Bot for Team Knowledge",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "RAG pipeline with multi-source indexing is the hottest AI engineering pattern. A hiring manager at any company with Slack would see immediate applicability. This is 2025-2026 gold."
+  },
+  {
+    "id": "idea-216",
+    "title": "AI Time Estimation Tool for Dev Tasks",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Estimation tools are appealing but hard to validate accuracy. A hiring manager would appreciate the ambition but question the reliability."
+  },
+  {
+    "id": "idea-217",
+    "title": "AI Content Moderation API",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "API service with customizable rules shows production API design. Content moderation is a real business need. FastAPI + classification = strong technical demo."
+  },
+  {
+    "id": "idea-218",
+    "title": "AI Invoice and Receipt Parser",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Document processing with OCR shows data extraction pipeline skills. Structured data output shows API design. A fintech-adjacent company would value this."
+  },
+  {
+    "id": "idea-219",
+    "title": "AI Bug Report Enhancer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Enriching bug reports bridges support and engineering. A support engineering manager would see this as directly solving their team's pain point."
+  },
+  {
+    "id": "idea-220",
+    "title": "AI Email Unsubscribe Manager",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Personal productivity tool. A hiring manager can't verify impact and email management isn't relevant to DevOps/support roles."
+  },
+  {
+    "id": "idea-221",
+    "title": "AI Competitive Analysis Report Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Web scraping and analysis shows data engineering. But competitive analysis is business/marketing territory."
+  },
+  {
+    "id": "idea-222",
+    "title": "AI Codebase Q&A Bot",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Full codebase RAG is an advanced AI engineering project. A hiring manager would see deep AI integration skills. This demonstrates Claude's unique large context capability."
+  },
+  {
+    "id": "idea-223",
+    "title": "AI Workflow Automation Describer",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Natural language to automation config shows AI translation skills. But the output is config for other tools, limiting the engineering depth."
+  },
+  {
+    "id": "idea-224",
+    "title": "AI Sprint Retrospective Facilitator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Feedback clustering shows NLP skills. But retro facilitation is a soft skill automated, not an engineering challenge."
+  },
+  {
+    "id": "idea-225",
+    "title": "AI Technical Debt Scorer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Code quality analysis with quantified scoring shows senior engineering judgment. A tech lead would see this and think 'this person understands maintenance at scale.'"
+  },
+  {
+    "id": "idea-226",
+    "title": "AI Personal CRM",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Personal CRM shows full-stack skills but the 'personal' angle limits portfolio impact. A hiring manager can't verify anyone else uses it."
+  },
+  {
+    "id": "idea-227",
+    "title": "AI Onboarding Checklist Generator for SaaS",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Personalization engine shows product engineering. Onboarding UX is a real SaaS concern. A product-focused company would value this."
+  },
+  {
+    "id": "idea-228",
+    "title": "AI Job Description Analyzer",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Job market analysis shows NLP skills but it's self-referential for a job seeker. A hiring manager might find it clever or awkward."
+  },
+  {
+    "id": "idea-229",
+    "title": "AI Notion Template Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Notion API mastery is differentiating since every ops team uses Notion. A hiring manager at a Notion-heavy company would see direct value."
+  },
+  {
+    "id": "idea-230",
+    "title": "AI Error Message Writer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "UX-focused error messages show communication skills. A support engineering role specifically values clear error communication."
+  },
+  {
+    "id": "idea-231",
+    "title": "AI Weekly Report Writer for Managers",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Multi-source aggregation shows integration engineering. Every manager needs this. The Slack + GitHub + Jira combo shows real stack knowledge."
+  },
+  {
+    "id": "idea-232",
+    "title": "AI Contract Clause Reviewer",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Legal NLP is interesting but niche. A DevOps hiring manager wouldn't see strong relevance unless the company is legaltech."
+  },
+  {
+    "id": "idea-233",
+    "title": "AI Microservice Name Generator",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "A fun toy, not a portfolio piece. A hiring manager would chuckle but wouldn't weight it in evaluation."
+  },
+  {
+    "id": "idea-234",
+    "title": "AI Learning Path Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Curriculum design shows educational thinking but it's not engineering tooling. A hiring manager would note the initiative but not the technical depth."
+  },
+  {
+    "id": "idea-235",
+    "title": "AI Git Repository Analyzer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Code health metrics show engineering maturity. Bus factor and ownership analysis shows organizational awareness. A tech lead would appreciate this."
+  },
+  {
+    "id": "idea-236",
+    "title": "AI Feedback Synthesizer for Product Teams",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Multi-channel feedback aggregation shows data pipeline skills. Sentiment analysis and priority ranking add AI merit."
+  },
+  {
+    "id": "idea-237",
+    "title": "AI Architecture Decision Record Writer",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "ADR awareness shows senior engineering culture knowledge. But generating ADRs is documentation, not tooling."
+  },
+  {
+    "id": "idea-238",
+    "title": "AI Personal Finance Categorizer",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Personal finance tools are learning projects. A hiring manager has seen hundreds and they don't signal production engineering."
+  },
+  {
+    "id": "idea-239",
+    "title": "AI Startup Idea Validator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Business analysis tooling doesn't signal engineering depth to a DevOps or support hiring manager."
+  },
+  {
+    "id": "idea-240",
+    "title": "AI Meeting Agenda Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Calendar API integration shows some engineering. But meeting tooling is saturated and not relevant to target roles."
+  },
+  {
+    "id": "idea-241",
+    "title": "AI Deployment Checklist Generator",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Deployment automation is core DevOps. AI that understands change scope and generates environment-specific steps shows production maturity. A DevOps manager would prioritize this candidate."
+  },
+  {
+    "id": "idea-242",
+    "title": "AI Customer Success Playbook Builder",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Customer success tooling is adjacent to support but more business process than engineering. A CS manager would value it; an engineering manager less so."
+  },
+  {
+    "id": "idea-243",
+    "title": "AI Slack Channel Summarizer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Slack summarization is a real workplace problem. AI + Slack integration shows practical engineering. A hiring manager would see daily applicability."
+  },
+  {
+    "id": "idea-244",
+    "title": "AI Wireframe to Code Converter",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Image analysis to React components shows multimodal AI skills. But frontend code generation from wireframes is a saturated demo."
+  },
+  {
+    "id": "idea-245",
+    "title": "AI Notion Database Query Builder",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Natural language to API queries shows NLP translation skills. Notion integration is relevant to ops teams."
+  },
+  {
+    "id": "idea-246",
+    "title": "AI Code Refactoring Suggestion Engine",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Code analysis and refactoring suggestions show engineering maturity. Before/after examples make it demonstrable."
+  },
+  {
+    "id": "idea-247",
+    "title": "AI Bookmark Organizer",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Personal productivity tool. A hiring manager can't evaluate impact. Browser bookmarks are not an engineering problem worth solving."
+  },
+  {
+    "id": "idea-248",
+    "title": "AI Test Data Generator API",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "API service for test data shows production API design. Configurable distributions and relationships show database understanding."
+  },
+  {
+    "id": "idea-249",
+    "title": "AI GitHub Profile Optimizer",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Self-referential portfolio optimization. A hiring manager would note the meta-awareness but wouldn't see technical depth."
+  },
+  {
+    "id": "idea-250",
+    "title": "AI SaaS Pricing Page Analyzer",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Web scraping and data extraction show engineering skills but the business analysis application is off-target for DevOps/support."
+  },
+  {
+    "id": "idea-251",
+    "title": "drinkYourOJ Brand Style Guide Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Brand style guides are marketing work. A DevOps hiring manager would skip past this entirely. Zero technical signal."
+  },
+  {
+    "id": "idea-252",
+    "title": "drinkYourOJ Link-in-Bio Hub",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Static site with analytics shows frontend and tracking skills. A/B testing adds some engineering merit. But link-in-bio pages are tiny projects."
+  },
+  {
+    "id": "idea-253",
+    "title": "Personal Portfolio Site with Project Showcase",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Every developer needs a portfolio site. Building it with Astro/Next.js, live demos, and GitHub integration shows a real shipping story. It's table stakes but necessary."
+  },
+  {
+    "id": "idea-254",
+    "title": "drinkYourOJ Substack Growth Automation",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Newsletter growth hacking isn't engineering. A hiring manager would see this as content creator work, not technical portfolio."
+  },
+  {
+    "id": "idea-255",
+    "title": "Personal Knowledge Management System",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Second brain in Notion is personal productivity. A hiring manager can't verify it works and it's not operationally relevant."
+  },
+  {
+    "id": "idea-256",
+    "title": "drinkYourOJ Twitch Stream Toolkit",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "OBS integration and chatbot development show some engineering. But streaming toolkits read as hobby projects to hiring managers."
+  },
+  {
+    "id": "idea-257",
+    "title": "Career Narrative Document Builder",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Career storytelling is valuable but it's not engineering. A hiring manager would rather see the projects than a tool that generates narratives about them."
+  },
+  {
+    "id": "idea-258",
+    "title": "Job Application Tracker with AI Follow-Up",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Notion API integration adds technical merit. But job application trackers are self-serving and a hiring manager might find it awkward."
+  },
+  {
+    "id": "idea-259",
+    "title": "drinkYourOJ Content Repurposing Engine",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Content repurposing is marketing automation. A DevOps hiring manager sees no relevance to the roles they're filling."
+  },
+  {
+    "id": "idea-260",
+    "title": "Technical Blog Post Series: Claude Code Deep Dives",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Technical writing that demonstrates deep AI knowledge. A hiring manager would read these to evaluate communication and technical depth. Content as portfolio is valid."
+  },
+  {
+    "id": "idea-261",
+    "title": "Personal Brand Analytics Unified Dashboard",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Multi-API aggregation dashboard shows integration engineering. The personal brand context limits appeal but the architecture transfers."
+  },
+  {
+    "id": "idea-262",
+    "title": "drinkYourOJ Email Signature Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Email signature generation is trivial. A hiring manager would not see any meaningful engineering depth."
+  },
+  {
+    "id": "idea-263",
+    "title": "Resume Variant Generator for Target Roles",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Self-referential resume tooling. A hiring manager would note the automation thinking but the focus on job-seeking is awkward in a portfolio."
+  },
+  {
+    "id": "idea-264",
+    "title": "Open Source Contribution Finder",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "GitHub API filtering shows engineering skills. The career strategy angle adds practical value. A hiring manager would see initiative."
+  },
+  {
+    "id": "idea-265",
+    "title": "drinkYourOJ Merchandise Design Pipeline",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Merch design is creative work. Print-on-demand API integration adds minimal engineering merit. Not relevant to target roles."
+  },
+  {
+    "id": "idea-266",
+    "title": "Technical Interview Prep Tracker",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Interview prep tracking is self-serving. A hiring manager seeing this would think 'this person is focused on getting hired, not building.'"
+  },
+  {
+    "id": "idea-267",
+    "title": "Substack Series: From Sysadmin to AI Builder",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Career transition narrative is compelling content. A hiring manager would read this to understand the candidate's journey. Shows communication skills."
+  },
+  {
+    "id": "idea-268",
+    "title": "drinkYourOJ Discord Community Launch Kit",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Community infrastructure setup shows operational thinking. Bot configs and onboarding flows have some engineering merit."
+  },
+  {
+    "id": "idea-269",
+    "title": "Personal API: Justin-as-a-Service",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "A personal API built with FastAPI that auto-updates from multiple sources shows full-stack integration engineering. Quirky but technically solid and demo-friendly."
+  },
+  {
+    "id": "idea-270",
+    "title": "Speaking Engagement Pitch Kit Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Pitch generation is marketing/communication work. A DevOps hiring manager would see zero technical relevance."
+  },
+  {
+    "id": "idea-271",
+    "title": "GitHub README Profile Enhancer",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "GitHub Actions for auto-updating content shows CI/CD skills. Dynamic READMEs are common but the automation aspect adds merit."
+  },
+  {
+    "id": "idea-272",
+    "title": "drinkYourOJ Podcast Launch Kit",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Podcast setup is content creation, not engineering. RSS feed setup is trivial. A hiring manager would skip this."
+  },
+  {
+    "id": "idea-273",
+    "title": "Networking Event Follow-Up Automator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Email generation for networking is self-serving automation. A hiring manager wouldn't see engineering depth."
+  },
+  {
+    "id": "idea-274",
+    "title": "drinkYourOJ Content Monetization Analyzer",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Business analysis isn't engineering. A DevOps hiring manager would see zero relevance."
+  },
+  {
+    "id": "idea-275",
+    "title": "Personal OKR Tracker with Weekly Reviews",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Personal productivity tracking in Notion. A hiring manager can't evaluate if it works. Too personal for portfolio impact."
+  },
+  {
+    "id": "idea-276",
+    "title": "LinkedIn Content Strategy Pipeline",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "LinkedIn content optimization is marketing. A technical hiring manager would skip past this entirely."
+  },
+  {
+    "id": "idea-277",
+    "title": "drinkYourOJ YouTube Channel Launch Kit",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Video content strategy is creative work. No engineering signal for DevOps or support roles."
+  },
+  {
+    "id": "idea-278",
+    "title": "Cold Email Template Library for Job Search",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "Job search email templates on a portfolio would make a hiring manager uncomfortable. Self-serving and not technical."
+  },
+  {
+    "id": "idea-279",
+    "title": "Personal Brand Competitor Analysis",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "Brand analysis is marketing research. A hiring manager filling a DevOps role would see zero relevance."
+  },
+  {
+    "id": "idea-280",
+    "title": "drinkYourOJ Media Kit Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Media kits are marketing collateral. No engineering signal."
+  },
+  {
+    "id": "idea-281",
+    "title": "Technical Writing Portfolio Builder",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Portfolio curation shows self-awareness. A support engineering role values technical writing. The portfolio site itself demonstrates web development."
+  },
+  {
+    "id": "idea-282",
+    "title": "GhostEditor Marketing Site",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Marketing site for a real product shows shipping ability. Astro site with conversion optimization shows frontend skills. A hiring manager sees a shipped product."
+  },
+  {
+    "id": "idea-283",
+    "title": "ClipForge Documentation Site",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Documentation site from actual code shows both the product and documentation skills. A hiring manager would evaluate the quality of both."
+  },
+  {
+    "id": "idea-284",
+    "title": "drinkYourOJ Community Guidelines Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Community guidelines are content, not engineering. A hiring manager would not weight this technically."
+  },
+  {
+    "id": "idea-285",
+    "title": "Personal CRM for Professional Network",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Notion API integration with automation shows engineering. But personal CRMs are common portfolio projects without production validation."
+  },
+  {
+    "id": "idea-286",
+    "title": "drinkYourOJ Twitch Overlay Suite",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Stream overlays are HTML/CSS with event hooks. Shows some frontend skills but reads as hobby project."
+  },
+  {
+    "id": "idea-287",
+    "title": "Weekly Build-in-Public Update Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Multi-source aggregation shows integration skills. Build-in-public content demonstrates initiative. A hiring manager would note the transparency."
+  },
+  {
+    "id": "idea-288",
+    "title": "Freelance Rate Calculator and Proposal Tool",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Business tooling for freelancing. A hiring manager at a company would see this as evidence the candidate is focused on freelancing, not employment."
+  },
+  {
+    "id": "idea-289",
+    "title": "Personal Tech Stack Documentation",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Living documentation of tools is content work. A hiring manager would rather see the tools being used in projects."
+  },
+  {
+    "id": "idea-290",
+    "title": "drinkYourOJ Newsletter Referral Program Builder",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Referral tracking shows some engineering but the newsletter growth context is too content-focused for technical hiring."
+  },
+  {
+    "id": "idea-291",
+    "title": "Career Transition Blog Series",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Narrative content about career transition shows communication skills. A hiring manager would read it to understand the candidate's growth arc."
+  },
+  {
+    "id": "idea-292",
+    "title": "Project Ideas Voting Board for Community",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Full-stack app with React + FastAPI + Discord integration shows real engineering. Community engagement aspect adds social proof."
+  },
+  {
+    "id": "idea-293",
+    "title": "Automated Portfolio Project Updater",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "GitHub Actions automation shows CI/CD skills. But auto-updating portfolio cards is a small scope project."
+  },
+  {
+    "id": "idea-294",
+    "title": "drinkYourOJ Brand Voice Training Dataset",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Dataset curation for AI prompting shows some AI literacy but it's content work, not systems engineering."
+  },
+  {
+    "id": "idea-295",
+    "title": "Testimonial Collection and Display System",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Form + approval workflow is basic CRUD. A hiring manager wouldn't see meaningful engineering depth."
+  },
+  {
+    "id": "idea-296",
+    "title": "SE Michigan Tech Community Directory",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Community directory shows full-stack web development. Local focus adds networking value but limits portfolio breadth."
+  },
+  {
+    "id": "idea-297",
+    "title": "Personal Knowledge Graph Visualizer",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "D3.js visualization from Notion data shows both data pipeline and frontend skills. Knowledge graphs are visually impressive for demos."
+  },
+  {
+    "id": "idea-298",
+    "title": "drinkYourOJ Annual Review Generator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Year-in-review content generation is content work. The multi-platform data aggregation adds some technical merit."
+  },
+  {
+    "id": "idea-299",
+    "title": "Cover Letter Generator for Target Companies",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Self-referential job search tooling. A hiring manager seeing cover letter generators on a portfolio would find it awkward."
+  },
+  {
+    "id": "idea-300",
+    "title": "drinkYourOJ Ecosystem Dashboard",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Multi-API aggregation layer shows integration engineering. GitHub + Notion + Substack + Twitch + Discord connectors demonstrate real API experience."
+  },
+  {
+    "id": "idea-301",
+    "title": "Terraform Module Generator from Infrastructure",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "Terraform is on every DevOps job req. Reverse-engineering existing infra into IaC shows deep cloud understanding. A hiring manager would fast-track this candidate."
+  },
+  {
+    "id": "idea-302",
+    "title": "Ansible Playbook Generator from Shell Scripts",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Shell-to-Ansible conversion shows the exact career trajectory from sysadmin to DevOps. A hiring manager would see this and think 'this person modernizes infrastructure.'"
+  },
+  {
+    "id": "idea-303",
+    "title": "Docker Image Security Scanner",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Container security is a top concern at every company. Vulnerability scanning shows security-first thinking. A DevOps manager would prioritize this candidate."
+  },
+  {
+    "id": "idea-304",
+    "title": "CI/CD Pipeline Template Library",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Pipeline templates show CI/CD expertise but template libraries are common. The customization per project type adds value."
+  },
+  {
+    "id": "idea-305",
+    "title": "Infrastructure Cost Optimizer",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Cloud cost optimization directly impacts the bottom line. A hiring manager would think 'this person saves us money.' Cost optimization is always relevant."
+  },
+  {
+    "id": "idea-306",
+    "title": "Kubernetes Manifest Generator from Docker Compose",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Compose-to-K8s conversion shows understanding of both deployment models. A company migrating to Kubernetes would see direct value."
+  },
+  {
+    "id": "idea-307",
+    "title": "Server Hardening Checklist Generator",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "CIS benchmark compliance with automated remediation shows security maturity. A regulated industry company would see this and fast-track the interview."
+  },
+  {
+    "id": "idea-308",
+    "title": "DNS Record Manager CLI",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Multi-provider DNS management shows cloud infrastructure breadth. Cloudflare + Route53 are standard tools. Safe preview is a nice production safety feature."
+  },
+  {
+    "id": "idea-309",
+    "title": "Backup Strategy Planner and Validator",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Backup validation automation shows serious ops thinking. A hiring manager would think 'this person won't let us lose data.' Restoration testing is the key differentiator."
+  },
+  {
+    "id": "idea-310",
+    "title": "Nginx to Caddy Migration Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Web server migration shows infrastructure knowledge. But this is a one-shot tool with limited ongoing portfolio value."
+  },
+  {
+    "id": "idea-311",
+    "title": "GitHub Actions Self-Hosted Runner Manager",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Runner management with auto-scaling shows infrastructure automation. A company with CI costs would see direct value."
+  },
+  {
+    "id": "idea-312",
+    "title": "Infrastructure Diagram Generator from Code",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "IaC-to-diagram shows documentation and architecture skills. Visual output makes it demo-friendly. A tech lead would appreciate this."
+  },
+  {
+    "id": "idea-313",
+    "title": "Secrets Rotation Automation Tool",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "Secrets management is a security fundamental. Zero-downtime rotation shows production-grade thinking. A security-conscious hiring manager would love this."
+  },
+  {
+    "id": "idea-314",
+    "title": "Docker Compose Local Dev Environment Manager",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Dev environment management is practical but local-only tools are hard to verify. Port conflict resolution is nice but scope is limited."
+  },
+  {
+    "id": "idea-315",
+    "title": "Prometheus Alert Rules Generator",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Prometheus + PromQL is on every SRE job description. Natural language to alert rules shows both monitoring expertise and AI integration. High signal."
+  },
+  {
+    "id": "idea-316",
+    "title": "Log Aggregation Pipeline Builder",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Loki + Promtail + Grafana is the modern observability stack. A hiring manager would see this and think 'this person can set up our entire logging infrastructure.'"
+  },
+  {
+    "id": "idea-317",
+    "title": "Systemd Service File Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Systemd knowledge is basic Linux admin. Service file generation is useful but table stakes for ops roles."
+  },
+  {
+    "id": "idea-318",
+    "title": "Cloud Provider Migration Planner",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Cloud migration planning shows strategic thinking. Service mapping between providers shows broad cloud knowledge."
+  },
+  {
+    "id": "idea-319",
+    "title": "Grafana Dashboard Generator from Metrics",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Grafana is everywhere in DevOps. AI-generated dashboards from natural language shows the exact intersection of AI + ops that hiring managers want."
+  },
+  {
+    "id": "idea-320",
+    "title": "SSL/TLS Configuration Auditor",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "SSL auditing shows security awareness. A hiring manager would see operational security thinking. But SSL tools exist widely."
+  },
+  {
+    "id": "idea-321",
+    "title": "Dotfiles Manager with Machine Profiles",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Dotfiles management is personal productivity. Every developer has a dotfiles repo. It's expected, not differentiating."
+  },
+  {
+    "id": "idea-322",
+    "title": "Redis Configuration Optimizer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Redis tuning shows deep understanding of caching infrastructure. A company with Redis performance issues would value this expertise."
+  },
+  {
+    "id": "idea-323",
+    "title": "PostgreSQL Performance Tuner",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Postgres tuning is a critical ops skill. Workload-aware configuration shows database expertise. A data-heavy company would prioritize this candidate."
+  },
+  {
+    "id": "idea-324",
+    "title": "Firewall Rule Generator from Network Policy",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Network security tooling shows infrastructure security skills. Policy-to-rules translation shows both understanding and automation ability."
+  },
+  {
+    "id": "idea-325",
+    "title": "Automated Staging Environment Provisioner",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "One-command staging with data sanitization shows production-aware engineering. A hiring manager would think 'this person automates the hard parts.'"
+  },
+  {
+    "id": "idea-326",
+    "title": "Crontab Manager and Documentation Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Cron management is basic ops. Documentation and monitoring add value but the core tool is simple."
+  },
+  {
+    "id": "idea-327",
+    "title": "Load Testing Script Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Load testing shows performance engineering. k6/Locust script generation from API specs shows automation thinking. A growth-stage company would value this."
+  },
+  {
+    "id": "idea-328",
+    "title": "VPN and Network Tunnel Manager",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "WireGuard/Tailscale management shows modern networking skills. Key rotation shows security awareness."
+  },
+  {
+    "id": "idea-329",
+    "title": "Container Orchestration Decision Guide",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Decision frameworks are documentation, not engineering. A hiring manager would rather see you implement the orchestration, not recommend it."
+  },
+  {
+    "id": "idea-330",
+    "title": "Infrastructure Documentation Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Auto-generated infra docs from IaC show both infrastructure knowledge and documentation skills. A new team member's best friend."
+  },
+  {
+    "id": "idea-331",
+    "title": "Automated Database Migration Tester",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Migration testing against production data shows serious database ops. Performance measurement and data validation are production-grade concerns."
+  },
+  {
+    "id": "idea-332",
+    "title": "Zero-Downtime Deployment Script Generator",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "Blue-green and rolling deployments are senior DevOps territory. A hiring manager would see this and think 'this person understands production reliability.'"
+  },
+  {
+    "id": "idea-333",
+    "title": "Cloud Resource Tagging Enforcer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Resource tagging compliance shows cloud governance awareness. A company with cost attribution challenges would value this."
+  },
+  {
+    "id": "idea-334",
+    "title": "Service Mesh Configuration Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Istio/Linkerd shows advanced Kubernetes knowledge. But service mesh is overkill for many companies, limiting the audience."
+  },
+  {
+    "id": "idea-335",
+    "title": "Automated Cert-Manager Setup for Kubernetes",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Cert-manager setup is documented K8s ops. A hiring manager would see K8s knowledge but cert-manager is a single tool."
+  },
+  {
+    "id": "idea-336",
+    "title": "Multi-Cloud Terraform State Manager",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "State management shows Terraform depth. Multi-cloud IAM policies show security awareness. But state management is infrastructure, not visible."
+  },
+  {
+    "id": "idea-337",
+    "title": "Container Image Build Pipeline Optimizer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Build optimization shows CI/CD engineering. Cache utilization and BuildKit features show Docker depth."
+  },
+  {
+    "id": "idea-338",
+    "title": "SSH Config Manager and Key Rotator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "SSH key management shows security practices. Audit logging adds compliance merit. Every ops team needs this."
+  },
+  {
+    "id": "idea-339",
+    "title": "Network Topology Mapper",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Network visualization from cloud configs shows infrastructure understanding. Visual output makes it demo-friendly."
+  },
+  {
+    "id": "idea-340",
+    "title": "Automated Security Patch Planner",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Patch management is a critical ops responsibility. CVE assessment and testing steps show mature security operations thinking."
+  },
+  {
+    "id": "idea-341",
+    "title": "GitHub Branch Protection Policy Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Branch protection via API shows GitHub administration skills. But it's a narrow automation with limited portfolio impact."
+  },
+  {
+    "id": "idea-342",
+    "title": "Automated Smoke Test Suite Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Post-deployment smoke tests show release engineering maturity. Route-based test generation adds intelligence to a common need."
+  },
+  {
+    "id": "idea-343",
+    "title": "Infrastructure Runbook Library",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Runbook generation shows operational documentation skills. Copy-paste commands for real infrastructure are immediately useful."
+  },
+  {
+    "id": "idea-344",
+    "title": "Automated DNS Failover Manager",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "DNS failover with health checks shows high-availability engineering. A hiring manager would think 'this person builds resilient systems.'"
+  },
+  {
+    "id": "idea-345",
+    "title": "Environment Parity Checker",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Config drift detection shows operational maturity. A company with environment inconsistencies would see direct value."
+  },
+  {
+    "id": "idea-346",
+    "title": "Automated Dependency Vulnerability Scanner",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Vulnerability scanning with automated PRs shows security automation. But Dependabot and Snyk exist. Differentiation is key."
+  },
+  {
+    "id": "idea-347",
+    "title": "Infrastructure Budget Forecaster",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Cost forecasting shows financial awareness of infrastructure. A CFO-friendly hiring manager would appreciate this thinking."
+  },
+  {
+    "id": "idea-348",
+    "title": "Docker Registry Management Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Registry lifecycle management is practical ops. Retention policies show operational thinking but the scope is narrow."
+  },
+  {
+    "id": "idea-349",
+    "title": "Automated Health Check Endpoint Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Health check endpoints are production requirements. Dependency-aware health checks show systems thinking. FastAPI context is relevant."
+  },
+  {
+    "id": "idea-350",
+    "title": "Infrastructure Change Request Template System",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Change management templates show ITIL awareness. Risk scoring adds some engineering. But it's process tooling, not technical innovation."
+  },
+  {
+    "id": "idea-351",
+    "title": "GitHub Repository Activity Dashboard",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "GitHub API + React dashboard shows full-stack skills. But GitHub activity dashboards are common portfolio projects."
+  },
+  {
+    "id": "idea-352",
+    "title": "Personal Finance Dashboard with Bank API",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Plaid integration shows API skills but personal finance apps are learning projects. A hiring manager has seen many and they don't stand out."
+  },
+  {
+    "id": "idea-353",
+    "title": "Project Time Tracker with Automatic Categorization",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Time tracking from git activity is clever automation. But personal productivity tools lack verifiable impact."
+  },
+  {
+    "id": "idea-354",
+    "title": "Notion Database Analytics Dashboard",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Notion API + charts shows data pipeline skills. A Notion-heavy company would see relevance. The analytics aspect adds value."
+  },
+  {
+    "id": "idea-355",
+    "title": "Job Market Salary Data Aggregator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Data scraping and visualization show data engineering. Salary data for target roles adds personal relevance but hiring managers might find it awkward."
+  },
+  {
+    "id": "idea-356",
+    "title": "Discord Server Growth Analytics",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Cohort analysis and retention curves show data science skills. The 60K+ community gives scale credibility."
+  },
+  {
+    "id": "idea-357",
+    "title": "Content ROI Calculator Dashboard",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Content ROI is marketing metrics. A DevOps hiring manager wouldn't see engineering relevance."
+  },
+  {
+    "id": "idea-358",
+    "title": "API Uptime and Latency Monitor Dashboard",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Uptime monitoring is core ops infrastructure. Grafana dashboard config shows real DevOps tooling. SLA compliance reporting adds operational maturity."
+  },
+  {
+    "id": "idea-359",
+    "title": "Automated Weekly Report from Multiple Data Sources",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Multi-source aggregation shows integration engineering. GitHub + Notion + Calendar connectors show API breadth."
+  },
+  {
+    "id": "idea-360",
+    "title": "Tech Industry Job Posting Trend Analyzer",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Data scraping and trend analysis show data engineering. But job market analysis on a portfolio could seem unfocused."
+  },
+  {
+    "id": "idea-361",
+    "title": "Personal Productivity Metrics Dashboard",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Personal productivity tracking can't be verified by a hiring manager. It signals self-interest, not team value."
+  },
+  {
+    "id": "idea-362",
+    "title": "Substack Subscriber Cohort Analyzer",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Cohort analysis shows data science skills. But the Substack context limits appeal. The methodology transfers though."
+  },
+  {
+    "id": "idea-363",
+    "title": "Cloud Cost Dashboard with Forecasting",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Cloud cost dashboards with forecasting are what every FinOps team needs. A hiring manager would see direct infrastructure value."
+  },
+  {
+    "id": "idea-364",
+    "title": "GitHub Contribution Streak Tracker",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Contribution streak tracking is personal gamification. A hiring manager would see it as vanity metrics, not engineering."
+  },
+  {
+    "id": "idea-365",
+    "title": "Technical Skill Radar Chart Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Data visualization shows frontend skills. But skill self-assessment charts are subjective and unverifiable."
+  },
+  {
+    "id": "idea-366",
+    "title": "Competitor Product Feature Matrix Builder",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Web scraping and data structuring show engineering. But competitive analysis is business domain work."
+  },
+  {
+    "id": "idea-367",
+    "title": "Email Newsletter Performance Tracker",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Performance tracking shows analytics engineering. The statistical analysis of A/B tests adds merit."
+  },
+  {
+    "id": "idea-368",
+    "title": "Project Burndown Chart Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "GitHub/Notion integration with data visualization shows project management tooling skills. A team lead would appreciate this."
+  },
+  {
+    "id": "idea-369",
+    "title": "Social Media Cross-Platform Analytics",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Multi-platform API integration shows engineering breadth. But social media analytics is marketing territory."
+  },
+  {
+    "id": "idea-370",
+    "title": "Database Query Performance Dashboard",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "pg_stat_statements analysis shows deep PostgreSQL expertise. A database-heavy company would see this and think 'this person can optimize our queries.'"
+  },
+  {
+    "id": "idea-371",
+    "title": "OKR Progress Dashboard with Auto-Scoring",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Data connectors for OKR measurement show integration skills. But OKR tooling is management, not engineering."
+  },
+  {
+    "id": "idea-372",
+    "title": "Customer Support Metrics Dashboard",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Support metrics dashboard from ticketing APIs is directly relevant to support engineering roles. A hiring manager would see exact job fit."
+  },
+  {
+    "id": "idea-373",
+    "title": "Code Quality Metrics Over Time Tracker",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Code quality tracking shows engineering maturity. Historical trend visualization adds value. A tech lead would appreciate the quality focus."
+  },
+  {
+    "id": "idea-374",
+    "title": "Docker Container Resource Usage Dashboard",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Container monitoring with cAdvisor and Grafana shows real DevOps infrastructure skills. A hiring manager would see production ops capability."
+  },
+  {
+    "id": "idea-375",
+    "title": "Learning Progress Tracker Dashboard",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Personal learning tracking can't be verified. A hiring manager would rather see the skills applied than tracked."
+  },
+  {
+    "id": "idea-376",
+    "title": "Git Statistics Report Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Git analytics shows interesting data engineering. Code churn and file hotspots are useful metrics. But existing tools cover this."
+  },
+  {
+    "id": "idea-377",
+    "title": "API Usage Analytics Dashboard",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Request logging middleware and analytics show API engineering. Consumer behavior tracking adds product thinking."
+  },
+  {
+    "id": "idea-378",
+    "title": "Habit Tracker with Data Visualization",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Habit trackers are personal productivity apps. A hiring manager has seen hundreds. No differentiation signal."
+  },
+  {
+    "id": "idea-379",
+    "title": "Open Source Project Health Scorer",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Project evaluation shows engineering judgment. Multi-dimensional scoring shows analytical thinking. A hiring manager would note the methodology."
+  },
+  {
+    "id": "idea-380",
+    "title": "Twitch Stream Analytics Dashboard",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Twitch API integration shows API skills but streaming analytics reads as hobby project to most hiring managers."
+  },
+  {
+    "id": "idea-381",
+    "title": "Error Budget Tracker for SRE",
+    "hiring_score": 9,
+    "resume_impact": "high",
+    "argument": "Error budget tracking is SRE fundamentals. Burn rate analysis shows SLO understanding. A hiring manager for an SRE or DevOps role would see this as perfect signal."
+  },
+  {
+    "id": "idea-382",
+    "title": "Reading List Progress Dashboard",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Reading tracking is personal productivity. Not relevant to hiring evaluation."
+  },
+  {
+    "id": "idea-383",
+    "title": "Dependency Update Impact Dashboard",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Dependency monitoring with risk scoring shows operational security awareness. A security-conscious hiring manager would value this."
+  },
+  {
+    "id": "idea-384",
+    "title": "Meeting Time Waste Calculator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Meeting analysis is workplace commentary, not engineering. A hiring manager might find it funny but won't weight it technically."
+  },
+  {
+    "id": "idea-385",
+    "title": "CI/CD Pipeline Performance Dashboard",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Pipeline metrics and optimization shows DevOps engineering. Bottleneck identification adds value. A CI-heavy company would see relevance."
+  },
+  {
+    "id": "idea-386",
+    "title": "Content Publication Calendar Heatmap",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Publication frequency tracking is content metrics. Heatmaps are visually nice but the application is too personal."
+  },
+  {
+    "id": "idea-387",
+    "title": "Customer Feedback Sentiment Dashboard",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Sentiment analysis pipeline shows NLP and data engineering. Real-time dashboard adds production complexity. Support teams need this."
+  },
+  {
+    "id": "idea-388",
+    "title": "Infrastructure Dependency Map",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "Interactive infrastructure visualization shows systems architecture understanding. Failure impact zones show reliability engineering thinking. A DevOps manager would love this."
+  },
+  {
+    "id": "idea-389",
+    "title": "SEO Performance Tracker",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "SEO tracking is marketing analytics. No signal for DevOps or support engineering roles."
+  },
+  {
+    "id": "idea-390",
+    "title": "Podcast Analytics Dashboard",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Podcast metrics are content creator territory. A technical hiring manager wouldn't see engineering relevance."
+  },
+  {
+    "id": "idea-391",
+    "title": "Revenue and Income Tracking Dashboard",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Personal finance tracking doesn't signal engineering capability to a hiring manager."
+  },
+  {
+    "id": "idea-392",
+    "title": "Website Performance Monitoring Dashboard",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Core Web Vitals monitoring shows frontend performance awareness. Lighthouse score tracking is relevant to web engineering roles."
+  },
+  {
+    "id": "idea-393",
+    "title": "Job Application Pipeline Dashboard",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Kanban app shows full-stack skills. But job-seeking tooling on a portfolio sends mixed signals to a hiring manager."
+  },
+  {
+    "id": "idea-394",
+    "title": "Community Health Metrics Dashboard",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Multi-platform aggregation shows integration engineering. Combined health scoring shows analytical thinking."
+  },
+  {
+    "id": "idea-395",
+    "title": "A/B Test Results Analyzer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Statistical analysis with confidence intervals shows data science skills. Sample size calculators are practically useful. A data-driven company would value this."
+  },
+  {
+    "id": "idea-396",
+    "title": "Tech Stack Popularity Tracker",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Multi-source data aggregation shows data engineering. But tech trend tracking is informational, not operational."
+  },
+  {
+    "id": "idea-397",
+    "title": "Sprint Velocity Tracker",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Project management metrics show process awareness. But velocity tracking is PM territory, not engineering."
+  },
+  {
+    "id": "idea-398",
+    "title": "Email Response Time Analyzer",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Email analytics are personal productivity. A hiring manager wouldn't see engineering depth or operational relevance."
+  },
+  {
+    "id": "idea-399",
+    "title": "Network Latency World Map Dashboard",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Global latency visualization shows network engineering and data visualization skills. Interactive maps are impressive demos."
+  },
+  {
+    "id": "idea-400",
+    "title": "Technical Debt Dashboard",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Code quality scanning with prioritized remediation shows engineering maturity. A tech lead would see operational value."
+  },
+  {
+    "id": "idea-401",
+    "title": "AI Video Clip Selector for ClipForge",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Enhancing a real product shows iteration and product thinking. Whisper transcript analysis for highlight detection shows AI pipeline engineering."
+  },
+  {
+    "id": "idea-402",
+    "title": "Automated Podcast Intro/Outro Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Script generation for podcasts is content work. A DevOps hiring manager would see zero technical relevance."
+  },
+  {
+    "id": "idea-403",
+    "title": "FFmpeg Command Builder CLI",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "FFmpeg is notoriously complex. A natural language interface shows AI integration with a real pain point. A multimedia company would value this highly."
+  },
+  {
+    "id": "idea-404",
+    "title": "Twitch Clip to TikTok Pipeline",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Video processing pipeline shows media engineering. FFmpeg + Whisper captioning is a real technical pipeline. But the content creator context limits hiring appeal."
+  },
+  {
+    "id": "idea-405",
+    "title": "AI Thumbnail Generator for YouTube",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Thumbnail design is creative work. Image generation prompts are lightweight engineering. A hiring manager wouldn't see depth."
+  },
+  {
+    "id": "idea-406",
+    "title": "Audio Transcription and Cleanup Pipeline",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Whisper pipeline with post-processing shows real ML ops. Speaker diarization is non-trivial. A media-tech company would see production skills."
+  },
+  {
+    "id": "idea-407",
+    "title": "Video Chapter Marker Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Transcript analysis for topic detection shows NLP skills. But the YouTube-specific application limits broad portfolio appeal."
+  },
+  {
+    "id": "idea-408",
+    "title": "Automated Code Walkthrough Video Script",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Code analysis for teaching shows communication skills. But script generation is content work, not engineering."
+  },
+  {
+    "id": "idea-409",
+    "title": "Podcast Episode Cross-Promotion Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Marketing content generation. No engineering signal for DevOps or support roles."
+  },
+  {
+    "id": "idea-410",
+    "title": "Animated Code Demo Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Motion Canvas or Manim animation shows creative technical skills. Animation scripting from code is non-trivial engineering."
+  },
+  {
+    "id": "idea-411",
+    "title": "AI Music Bed Selector for Videos",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Music recommendation is creative tooling. A DevOps hiring manager would skip this entirely."
+  },
+  {
+    "id": "idea-412",
+    "title": "Batch Image Resizer and Optimizer for Web",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Image processing pipeline shows practical engineering. Sharp.js and responsive image sets are production web skills."
+  },
+  {
+    "id": "idea-413",
+    "title": "Automated Subtitles and Captions Generator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Whisper + SRT/VTT generation shows media pipeline engineering. Accessibility is a plus. But captioning tools exist widely."
+  },
+  {
+    "id": "idea-414",
+    "title": "Video B-Roll Suggestion Engine",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Video production suggestions are creative direction, not engineering. A hiring manager wouldn't see technical depth."
+  },
+  {
+    "id": "idea-415",
+    "title": "OBS Scene Switcher Automation",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "WebSocket automation shows real-time event handling. But OBS scripting is hobby territory for most hiring contexts."
+  },
+  {
+    "id": "idea-416",
+    "title": "Audio Noise Reduction Pipeline",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Audio processing shows signal processing knowledge. FFmpeg and Sox pipelines have some engineering merit."
+  },
+  {
+    "id": "idea-417",
+    "title": "Social Media Video Aspect Ratio Converter",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "FFmpeg scripting with face detection shows both media and ML skills. But video conversion tools are commodities."
+  },
+  {
+    "id": "idea-418",
+    "title": "Automated Timelapse Generator for Coding Sessions",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Screen recording automation shows scripting ability. The narration overlay adds value. But timelapse tools are simple."
+  },
+  {
+    "id": "idea-419",
+    "title": "SVG Icon Generator from Descriptions",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "SVG generation shows frontend skills. Accessibility attributes add merit. But icon generation is a small scope project."
+  },
+  {
+    "id": "idea-420",
+    "title": "Presentation Slide Design System",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Design system for reveal.js/Marp shows systematic thinking. Brand-consistent themes are reusable but scope is limited."
+  },
+  {
+    "id": "idea-421",
+    "title": "Audio Podcast to Blog Post Converter",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Transcript restructuring shows NLP and content transformation skills. The Whisper pipeline adds technical depth."
+  },
+  {
+    "id": "idea-422",
+    "title": "Color Palette Generator from Screenshots",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Image analysis and design token generation shows frontend engineering. Multiple output formats add practical value."
+  },
+  {
+    "id": "idea-423",
+    "title": "Video Compilation Generator from Twitch Clips",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "FFmpeg automation for video compilation shows media engineering. Transitions and overlays add complexity."
+  },
+  {
+    "id": "idea-424",
+    "title": "Branded Social Media Template Pack",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "HTML/CSS templates for social media are design work. A DevOps hiring manager wouldn't see engineering depth."
+  },
+  {
+    "id": "idea-425",
+    "title": "Interactive Code Playground Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Sandboxed code execution shows security and frontend engineering. Blog-embeddable widgets show product thinking. A dev tools company would value this."
+  },
+  {
+    "id": "idea-426",
+    "title": "Mermaid Diagram Generator from Descriptions",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Natural language to diagram syntax shows AI integration. Mermaid output is useful for documentation. A technically literate hiring manager would appreciate this."
+  },
+  {
+    "id": "idea-427",
+    "title": "Automated GIF Creator from Screen Recordings",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "FFmpeg pipeline for GIF optimization shows practical scripting. Documentation GIFs are useful but the tool is simple."
+  },
+  {
+    "id": "idea-428",
+    "title": "Generative Art with Code Project",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Creative coding is artistically interesting but a hiring manager at a SaaS company wouldn't see professional relevance. NFT mention is a negative signal."
+  },
+  {
+    "id": "idea-429",
+    "title": "Voice-Over Script Formatter",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Script formatting is content production work. No engineering signal for technical roles."
+  },
+  {
+    "id": "idea-430",
+    "title": "CSS Animation Library Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "CSS animation engineering shows frontend skills. Performance optimization adds merit. But animation libraries are niche."
+  },
+  {
+    "id": "idea-431",
+    "title": "Terminal Recording and Playback Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Terminal recording with web playback shows both CLI and frontend skills. Documentation use case adds practical value."
+  },
+  {
+    "id": "idea-432",
+    "title": "Photo Gallery Static Site Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Static site with image optimization shows web engineering. Astro-based with lazy loading is modern. But photo galleries are common projects."
+  },
+  {
+    "id": "idea-433",
+    "title": "Whiteboard to Structured Diagram Converter",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Image-to-diagram conversion shows multimodal AI skills. Practical application for team meetings. A hiring manager would note the AI integration."
+  },
+  {
+    "id": "idea-434",
+    "title": "Video Intro Template Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Video production specification is creative work. A DevOps hiring manager wouldn't see relevance."
+  },
+  {
+    "id": "idea-435",
+    "title": "ASCII Art Generator for Terminal UIs",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "ASCII art is fun but trivial. A hiring manager would see this as a weekend toy, not a portfolio piece."
+  },
+  {
+    "id": "idea-436",
+    "title": "Interactive Tutorial Builder",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Full React app with code sandboxes and progress tracking shows product engineering. Interactive education shows communication skills."
+  },
+  {
+    "id": "idea-437",
+    "title": "Dataviz Component Library",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "React + D3.js component library with TypeScript and Storybook shows senior frontend engineering. A hiring manager would see production-quality component design."
+  },
+  {
+    "id": "idea-438",
+    "title": "Audio Waveform Visualization Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Audio processing and SVG generation show multimedia engineering. But the scope is narrow for portfolio impact."
+  },
+  {
+    "id": "idea-439",
+    "title": "Responsive Email Template Builder",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Email HTML compatibility is genuinely hard engineering. Table-based layouts for email clients show practical knowledge."
+  },
+  {
+    "id": "idea-440",
+    "title": "Code Screenshot Beautifier",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Image generation tools show scripting ability. But code screenshot tools exist (Carbon, Ray.so). Hard to differentiate."
+  },
+  {
+    "id": "idea-441",
+    "title": "Automated Demo Video Generator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Playwright automation with narration overlays shows test engineering and media production. Demo generation is a real product need."
+  },
+  {
+    "id": "idea-442",
+    "title": "Font Pairing Recommendation Tool",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Font pairing is design, not engineering. CSS output adds minimal technical merit. A DevOps hiring manager wouldn't pause."
+  },
+  {
+    "id": "idea-443",
+    "title": "Slide Deck from Blog Post Generator",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Content transformation with speaker notes shows communication skills. But slide generation from content is lightweight engineering."
+  },
+  {
+    "id": "idea-444",
+    "title": "Creative Coding Daily Challenge Generator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Challenge generation is content curation, not engineering. The community sharing aspect has some merit."
+  },
+  {
+    "id": "idea-445",
+    "title": "3D Model Viewer for Documentation",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Three.js visualization shows advanced frontend skills. Infrastructure architecture in 3D is a creative technical approach."
+  },
+  {
+    "id": "idea-446",
+    "title": "Newsletter Design Template System",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Email template design is creative work. Modular HTML components show some engineering but scope is limited."
+  },
+  {
+    "id": "idea-447",
+    "title": "Video Transcript to Animated Infographic",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Data extraction from transcripts has some NLP merit but infographic specs are design direction, not engineering."
+  },
+  {
+    "id": "idea-448",
+    "title": "Custom Emoji Pack Generator for Discord",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "Emoji generation is purely creative. A hiring manager would see zero engineering signal."
+  },
+  {
+    "id": "idea-449",
+    "title": "Interactive Architecture Decision Explorer",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "React visualization with decision tree navigation shows frontend engineering. Trade-off comparisons show architectural thinking. A tech lead would appreciate this."
+  },
+  {
+    "id": "idea-450",
+    "title": "Synthwave-Themed Terminal Dashboard",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Terminal UI with Rich/ncurses shows Python system skills. The synthwave aesthetic makes it demo-friendly. But themed dashboards are toys."
+  },
+  {
+    "id": "idea-451",
+    "title": "AI-Powered Rubber Duck Debugger",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Socratic debugging shows AI interaction design. Codebase-aware questioning shows context engineering. Fun but a hiring manager might not take it seriously."
+  },
+  {
+    "id": "idea-452",
+    "title": "Home Lab Inventory and Documentation System",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Home lab documentation shows infrastructure passion. Network diagrams and service docs show operational thinking. A DevOps manager would see hobby-as-signal."
+  },
+  {
+    "id": "idea-453",
+    "title": "Personal API for Life Metrics",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "FastAPI aggregation service shows API design. But personal metrics are unverifiable. A hiring manager would note the stack but not the application."
+  },
+  {
+    "id": "idea-454",
+    "title": "Startup Name Generator and Domain Checker",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Name generation is a fun API project but lacks engineering depth. Domain checking adds some merit but the core is trivial."
+  },
+  {
+    "id": "idea-455",
+    "title": "Recipe Scaling and Meal Planning App",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Full-stack web app shows engineering ability but the domain is completely irrelevant to DevOps or support roles. A hiring manager would skip past it."
+  },
+  {
+    "id": "idea-456",
+    "title": "Local Event Finder for SE Michigan Tech Scene",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Web scraping pipeline shows data engineering. Local tech community focus shows networking initiative. A Michigan-based company would note the community engagement."
+  },
+  {
+    "id": "idea-457",
+    "title": "AI Dungeon Master for Discord",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Game engine with persistent state shows complex state management. But D&D bots are hobby projects. A hiring manager would wonder about focus."
+  },
+  {
+    "id": "idea-458",
+    "title": "Daily Standup Bot for Solo Developers",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Notion integration with automated reporting shows practical automation. But solo dev tooling can't demonstrate team value."
+  },
+  {
+    "id": "idea-459",
+    "title": "Personal Weather Dashboard with Activity Suggestions",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Weather dashboards are learning projects. A hiring manager would see a tutorial follow-along, not original engineering."
+  },
+  {
+    "id": "idea-460",
+    "title": "AI Pair Programming Session Recorder",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Session documentation from AI interactions shows meta-awareness of development process. Architectural decision capture adds value."
+  },
+  {
+    "id": "idea-461",
+    "title": "Keyboard Shortcut Trainer App",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Educational app shows frontend skills but keyboard trainers are trivial. A hiring manager wouldn't see meaningful depth."
+  },
+  {
+    "id": "idea-462",
+    "title": "Coffee Shop Work Spot Finder",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Review aggregation shows some data engineering but the application is too personal and niche for portfolio impact."
+  },
+  {
+    "id": "idea-463",
+    "title": "Parking Lot Ideas Vault",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Quick-capture app with deduplication shows some NLP. But idea management is personal productivity. A hiring manager can't evaluate impact."
+  },
+  {
+    "id": "idea-464",
+    "title": "Tech Salary Negotiation Prep Tool",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Market data analysis shows research skills. Personalized scripts show AI generation. But salary tools on a portfolio are awkward for hiring managers."
+  },
+  {
+    "id": "idea-465",
+    "title": "Dream Home Lab Configurator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Hardware recommendation shows infrastructure knowledge but it's a shopping tool. A hiring manager would note the hobby interest."
+  },
+  {
+    "id": "idea-466",
+    "title": "AI-Powered Typo and Grammar Fix Git Hook",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Git hook with NLP shows practical AI integration in developer workflow. Technical term awareness is a nice differentiator."
+  },
+  {
+    "id": "idea-467",
+    "title": "Personal Carbon Footprint Calculator for Tech Workers",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Sustainability tooling is admirable but a DevOps hiring manager wouldn't see technical depth or job relevance."
+  },
+  {
+    "id": "idea-468",
+    "title": "Michigan Tech Meetup Organizer Toolkit",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Organizer templates show community initiative. But templates aren't engineering. A hiring manager would note the leadership."
+  },
+  {
+    "id": "idea-469",
+    "title": "Developer Burnout Detection Journal",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Sentiment analysis in a journaling app shows NLP skills. The developer wellness angle is culturally relevant. But personal apps lack verifiable impact."
+  },
+  {
+    "id": "idea-470",
+    "title": "AI Writing Partner for Fiction",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Fiction writing AI is a fun creative project but shows no relevance to DevOps or support roles. A technical hiring manager would skip it."
+  },
+  {
+    "id": "idea-471",
+    "title": "Tech Stack Decision Matrix Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Decision frameworks show engineering maturity. Weighted criteria with team input shows collaborative thinking. A tech lead would appreciate the systematic approach."
+  },
+  {
+    "id": "idea-472",
+    "title": "Automated Birthday and Anniversary Reminder Bot",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Simple scheduler bot. A hiring manager would see this as a beginner project. No meaningful engineering depth."
+  },
+  {
+    "id": "idea-473",
+    "title": "Developer Excuse Generator (Humorous)",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Humorous apps are fun for social media but a hiring manager wouldn't weight this in evaluation. Shows personality, not engineering."
+  },
+  {
+    "id": "idea-474",
+    "title": "Personal DNS Sinkhole with Analytics",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "DNS server with analytics shows network engineering. Pi-hole alternative with custom dashboard shows both infrastructure and frontend skills."
+  },
+  {
+    "id": "idea-475",
+    "title": "Claude Code Project Template Library",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Meta-tooling for Claude Code shows deep understanding of AI development workflows. CLAUDE.md templates are emerging best practice. A forward-thinking company would value this."
+  },
+  {
+    "id": "idea-476",
+    "title": "Remote Work Ergonomics Advisor",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Ergonomics assessment is a questionnaire app. No engineering depth relevant to DevOps or support roles."
+  },
+  {
+    "id": "idea-477",
+    "title": "Tech Podcast Recommendation Engine",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Recommendation algorithms show some engineering but podcast recommendations are a toy domain for hiring managers."
+  },
+  {
+    "id": "idea-478",
+    "title": "GitHub Stars Portfolio Generator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Bookmark organization from GitHub stars is trivial engineering. A hiring manager wouldn't see meaningful depth."
+  },
+  {
+    "id": "idea-479",
+    "title": "AI-Powered Plant Care Reminder",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Plant care apps are the quintessential learning project. A hiring manager has seen many and would immediately categorize this as junior."
+  },
+  {
+    "id": "idea-480",
+    "title": "Retro Computing Emulator Dashboard",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Emulator management is hobby territory. ROM library management shows some engineering but the application is irrelevant to target roles."
+  },
+  {
+    "id": "idea-481",
+    "title": "Developer Quotes API",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Simple API with CRUD operations. A hiring manager sees a tutorial-level project. FastAPI deployment adds marginal value."
+  },
+  {
+    "id": "idea-482",
+    "title": "AI Commit Streak Motivator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Gamification of GitHub activity. A hiring manager would see vanity metrics tooling, not engineering."
+  },
+  {
+    "id": "idea-483",
+    "title": "Tech Debt Poker Planning Tool",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Real-time web app with voting shows full-stack skills. Tech debt estimation shows engineering maturity. A team lead would appreciate this."
+  },
+  {
+    "id": "idea-484",
+    "title": "Dad Joke API with Tech Flavor",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Joke APIs are the first API tutorial project. A hiring manager would see this as a learning exercise, not a portfolio piece."
+  },
+  {
+    "id": "idea-485",
+    "title": "Local First Bookmarks Manager",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Local-first with IndexedDB shows modern web architecture thinking. AI categorization adds merit. But bookmark managers are small scope."
+  },
+  {
+    "id": "idea-486",
+    "title": "Weekend Project Idea Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Idea generation is meta and not engineering. A hiring manager would see a toy project."
+  },
+  {
+    "id": "idea-487",
+    "title": "Michigan Tech Job Board Aggregator",
+    "hiring_score": 6,
+    "resume_impact": "medium",
+    "argument": "Job scraping with matching algorithms shows data engineering. Notification system adds production complexity. Local focus could resonate with Michigan companies."
+  },
+  {
+    "id": "idea-488",
+    "title": "Developer Workspace Photo Gallery",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Photo gallery with gear lists is a community project, not engineering. A hiring manager wouldn't see technical depth."
+  },
+  {
+    "id": "idea-489",
+    "title": "AI-Powered Typing Speed Trainer for Developers",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Typing trainers are educational apps. Code-specific exercises add minimal novelty. A hiring manager would skip past this."
+  },
+  {
+    "id": "idea-490",
+    "title": "Personal Server Status Page",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Self-hosted status page shows production ops thinking. Health check integration and incident management are directly relevant to DevOps roles."
+  },
+  {
+    "id": "idea-491",
+    "title": "Developer Fortune Cookie CLI",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "A fortune cookie for terminal is trivial. A hiring manager would see this as a 10-minute project, not portfolio material."
+  },
+  {
+    "id": "idea-492",
+    "title": "AI Study Group Facilitator Bot",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Quiz generation and knowledge assessment show educational AI skills. But study group bots are niche community tools."
+  },
+  {
+    "id": "idea-493",
+    "title": "Personal Data Export and Backup Orchestrator",
+    "hiring_score": 7,
+    "resume_impact": "medium",
+    "argument": "Multi-service backup automation shows real ops thinking. Scheduling and integrity verification are production concerns. A DevOps manager would see relevant skills."
+  },
+  {
+    "id": "idea-494",
+    "title": "Developer Advent Calendar Generator",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Challenge curation is content work. The seasonal nature limits portfolio longevity. A hiring manager wouldn't weight it."
+  },
+  {
+    "id": "idea-495",
+    "title": "AI Conference Networking Prep Tool",
+    "hiring_score": 4,
+    "resume_impact": "low",
+    "argument": "Networking research automation is self-serving. A hiring manager wouldn't see engineering depth."
+  },
+  {
+    "id": "idea-496",
+    "title": "Tech Community Discord Server Directory",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Directory site with monitoring shows full-stack skills. Community-submitted listings show product thinking. But directories are commodity web apps."
+  },
+  {
+    "id": "idea-497",
+    "title": "Automated Thank You Note Generator",
+    "hiring_score": 3,
+    "resume_impact": "low",
+    "argument": "Email generation for professional etiquette. A hiring manager would find thank-you automation on a portfolio ironic."
+  },
+  {
+    "id": "idea-498",
+    "title": "Developer Bingo Card Generator",
+    "hiring_score": 2,
+    "resume_impact": "low",
+    "argument": "Bingo card generation is trivial. Fun for social media but a hiring manager would see a toy, not engineering."
+  },
+  {
+    "id": "idea-499",
+    "title": "AI-Powered Decision Journal",
+    "hiring_score": 5,
+    "resume_impact": "medium",
+    "argument": "Decision tracking with pattern identification shows analytical thinking. But personal journals lack verifiable impact for hiring evaluation."
+  },
+  {
+    "id": "idea-500",
+    "title": "The Meta Project: Claude Code Building Claude Code Projects",
+    "hiring_score": 8,
+    "resume_impact": "high",
+    "argument": "A recursive meta-project that's both content and engineering. A hiring manager would see multi-agent orchestration, AI workflow design, and content creation all in one. The 'AI building AI projects' narrative is 2025-2026 gold for any AI-forward company."
+  }
+]
