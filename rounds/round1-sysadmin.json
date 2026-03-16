@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "idea-001",
+    "title": "Claude Code Git Hook Generator",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Git hooks are the kind of thing I set up once and forget about. Having Claude generate them from project conventions instead of me cargo-culting from Stack Overflow? Yes. This saves real time."
+  },
+  {
+    "id": "idea-002",
+    "title": "Dockerfile Optimizer Agent",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "I've wasted hours shaving Docker image sizes. If Claude can do the tedious layer optimization while I drink coffee, that's a win."
+  },
+  {
+    "id": "idea-003",
+    "title": "FastAPI Boilerplate Scaffold CLI",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Scaffolding is grunt work I've done a hundred times. Automating it with real choices baked in is practical. Just don't make me answer twenty questions."
+  },
+  {
+    "id": "idea-004",
+    "title": "PR Description Auto-Writer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "PR descriptions are the tax I pay for being a responsible developer. Automating this from the diff is genuinely useful."
+  },
+  {
+    "id": "idea-005",
+    "title": "Dependency Upgrade Planner",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Dependency upgrades are the chore that never ends. Having a planner that reads changelogs for me? I'd use this weekly."
+  },
+  {
+    "id": "idea-006",
+    "title": "Environment Variable Auditor",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "I have been burned by missing env vars in production more times than I want to admit. This is a real tool for a real problem."
+  },
+  {
+    "id": "idea-007",
+    "title": "Test Coverage Gap Finder",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Finding untested code paths is useful. Not glamorous, but it catches bugs before they catch you."
+  },
+  {
+    "id": "idea-008",
+    "title": "Regex Explainer and Builder CLI",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Regex tools already exist. This is fine but not something I'd reach for often \u2014 I've already internalized most patterns I need."
+  },
+  {
+    "id": "idea-009",
+    "title": "API Rate Limiter Config Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Rate limiting config is something you set up once. Useful for that one time, but not a tool I'd revisit."
+  },
+  {
+    "id": "idea-010",
+    "title": "Codebase Onboarding Doc Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Onboarding docs are useful but they rot fast. Unless this can auto-update, it's a snapshot that becomes a lie within a month."
+  },
+  {
+    "id": "idea-011",
+    "title": "SQL Migration Reviewer",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Migration safety reviews are the difference between a smooth deploy and a 2am incident. This is exactly the kind of boring-but-critical work Claude should do."
+  },
+  {
+    "id": "idea-012",
+    "title": "GitHub Actions Workflow Debugger",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Debugging GitHub Actions YAML is one of my least favorite activities on earth. Anything that shortens that loop gets my vote."
+  },
+  {
+    "id": "idea-013",
+    "title": "Config File Translator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Config format translation is tedious manual work. Docker Compose to K8s manifests alone would justify this tool."
+  },
+  {
+    "id": "idea-014",
+    "title": "Dead Code Eliminator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Dead code is dead weight. Having confidence in what's safe to remove is valuable, especially in inherited codebases."
+  },
+  {
+    "id": "idea-015",
+    "title": "Error Message Style Guide Enforcer",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Error message linting is nice in theory but feels like something that gets ignored after the initial pass. Low ongoing value."
+  },
+  {
+    "id": "idea-016",
+    "title": "Changelog Generator from Git History",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Changelog generation is already half-solved by conventional commits tooling. This adds some value but it's incremental."
+  },
+  {
+    "id": "idea-017",
+    "title": "Mock Data Factory CLI",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Realistic mock data is actually hard to generate well. If Claude can produce contextually appropriate fakes from model definitions, that's genuinely useful for testing."
+  },
+  {
+    "id": "idea-018",
+    "title": "README Template Engine",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "README generators exist. Claude might do a better job, but READMEs still need a human eye. Half-automated at best."
+  },
+  {
+    "id": "idea-019",
+    "title": "Makefile Generator for Python Projects",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "I love Makefiles. I hate writing Makefiles. Detecting the actual toolchain and generating correct targets? Perfect use of Claude."
+  },
+  {
+    "id": "idea-020",
+    "title": "API Client SDK Generator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "SDK generation from OpenAPI is useful. The key differentiator is idiomatic code \u2014 if Claude can do that, it beats openapi-generator."
+  },
+  {
+    "id": "idea-021",
+    "title": "Git Bisect Automation Helper",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Git bisect is already pretty efficient. Adding AI on top might help but also might slow things down with false leads."
+  },
+  {
+    "id": "idea-022",
+    "title": "Monorepo Dependency Graph Visualizer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Dependency graphs are useful once in a while. Not something I'd build a whole tool around unless I'm living in a monorepo daily."
+  },
+  {
+    "id": "idea-023",
+    "title": "CLI Argument Parser Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "CLI argument parsing is boilerplate but it's also fast boilerplate. This is fine, not essential."
+  },
+  {
+    "id": "idea-024",
+    "title": "Code Review Checklist Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Review checklists sound good but in practice people ignore them. The diff-aware part is interesting though."
+  },
+  {
+    "id": "idea-025",
+    "title": "Python Type Annotation Backfiller",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Type annotation backfilling is exactly the kind of tedious-but-valuable work I'll never do by hand. Claude inferring from usage and tests is smart."
+  },
+  {
+    "id": "idea-026",
+    "title": "Docker Compose Service Diagram Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "A Docker Compose diagram is nice to have. I'd use it once per project, maybe. Low repeat value."
+  },
+  {
+    "id": "idea-027",
+    "title": "Commit Message Linter and Rewriter",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Commit message linting already exists (commitlint). The AI rewrite suggestion is a marginal improvement."
+  },
+  {
+    "id": "idea-028",
+    "title": "Shell Script to Python Converter",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "I have a graveyard of brittle bash scripts that should have been Python three years ago. This is practical migration tooling."
+  },
+  {
+    "id": "idea-029",
+    "title": "Postman Collection to pytest Converter",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Postman to pytest is a real conversion people do, but it's a one-time migration. Useful, not transformative."
+  },
+  {
+    "id": "idea-030",
+    "title": "Cron Expression Builder and Explainer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Cron expressions aren't that hard if you've been doing this for fifteen years. Helpful for juniors, not for me."
+  },
+  {
+    "id": "idea-031",
+    "title": "SQLAlchemy Model Generator from Existing DB",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Reverse-engineering a database into ORM models is a real task I've done manually. Automating it well would save hours."
+  },
+  {
+    "id": "idea-032",
+    "title": "Pydantic Model Generator from JSON Samples",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Pydantic model generation from JSON samples is practical. I do this by hand all the time when integrating with external APIs."
+  },
+  {
+    "id": "idea-033",
+    "title": "Local Dev SSL Certificate Manager",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Local SSL is a solved problem with mkcert. Wrapping it in another CLI adds marginal value."
+  },
+  {
+    "id": "idea-034",
+    "title": "React Component Prop Documenter",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "React prop documentation is a frontend concern I don't particularly care about. Fine for someone who does React daily."
+  },
+  {
+    "id": "idea-035",
+    "title": "FastAPI to OpenAPI Spec Enhancer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Enriching OpenAPI specs is nice but FastAPI already generates decent specs. The improvement is marginal."
+  },
+  {
+    "id": "idea-036",
+    "title": "VS Code Extension Settings Sync Tool",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "VS Code settings sync is built into VS Code now. This is solving a solved problem."
+  },
+  {
+    "id": "idea-037",
+    "title": "Feature Flag Configuration Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Feature flag boilerplate is useful but it's also a one-time setup per project. Not enough repeat value."
+  },
+  {
+    "id": "idea-038",
+    "title": "HTTP Request Replay Tool",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "HTTP request replay from logs is a real debugging technique. Having a tool that parses various log formats for this is practical."
+  },
+  {
+    "id": "idea-039",
+    "title": "Multi-Repo Changelog Aggregator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Multi-repo changelog aggregation is useful for release managers. Not a tool I'd build for myself."
+  },
+  {
+    "id": "idea-040",
+    "title": "Python Poetry to UV Migration Script",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Poetry to UV migration is timely and specific. Lots of Python projects need this right now. Good automation target."
+  },
+  {
+    "id": "idea-041",
+    "title": "JWT Debugger and Generator CLI",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "JWT debugging tools already exist (jwt.io). A CLI version is marginally better for automation."
+  },
+  {
+    "id": "idea-042",
+    "title": "Database Seed File Generator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Seed data that respects FK relationships is actually annoying to write by hand. This solves a real pain point."
+  },
+  {
+    "id": "idea-043",
+    "title": "API Endpoint Security Scanner",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Security scanning that actually reads the code and understands the context is far more useful than generic SAST tools. This has real value."
+  },
+  {
+    "id": "idea-044",
+    "title": "WebSocket Testing Harness Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "WebSocket testing is niche. If you need it, you need it, but most projects don't."
+  },
+  {
+    "id": "idea-045",
+    "title": "Nginx Config Generator for FastAPI",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Nginx config generation from FastAPI routes is practical. I've hand-written too many location blocks in my life."
+  },
+  {
+    "id": "idea-046",
+    "title": "Python Async Refactor Assistant",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Async refactoring is painful because it touches everything. Having Claude trace the call chain and convert holistically is a legitimate time saver."
+  },
+  {
+    "id": "idea-047",
+    "title": "GitHub Issue Template Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "GitHub issue templates are a nice-to-have. Not something that needs AI generation \u2014 a good template takes 10 minutes to write."
+  },
+  {
+    "id": "idea-048",
+    "title": "Log Format Standardizer",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Inconsistent logging is the bane of debugging production issues. Standardizing log format across a codebase is tedious work that pays dividends."
+  },
+  {
+    "id": "idea-049",
+    "title": "CORS Policy Generator and Tester",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "CORS config is a five-minute task. Building a whole tool around it is overkill."
+  },
+  {
+    "id": "idea-050",
+    "title": "Multi-Stage Docker Build Optimizer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Multi-stage Docker builds are best practice but require understanding build vs runtime deps. Claude doing this analysis is useful."
+  },
+  {
+    "id": "idea-051",
+    "title": "Substack Post Scheduler Pipeline",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "An automated content pipeline from Notion to Substack. I can feel the engagement farming from here. This is a content hamster wheel disguised as automation."
+  },
+  {
+    "id": "idea-052",
+    "title": "Blog Post to Twitter Thread Converter",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Blog to Twitter thread converter. This is the kind of tool that makes the internet worse. Hard pass."
+  },
+  {
+    "id": "idea-053",
+    "title": "YouTube Video Script Generator",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "YouTube script generator. I don't want to be a YouTuber. This is content creation work pretending to be a software project."
+  },
+  {
+    "id": "idea-054",
+    "title": "Substack Analytics Dashboard",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Analytics dashboards have value, but Substack's built-in analytics are decent. This is dashboard-building for the sake of it."
+  },
+  {
+    "id": "idea-055",
+    "title": "Newsletter Content Repurposer",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Content repurposing across five platforms is a full-time job even with automation. This is a commitment to being constantly online."
+  },
+  {
+    "id": "idea-056",
+    "title": "Podcast Show Notes Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Show notes from transcripts is actually useful if you're already recording. The pipeline itself is sound."
+  },
+  {
+    "id": "idea-057",
+    "title": "Content Calendar Auto-Planner",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "A 30-day content calendar auto-planner. This is the content treadmill made manifest. No."
+  },
+  {
+    "id": "idea-058",
+    "title": "Twitch Stream Recap Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Stream recap generation is fine if you're already streaming. It's post-processing, not a new commitment."
+  },
+  {
+    "id": "idea-059",
+    "title": "SEO Blog Post Optimizer",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "SEO optimization is the slow death of authentic writing. If the content is good, people will find it."
+  },
+  {
+    "id": "idea-060",
+    "title": "Ghost to Substack Migration Tool",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Platform migration tools have clear utility. One-time use but solves a real problem when you need it."
+  },
+  {
+    "id": "idea-061",
+    "title": "Technical Tutorial Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Tutorial generation from working code is interesting. The output quality would make or break this \u2014 could be great or could be generic slop."
+  },
+  {
+    "id": "idea-062",
+    "title": "Email Course Drip Sequence Builder",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Email drip sequences are marketing automation. I'm a sysadmin, not a growth hacker."
+  },
+  {
+    "id": "idea-063",
+    "title": "Markdown to Slide Deck Converter",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Markdown to slides is useful for conference talks. Marp already does most of this, but Claude could add better speaker notes."
+  },
+  {
+    "id": "idea-064",
+    "title": "Content Idea Brainstorm Pipeline",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Automated content idea generation. If you need a machine to tell you what to write about, maybe you don't have anything to say."
+  },
+  {
+    "id": "idea-065",
+    "title": "Substack Series Outline Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Planning a multi-part Substack series with narrative arcs. This is content strategy work, not engineering."
+  },
+  {
+    "id": "idea-066",
+    "title": "Cross-Platform Content Syndication Bot",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Cross-platform syndication is maintenance hell. Each platform has quirks that break your automation monthly."
+  },
+  {
+    "id": "idea-067",
+    "title": "Writing Voice Consistency Checker",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Voice consistency checking is interesting technically but serves the content creation machine I'm not interested in feeding."
+  },
+  {
+    "id": "idea-068",
+    "title": "Interview Content Extractor",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Interview content extraction is fine for journalists. Not my world."
+  },
+  {
+    "id": "idea-069",
+    "title": "Product Hunt Launch Content Kit",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Product Hunt launch kit. I've watched too many Product Hunt launches flame out in a week. This is hype cycle infrastructure."
+  },
+  {
+    "id": "idea-070",
+    "title": "Notion to Static Site Publisher",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Notion to static site is a genuinely useful pipeline. I'd bump this higher if it focused on operational docs rather than content publishing."
+  },
+  {
+    "id": "idea-071",
+    "title": "Case Study Template Engine",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Case study templates are useful for the portfolio. Mildly practical."
+  },
+  {
+    "id": "idea-072",
+    "title": "DevLog Auto-Formatter",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "DevLog formatting is fine. I'd actually use this if I were doing build-in-public, which I'm ambivalent about."
+  },
+  {
+    "id": "idea-073",
+    "title": "Changelog to Blog Post Converter",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Changelog to blog post conversion is a real task for product teams. Not something I'd build for personal use."
+  },
+  {
+    "id": "idea-074",
+    "title": "Micro-Content Batch Generator",
+    "sysadmin_score": 1,
+    "flavor_vote": "reject",
+    "argument": "30 days of micro-content from one piece. This is the content recycling plant. No thanks."
+  },
+  {
+    "id": "idea-075",
+    "title": "Technical Glossary Builder",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Technical glossary building is useful for documentation. Not exciting, but not offensive."
+  },
+  {
+    "id": "idea-076",
+    "title": "AI Image Prompt Library for Blog Posts",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "AI image prompt libraries for blog posts. This is content production overhead masquerading as tooling."
+  },
+  {
+    "id": "idea-077",
+    "title": "Substack A/B Subject Line Tester",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "A/B testing email subject lines. This is email marketing optimization. I fix servers, I don't optimize open rates."
+  },
+  {
+    "id": "idea-078",
+    "title": "Content Pillar Strategy Builder",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Content pillar strategy. This is marketing consultant work automated. Not my problem to solve."
+  },
+  {
+    "id": "idea-079",
+    "title": "RSS Feed Aggregator and Summarizer",
+    "sysadmin_score": 6,
+    "flavor_vote": "approve",
+    "argument": "RSS aggregation and summarization is actually useful for staying informed without drowning in feeds. The signal-to-noise filter is the key value."
+  },
+  {
+    "id": "idea-080",
+    "title": "Conference Talk Proposal Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Conference talk proposals are something I'd do maybe once a year. Not enough repeat value for a tool."
+  },
+  {
+    "id": "idea-081",
+    "title": "Landing Page Copy Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Landing page copy generation. I'm not a copywriter and I don't want to pretend to be one."
+  },
+  {
+    "id": "idea-082",
+    "title": "Video Description and Tag Optimizer",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "YouTube SEO optimization. See my comments on idea-059. Same problem, different platform."
+  },
+  {
+    "id": "idea-083",
+    "title": "Weekly Digest Email Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Automated weekly digest emails. More content production automation for a content machine I don't want to run."
+  },
+  {
+    "id": "idea-084",
+    "title": "Notion Knowledge Base Article Writer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Knowledge base article writing from internal docs is useful for support teams. Practical if you're in that role."
+  },
+  {
+    "id": "idea-085",
+    "title": "Comment Response Template Library",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Comment response template libraries. This is engagement automation. If you can't reply authentically, don't reply."
+  },
+  {
+    "id": "idea-086",
+    "title": "Long-Form to Short-Form Video Script Adapter",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Long-form to TikTok script conversion. I am too old and too tired for TikTok."
+  },
+  {
+    "id": "idea-087",
+    "title": "Automated Proofreader for Technical Posts",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Automated proofreading that catches broken code examples and outdated API references is genuinely valuable. Technical accuracy matters."
+  },
+  {
+    "id": "idea-088",
+    "title": "Portfolio Project Write-Up Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Portfolio write-ups from actual codebases are useful for job hunting. Practical with a clear use case."
+  },
+  {
+    "id": "idea-089",
+    "title": "Content Performance Comparison Report",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Content performance comparison reports. More analytics for the content machine."
+  },
+  {
+    "id": "idea-090",
+    "title": "Guest Post Pitch Generator",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Guest post pitch generation. Cold outreach automation is spam with extra steps."
+  },
+  {
+    "id": "idea-091",
+    "title": "Automated Blog Post Featured Image Text Overlay",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Blog header image generation is a real task but it's cosmetic, not operational."
+  },
+  {
+    "id": "idea-092",
+    "title": "Content Audit Spreadsheet Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Content auditing is useful for large sites. It's a one-time cleanup task, not an ongoing tool."
+  },
+  {
+    "id": "idea-093",
+    "title": "Competitive Content Analysis Tool",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Competitive content analysis. I don't want to optimize content strategy against competitors. I want to build useful things."
+  },
+  {
+    "id": "idea-094",
+    "title": "Evergreen Content Updater Pipeline",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Evergreen content updating is actually responsible content management. Flagging stale technical references has real value."
+  },
+  {
+    "id": "idea-095",
+    "title": "Thread-Based Writing App",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "A thread-based writing app is a product that needs users and ongoing development. Too much babysitting."
+  },
+  {
+    "id": "idea-096",
+    "title": "Content Licensing and Syndication Tracker",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Content licensing tracker. How much content are you producing that you need a licensing tracker? This solves a problem I don't have."
+  },
+  {
+    "id": "idea-097",
+    "title": "Quote Card Generator for Social Media",
+    "sysadmin_score": 1,
+    "flavor_vote": "reject",
+    "argument": "Quote card generators for social media. Peak content mill energy."
+  },
+  {
+    "id": "idea-098",
+    "title": "Publishing Workflow Notion Template Pack",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Notion template packs are useful but it's more of a product than a tool. Needs ongoing audience to matter."
+  },
+  {
+    "id": "idea-099",
+    "title": "Automated Copyright and Attribution Checker",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Attribution checking is responsible but niche. Most people just use their own content."
+  },
+  {
+    "id": "idea-100",
+    "title": "Content Backlink Opportunity Finder",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Internal backlink optimization is SEO housekeeping. Fine if you have a large content library, unnecessary if you don't."
+  },
+  {
+    "id": "idea-101",
+    "title": "Ticket Triage Auto-Classifier",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Ticket triage classification is exactly what I spent years doing manually. Automating the initial sort saves real human time on real work."
+  },
+  {
+    "id": "idea-102",
+    "title": "Runbook Generator from Incident Reports",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Runbook generation from incident reports. This is the dream. Every incident should produce a runbook and almost none of them do because we're too exhausted after the incident."
+  },
+  {
+    "id": "idea-103",
+    "title": "Support Response Template Library Builder",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Support response templates are useful but they're also a one-time creation task. Not ongoing automation."
+  },
+  {
+    "id": "idea-104",
+    "title": "Incident Timeline Reconstructor",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Incident timeline reconstruction from scattered logs and chat messages. I have literally spent days doing this by hand. Automate it yesterday."
+  },
+  {
+    "id": "idea-105",
+    "title": "SLA Compliance Dashboard",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "SLA dashboards are useful for the business. Boring to build, boring to maintain, but necessary."
+  },
+  {
+    "id": "idea-106",
+    "title": "Customer Health Score Calculator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Customer health scores are a product/CS metric. Useful if you're running a SaaS, not a personal tool."
+  },
+  {
+    "id": "idea-107",
+    "title": "Knowledge Base Gap Analyzer",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "KB gap analysis from support tickets is brilliant. Every unanswered question is a missing article. This is exactly the kind of pattern detection that saves support teams hours."
+  },
+  {
+    "id": "idea-108",
+    "title": "Escalation Decision Tree Builder",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Escalation decision trees are useful for onboarding new support agents. One-time creation, low ongoing value."
+  },
+  {
+    "id": "idea-109",
+    "title": "Support Ticket Sentiment Analyzer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Sentiment analysis on support tickets sounds good but in practice the signal is noisy. Angry customers write short emails; calm ones write novels."
+  },
+  {
+    "id": "idea-110",
+    "title": "On-Call Rotation Manager",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "On-call rotation management with fairness tracking. I've been on the wrong end of unfair rotations. This tool would prevent resentment and burnout."
+  },
+  {
+    "id": "idea-111",
+    "title": "Post-Mortem Report Generator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Post-mortem report generation with blameless framing. The hardest part of post-mortems is keeping them blameless. Having Claude enforce that structure is genuinely helpful."
+  },
+  {
+    "id": "idea-112",
+    "title": "Status Page Content Generator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Translating technical incidents into customer-facing status updates is a skill most engineers lack. Good automation target."
+  },
+  {
+    "id": "idea-113",
+    "title": "Support Metrics Weekly Report Automator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Weekly support metrics reports are useful but most ticketing systems have this built in. The narrative layer is the differentiator."
+  },
+  {
+    "id": "idea-114",
+    "title": "Customer Feedback Categorizer",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Feedback categorization is useful for product teams. Standard NLP task, nothing novel."
+  },
+  {
+    "id": "idea-115",
+    "title": "Debug Log Explainer",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Debug log explainer. I've spent fifteen years reading stack traces. Having Claude explain them to less experienced team members saves my time and theirs."
+  },
+  {
+    "id": "idea-116",
+    "title": "Support Agent Onboarding Curriculum Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Support agent onboarding curriculum is useful but it's a one-time document creation. Low repeat value."
+  },
+  {
+    "id": "idea-117",
+    "title": "API Error Response Standardizer",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "API error response standardization is unglamorous but important. Inconsistent error formats cause real support burden downstream."
+  },
+  {
+    "id": "idea-118",
+    "title": "Support Ticket Deduplicator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Ticket deduplication is useful at scale. For small teams, you just know your tickets."
+  },
+  {
+    "id": "idea-119",
+    "title": "Customer Communication Audit Tool",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Communication audit tools feel like management overhead. Let good agents communicate and coach the ones who struggle."
+  },
+  {
+    "id": "idea-120",
+    "title": "Ops Alert Noise Reducer",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Alert noise reduction. This is the single biggest quality-of-life improvement you can make for an ops team. Alert fatigue kills people slowly."
+  },
+  {
+    "id": "idea-121",
+    "title": "Interactive Troubleshooting Chatbot Builder",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Troubleshooting chatbots sound good but they need constant maintenance as the product changes. Hidden ongoing cost."
+  },
+  {
+    "id": "idea-122",
+    "title": "Customer Journey Mapper from Support Data",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Customer journey mapping from support data is a product management exercise. Useful data, not my tool to build."
+  },
+  {
+    "id": "idea-123",
+    "title": "Support Queue Priority Rebalancer",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Queue priority rebalancing is useful at scale. For most teams, the existing ticketing system handles this adequately."
+  },
+  {
+    "id": "idea-124",
+    "title": "Release Notes Impact Assessor",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Predicting which releases will generate support tickets is operationally valuable. Lets you staff up and prepare articles before the flood."
+  },
+  {
+    "id": "idea-125",
+    "title": "Internal Wiki Search Enhancer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Semantic search over internal docs is a real pain point. Confluence search is terrible and everyone knows it."
+  },
+  {
+    "id": "idea-126",
+    "title": "Support Macro Optimizer",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Macro optimization is micro-optimization. The ROI of tweaking canned responses is minimal."
+  },
+  {
+    "id": "idea-127",
+    "title": "Change Management Checklist Generator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Change management checklists with rollback plans. I've seen too many changes go sideways because someone skipped a step. This is operational hygiene."
+  },
+  {
+    "id": "idea-128",
+    "title": "Cross-Team Dependency Tracker for Ops",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Service ownership tracking is critical for incident response. Knowing who owns what at 2am saves minutes that feel like hours."
+  },
+  {
+    "id": "idea-129",
+    "title": "Automated Capacity Planning Report",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Capacity planning reports are the kind of thing that prevents outages instead of just responding to them. Proactive ops is the best ops."
+  },
+  {
+    "id": "idea-130",
+    "title": "Support SOP Document Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "SOP documents are useful but they're a one-time creation task that rots without maintenance."
+  },
+  {
+    "id": "idea-131",
+    "title": "Customer Account Health Dashboard",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Customer health dashboards are a product/CS tool. Not my primary concern but I see the value."
+  },
+  {
+    "id": "idea-132",
+    "title": "Automated Regression Test Trigger for Support Bugs",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Auto-generating regression tests from bug reports closes the loop between support and engineering. Practical and prevents repeat issues."
+  },
+  {
+    "id": "idea-133",
+    "title": "Support Agent Performance Coach",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Performance coaching from ticket analysis feels invasive. I'd rather have a human manager handle coaching."
+  },
+  {
+    "id": "idea-134",
+    "title": "Infrastructure Cost Anomaly Detector",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Infrastructure cost anomaly detection. I've been surprised by $3000 bills from a forgotten instance. This is the tool that prevents that."
+  },
+  {
+    "id": "idea-135",
+    "title": "Service Dependency Health Checker",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Service dependency health checks are table stakes for production. Simple, essential, and the kind of thing Claude can scaffold in an hour."
+  },
+  {
+    "id": "idea-136",
+    "title": "Support Ticket to Bug Report Converter",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Converting support tickets to structured bug reports bridges the gap between customer language and engineering needs. Real operational value."
+  },
+  {
+    "id": "idea-137",
+    "title": "Outage Communication Template Engine",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Outage communication templates save time when you're stressed and typing fast. Good crisis tooling."
+  },
+  {
+    "id": "idea-138",
+    "title": "Third-Party API Status Aggregator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Third-party API status monitoring before your users notice. This is proactive ops at its best."
+  },
+  {
+    "id": "idea-139",
+    "title": "Support Coverage Gap Analyzer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Coverage gap analysis is useful for support managers. Not something I'd build for myself."
+  },
+  {
+    "id": "idea-140",
+    "title": "Feature Request Vote Aggregator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Feature request aggregation is useful but most companies already have a tool for this. Reinventing the wheel."
+  },
+  {
+    "id": "idea-141",
+    "title": "Ops Playbook Version Controller",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Git-based version control for playbooks. Operational docs should be version controlled. This is just good practice codified."
+  },
+  {
+    "id": "idea-142",
+    "title": "Customer Churn Risk Predictor",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Churn prediction is a data science project disguised as a support tool. Complex to build, needs lots of data to be useful."
+  },
+  {
+    "id": "idea-143",
+    "title": "Automated SSL Certificate Monitor",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "SSL certificate monitoring. I've been woken up by expired certs. Set this up once, never think about it again. Perfect automation target."
+  },
+  {
+    "id": "idea-144",
+    "title": "Support Channel Routing Optimizer",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Support channel routing optimization is useful at enterprise scale. Overkill for most teams."
+  },
+  {
+    "id": "idea-145",
+    "title": "Compliance Audit Preparation Kit",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Compliance audit prep from existing configs saves weeks of manual documentation for SOC2 or GDPR. Real time and money saver."
+  },
+  {
+    "id": "idea-146",
+    "title": "Log Query Builder for Non-Engineers",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Natural language to log queries lets support agents self-serve instead of bugging engineers. Reduces interrupt-driven work."
+  },
+  {
+    "id": "idea-147",
+    "title": "Support Handoff Document Generator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Shift handoff documents prevent context loss between support shifts. Simple automation, high value."
+  },
+  {
+    "id": "idea-148",
+    "title": "Database Query Performance Explainer",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Query performance explanation from EXPLAIN output. I can read query plans but it took years to learn. This democratizes that knowledge."
+  },
+  {
+    "id": "idea-149",
+    "title": "Automated Disaster Recovery Test Runner",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "DR test automation. Nobody tests their disaster recovery until it's too late. Making it easy to test means it actually gets tested."
+  },
+  {
+    "id": "idea-150",
+    "title": "Support Team OKR Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "OKR generation feels like management theater. The metrics are useful, the OKR framework is overhead."
+  },
+  {
+    "id": "idea-151",
+    "title": "Discord Moderation Bot with AI Judgment",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "AI moderation that understands sarcasm and community context. I managed a 60K Discord. The nuance problem is real and current tools are blunt instruments."
+  },
+  {
+    "id": "idea-152",
+    "title": "Discord Welcome Funnel Automator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Welcome funnel automation is useful for large servers. It's a one-time setup with ongoing tweaks."
+  },
+  {
+    "id": "idea-153",
+    "title": "Discord Server Analytics Dashboard",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Server analytics dashboards are useful for community managers. Not groundbreaking but practical."
+  },
+  {
+    "id": "idea-154",
+    "title": "Community FAQ Bot Builder",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "FAQ bot from existing community data is practical. Every large Discord needs one and building them from scratch is tedious."
+  },
+  {
+    "id": "idea-155",
+    "title": "Discord Event Scheduler and RSVP Tracker",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Event scheduling bots exist. This is incremental improvement on existing solutions."
+  },
+  {
+    "id": "idea-156",
+    "title": "Community Content Highlight Bot",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Auto-highlighting content is nice but the engagement threshold tuning is where the real work is. Easy to build, hard to tune."
+  },
+  {
+    "id": "idea-157",
+    "title": "Discord Role Progression System",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Gamified role systems can be fun but they also attract people who game the system. Creates moderation problems."
+  },
+  {
+    "id": "idea-158",
+    "title": "Community Pulse Survey Bot",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Pulse surveys in Discord are fine. Survey fatigue is real though \u2014 people stop responding after week 3."
+  },
+  {
+    "id": "idea-159",
+    "title": "Discord Moderation Action Logger",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Comprehensive mod logging is essential for any server over 1000 members. Searchable history prevents repeat offender problems."
+  },
+  {
+    "id": "idea-160",
+    "title": "Community Member CRM for Discord",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Community CRM is a niche tool. Most Discord servers don't need this level of tracking."
+  },
+  {
+    "id": "idea-161",
+    "title": "Discord Thread Summarizer Bot",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Thread summarization for long discussions is genuinely useful. Catching up on a 200-message thread is painful without this."
+  },
+  {
+    "id": "idea-162",
+    "title": "Anti-Spam ML Filter for Discord",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "ML spam detection from mod actions is smart in theory but needs a lot of training data and ongoing maintenance."
+  },
+  {
+    "id": "idea-163",
+    "title": "Discord Ticket System Bot",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Ticket system bots are bread and butter for support-style Discord servers. Well-understood problem, clear solution."
+  },
+  {
+    "id": "idea-164",
+    "title": "Community Contributor Spotlight Automator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Automated contributor spotlights feel performative. Real recognition should come from humans, not algorithms."
+  },
+  {
+    "id": "idea-165",
+    "title": "Discord Channel Archiver and Search Tool",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Discord channel archival with search is something I've needed and never had. Messages vanish and institutional knowledge dies."
+  },
+  {
+    "id": "idea-166",
+    "title": "Community Growth Tracker Dashboard",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Growth tracking dashboards are fine. Discord Insights covers the basics already."
+  },
+  {
+    "id": "idea-167",
+    "title": "Discord Auto-Responder for Common Questions",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Auto-responder for common questions reduces mod workload on repetitive queries. Practical time saver for large servers."
+  },
+  {
+    "id": "idea-168",
+    "title": "Community Challenge and Contest Bot",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Contest management bots are fun but they're also a lot of ongoing work to run the actual contests."
+  },
+  {
+    "id": "idea-169",
+    "title": "Discord Server Template Exporter",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Server template export is useful for consultants who set up multiple servers. Niche but practical."
+  },
+  {
+    "id": "idea-170",
+    "title": "Twitch Chat to Discord Bridge",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Twitch-Discord bridge is useful if you're actively streaming. Platform-specific and requires both ecosystems."
+  },
+  {
+    "id": "idea-171",
+    "title": "Community Resource Library Bot",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Resource library bots are nice but they need constant curation to stay useful. Hidden maintenance cost."
+  },
+  {
+    "id": "idea-172",
+    "title": "Discord Raid Protection System",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Raid protection is non-negotiable for any public Discord. I've dealt with raids at 3am. Automated detection and lockdown saves your community."
+  },
+  {
+    "id": "idea-173",
+    "title": "Community Mentorship Matching Bot",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Mentorship matching bots are well-intentioned but matching algorithms rarely capture what makes a good mentor-mentee pair."
+  },
+  {
+    "id": "idea-174",
+    "title": "Discord Server Health Report Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Monthly server health reports are useful for community management. Automated is better than manual."
+  },
+  {
+    "id": "idea-175",
+    "title": "Community Onboarding Drip Message System",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Onboarding drip DMs are useful but also feel spammy if not done carefully. Fine line between helpful and annoying."
+  },
+  {
+    "id": "idea-176",
+    "title": "Discord Reaction Role Manager",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Reaction role management exists in every bot framework. This is reinventing Carl-bot."
+  },
+  {
+    "id": "idea-177",
+    "title": "Community Project Showcase Board",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Project showcase boards are nice for community engagement but need ongoing moderation."
+  },
+  {
+    "id": "idea-178",
+    "title": "Discord Webhook Integration Hub",
+    "sysadmin_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Webhook integration management is actually useful. I've had webhooks break silently and miss notifications for days."
+  },
+  {
+    "id": "idea-179",
+    "title": "Community Conflict Resolution Tracker",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Conflict resolution tracking for mods is essential for consistency. Without records, you make different decisions for the same behavior."
+  },
+  {
+    "id": "idea-180",
+    "title": "Discord Channel Topic Rotation Bot",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Channel topic rotation feels like forced engagement. Good communities generate their own discussions."
+  },
+  {
+    "id": "idea-181",
+    "title": "Community Feedback Collection Pipeline",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Feedback collection piped to Notion is a clean workflow. Practical integration."
+  },
+  {
+    "id": "idea-182",
+    "title": "Discord Stream Notification System",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Stream notifications are standard bot functionality. Every Twitch-integrated bot does this already."
+  },
+  {
+    "id": "idea-183",
+    "title": "Community Leaderboard and Achievements System",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Gamification and achievements. I've seen this create toxic competition in communities more than genuine engagement."
+  },
+  {
+    "id": "idea-184",
+    "title": "Discord Moderation Playbook Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Moderation playbook generation from existing rules is useful for scaling the mod team. Good documentation exercise."
+  },
+  {
+    "id": "idea-185",
+    "title": "Community AMA Bot",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "AMA management bots are useful for events but it's a niche feature you'd use maybe once a month."
+  },
+  {
+    "id": "idea-186",
+    "title": "Discord AutoMod Rule Optimizer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "AutoMod rule optimization from false positive data is a real pain point. Getting AutoMod thresholds right is an ongoing battle."
+  },
+  {
+    "id": "idea-187",
+    "title": "Community Newsletter from Discord Activity",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Community newsletter from Discord activity is content creation with extra steps."
+  },
+  {
+    "id": "idea-188",
+    "title": "Discord Bot Command Framework Generator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Bot scaffolding is useful boilerplate automation. Slash commands, permissions, and DB integration are the tedious parts. Let Claude handle it."
+  },
+  {
+    "id": "idea-189",
+    "title": "Community Partner Management Dashboard",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Partner management dashboards are overkill for most community partnerships. A shared Google Doc would suffice."
+  },
+  {
+    "id": "idea-190",
+    "title": "Discord Message Formatting Helper Bot",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Message formatting helper bots exist. This is a solved problem."
+  },
+  {
+    "id": "idea-191",
+    "title": "Community Skill Tree Tracker",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Skill tree trackers in Discord feel like gamification for gamification's sake."
+  },
+  {
+    "id": "idea-192",
+    "title": "Discord Scheduled Message Manager",
+    "sysadmin_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Scheduled message management with timezone awareness is practical for global communities. Simple, useful."
+  },
+  {
+    "id": "idea-193",
+    "title": "Community Voice Channel Activity Tracker",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Voice channel analytics are mildly interesting. Not sure what action you take from the data."
+  },
+  {
+    "id": "idea-194",
+    "title": "Discord Server Backup and Restore Tool",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Server backup and restore is something every server admin wants and Discord doesn't natively support well. Real gap in tooling."
+  },
+  {
+    "id": "idea-195",
+    "title": "Community Polls and Governance Bot",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Community polling with ranked choice is well-engineered but most communities just use emoji reactions and call it a day."
+  },
+  {
+    "id": "idea-196",
+    "title": "Discord Link Preview Enhancer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Link preview enhancement is a nice quality-of-life feature. Not essential."
+  },
+  {
+    "id": "idea-197",
+    "title": "Community Timezone Coordinator Bot",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Timezone coordination is useful for global teams. Worldtimebuddy exists but a Discord-native version has some value."
+  },
+  {
+    "id": "idea-198",
+    "title": "Discord Engagement Heatmap Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Engagement heatmaps are interesting data but low actionability. You post when you have something to say, not when the heatmap tells you to."
+  },
+  {
+    "id": "idea-199",
+    "title": "Community Code Review Bot",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Community code review bots are educational but could also be annoying if unsolicited. Needs careful opt-in design."
+  },
+  {
+    "id": "idea-200",
+    "title": "Discord Server Migration Planner",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Server migration planning is useful for large restructures but it's a one-time operation."
+  },
+  {
+    "id": "idea-201",
+    "title": "AI Meeting Notes Summarizer SaaS",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Meeting notes SaaS is a crowded market. Otter, Fireflies, and a dozen others already do this. Hard to differentiate."
+  },
+  {
+    "id": "idea-202",
+    "title": "AI Resume Tailor Tool",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Resume tailoring has clear personal utility. It's a tool I'd use during a job search, which makes it situationally valuable."
+  },
+  {
+    "id": "idea-203",
+    "title": "AI Code Review as a Service",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "AI code review as a GitHub App. The market is getting crowded \u2014 CodeRabbit, Sourcery, etc. Hard to compete."
+  },
+  {
+    "id": "idea-204",
+    "title": "AI Customer Email Drafting Tool",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Customer email drafting is useful for support teams but it's a crowded space with existing solutions."
+  },
+  {
+    "id": "idea-205",
+    "title": "AI Changelog Writer SaaS",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "AI changelog writer. Overlaps with idea-016. Same marginal improvement over existing tools."
+  },
+  {
+    "id": "idea-206",
+    "title": "AI-Powered Technical Writing Assistant",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Technical writing assistant is useful but competes with Grammarly Business and similar tools. Crowded space."
+  },
+  {
+    "id": "idea-207",
+    "title": "AI Commit Message Generator SaaS",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Commit message generator exists in multiple forms. VS Code extensions already do this with Copilot."
+  },
+  {
+    "id": "idea-208",
+    "title": "AI Interview Prep Coach",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Interview prep coaching for support and DevOps roles is personally relevant. Useful during job search."
+  },
+  {
+    "id": "idea-209",
+    "title": "AI SOW and Proposal Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "SOW generators are useful for freelancers. Not currently relevant to me."
+  },
+  {
+    "id": "idea-210",
+    "title": "AI Documentation Translator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Documentation translation is a real need but building a SaaS around it requires dealing with nuances at scale."
+  },
+  {
+    "id": "idea-211",
+    "title": "AI Standup Report Generator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Auto-generated standup reports from git and tickets. This eliminates the daily chore of writing standups. I'd use this immediately."
+  },
+  {
+    "id": "idea-212",
+    "title": "AI API Documentation Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "API documentation generation competes with established tools like Swagger, Redocly. Needs a strong differentiator."
+  },
+  {
+    "id": "idea-213",
+    "title": "AI Privacy Policy Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Privacy policy generation is useful but legally risky. AI-generated legal docs need human review anyway."
+  },
+  {
+    "id": "idea-214",
+    "title": "AI Database Schema Designer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Database schema design from natural language is a solid tool. Going from description to normalized schema with migrations saves design time."
+  },
+  {
+    "id": "idea-215",
+    "title": "AI Slack Bot for Team Knowledge",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Slack knowledge bot with RAG. Useful concept but requires significant data pipeline work and ongoing tuning."
+  },
+  {
+    "id": "idea-216",
+    "title": "AI Time Estimation Tool for Dev Tasks",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Time estimation is famously unreliable even with AI. This would give false confidence."
+  },
+  {
+    "id": "idea-217",
+    "title": "AI Content Moderation API",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Content moderation API is a real product category but requires scale to be viable as a service."
+  },
+  {
+    "id": "idea-218",
+    "title": "AI Invoice and Receipt Parser",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Invoice parsing is a solved problem with commercial solutions. Hard to compete with Veryfi, Mindee, etc."
+  },
+  {
+    "id": "idea-219",
+    "title": "AI Bug Report Enhancer",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Bug report enrichment is useful for support-to-engineering handoff. Practical."
+  },
+  {
+    "id": "idea-220",
+    "title": "AI Email Unsubscribe Manager",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Email unsubscribe managers exist. Unroll.me did this years ago."
+  },
+  {
+    "id": "idea-221",
+    "title": "AI Competitive Analysis Report Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Competitive analysis reports need real market data to be useful. An AI-generated one would be shallow."
+  },
+  {
+    "id": "idea-222",
+    "title": "AI Codebase Q&A Bot",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Codebase Q&A with full context understanding is one of the best applications of large context windows. Genuinely useful for onboarding."
+  },
+  {
+    "id": "idea-223",
+    "title": "AI Workflow Automation Describer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Workflow to automation config translation is useful but each platform has unique constraints that make generic translation fragile."
+  },
+  {
+    "id": "idea-224",
+    "title": "AI Sprint Retrospective Facilitator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Retrospective facilitation is a human process. Automating the collection is fine, automating the facilitation misses the point."
+  },
+  {
+    "id": "idea-225",
+    "title": "AI Technical Debt Scorer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Technical debt scoring is subjective but having a baseline quantification helps prioritize remediation. Useful for making the case to management."
+  },
+  {
+    "id": "idea-226",
+    "title": "AI Personal CRM",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Personal CRM is a category with many abandoned projects. The problem is data entry, not the tool itself."
+  },
+  {
+    "id": "idea-227",
+    "title": "AI Onboarding Checklist Generator for SaaS",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Onboarding checklist personalization is a product feature, not a standalone product."
+  },
+  {
+    "id": "idea-228",
+    "title": "AI Job Description Analyzer",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Job description analysis is useful for job seekers. Distinguishing real vs aspirational requirements is legitimately helpful."
+  },
+  {
+    "id": "idea-229",
+    "title": "AI Notion Template Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Notion template generation via API is useful but the Notion template marketplace already exists."
+  },
+  {
+    "id": "idea-230",
+    "title": "AI Error Message Writer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Error message writing is a subset of idea-015. Same lukewarm reaction."
+  },
+  {
+    "id": "idea-231",
+    "title": "AI Weekly Report Writer for Managers",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Weekly report generation from multiple sources is useful for managers. Aggregation is the hard part."
+  },
+  {
+    "id": "idea-232",
+    "title": "AI Contract Clause Reviewer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Contract review is legally sensitive. I'd want a lawyer to verify, which defeats the purpose of automation."
+  },
+  {
+    "id": "idea-233",
+    "title": "AI Microservice Name Generator",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Microservice name generator. This is a joke tool masquerading as a product. Name your services clearly and move on."
+  },
+  {
+    "id": "idea-234",
+    "title": "AI Learning Path Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Learning path generation is useful but generic. The best learning paths are opinionated and specific."
+  },
+  {
+    "id": "idea-235",
+    "title": "AI Git Repository Analyzer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Repository health analysis \u2014 bus factor, code ownership, commit patterns. This surfaces real team risks that managers don't see until it's too late."
+  },
+  {
+    "id": "idea-236",
+    "title": "AI Feedback Synthesizer for Product Teams",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Feedback synthesis for product teams is useful but most companies already have a workflow for this."
+  },
+  {
+    "id": "idea-237",
+    "title": "AI Architecture Decision Record Writer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "ADR generation from decision context. Architecture Decision Records are valuable but nobody writes them because it's extra work. This removes the friction."
+  },
+  {
+    "id": "idea-238",
+    "title": "AI Personal Finance Categorizer",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Personal finance categorization is a solved problem. Mint, YNAB, and every banking app do this."
+  },
+  {
+    "id": "idea-239",
+    "title": "AI Startup Idea Validator",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Startup idea validation reports from AI. If your idea needs an AI to validate it, that's not validation."
+  },
+  {
+    "id": "idea-240",
+    "title": "AI Meeting Agenda Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Meeting agenda generation. Just write the agenda. It takes five minutes."
+  },
+  {
+    "id": "idea-241",
+    "title": "AI Deployment Checklist Generator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Deployment checklist generation from a PR. Context-aware deployment plans prevent the kind of mistakes that wake you up at 2am. I'd use this on every deploy."
+  },
+  {
+    "id": "idea-242",
+    "title": "AI Customer Success Playbook Builder",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Customer success playbooks are CS team tools. Not my domain."
+  },
+  {
+    "id": "idea-243",
+    "title": "AI Slack Channel Summarizer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Slack channel summarization so I can skip the noise and get the decisions. This saves 30 minutes a day minimum."
+  },
+  {
+    "id": "idea-244",
+    "title": "AI Wireframe to Code Converter",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Wireframe to code is impressive as a demo but the output always needs heavy editing. Demo-ware territory."
+  },
+  {
+    "id": "idea-245",
+    "title": "AI Notion Database Query Builder",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Natural language Notion queries are useful but Notion's own filtering is getting better. Diminishing returns."
+  },
+  {
+    "id": "idea-246",
+    "title": "AI Code Refactoring Suggestion Engine",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Refactoring suggestions with before/after examples. Claude already does this in-context. Not sure a standalone tool adds much."
+  },
+  {
+    "id": "idea-247",
+    "title": "AI Bookmark Organizer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Bookmark organization. I've tried organizing bookmarks five times. The problem isn't the tool, it's me."
+  },
+  {
+    "id": "idea-248",
+    "title": "AI Test Data Generator API",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Test data generation API that respects relationships and constraints. This is the kind of infrastructure service that every test suite needs."
+  },
+  {
+    "id": "idea-249",
+    "title": "AI GitHub Profile Optimizer",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "GitHub profile optimization feels like LinkedIn optimization for developers. Just ship good code."
+  },
+  {
+    "id": "idea-250",
+    "title": "AI SaaS Pricing Page Analyzer",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "SaaS pricing page scraping is useful once when evaluating tools. Not a product I'd build."
+  },
+  {
+    "id": "idea-251",
+    "title": "drinkYourOJ Brand Style Guide Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Brand style guide generation. I don't have a brand. I have skills and a track record. This is personal branding culture I find exhausting."
+  },
+  {
+    "id": "idea-252",
+    "title": "drinkYourOJ Link-in-Bio Hub",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Link-in-bio page with A/B testing. I don't need to optimize my social media funnel. I need to build things."
+  },
+  {
+    "id": "idea-253",
+    "title": "Personal Portfolio Site with Project Showcase",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Portfolio site is useful for job hunting. It's a one-time build that needs occasional updates."
+  },
+  {
+    "id": "idea-254",
+    "title": "drinkYourOJ Substack Growth Automation",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Substack growth automation. Growth hacking for newsletters. I'd rather have 100 readers who care than 10,000 who don't."
+  },
+  {
+    "id": "idea-255",
+    "title": "Personal Knowledge Management System",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Personal knowledge management in Notion is something I actually use. Automating capture from multiple sources into a zettelkasten has real daily value."
+  },
+  {
+    "id": "idea-256",
+    "title": "drinkYourOJ Twitch Stream Toolkit",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Twitch stream toolkit is useful if streaming is a priority. It's not currently my focus."
+  },
+  {
+    "id": "idea-257",
+    "title": "Career Narrative Document Builder",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Career narrative document is useful for job applications. It's a one-time writing exercise, not an ongoing tool."
+  },
+  {
+    "id": "idea-258",
+    "title": "Job Application Tracker with AI Follow-Up",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Job application tracker with follow-up reminders is practical during an active job search."
+  },
+  {
+    "id": "idea-259",
+    "title": "drinkYourOJ Content Repurposing Engine",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Content repurposing engine. Same as idea-055. Content hamster wheel with more platforms."
+  },
+  {
+    "id": "idea-260",
+    "title": "Technical Blog Post Series: Claude Code Deep Dives",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "A Claude Code deep dive blog series has educational value but it's a content commitment, not a software project."
+  },
+  {
+    "id": "idea-261",
+    "title": "Personal Brand Analytics Unified Dashboard",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Personal brand analytics dashboard across five platforms. This is vanity metrics centralized."
+  },
+  {
+    "id": "idea-262",
+    "title": "drinkYourOJ Email Signature Generator",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Dynamic email signature generator. Nobody reads email signatures. This is effort for near-zero return."
+  },
+  {
+    "id": "idea-263",
+    "title": "Resume Variant Generator for Target Roles",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Resume variant generation for different role types is practical and time-saving. Tailoring resumes is tedious manual work."
+  },
+  {
+    "id": "idea-264",
+    "title": "Open Source Contribution Finder",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Open source contribution finder matching your stack is useful for building credibility. Good for career growth."
+  },
+  {
+    "id": "idea-265",
+    "title": "drinkYourOJ Merchandise Design Pipeline",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Merchandise design pipeline. I'm not selling t-shirts. This is brand-building theater."
+  },
+  {
+    "id": "idea-266",
+    "title": "Technical Interview Prep Tracker",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Interview prep with spaced repetition is a solid approach. Useful during active job search."
+  },
+  {
+    "id": "idea-267",
+    "title": "Substack Series: From Sysadmin to AI Builder",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "A Substack series about career transition. It's content creation, not a tool. Might be cathartic to write but it's not automation."
+  },
+  {
+    "id": "idea-268",
+    "title": "drinkYourOJ Discord Community Launch Kit",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Discord community launch kit. Useful if launching a new community, one-time use."
+  },
+  {
+    "id": "idea-269",
+    "title": "Personal API: Justin-as-a-Service",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Personal API serving your info as JSON. It's a fun project but who's consuming this API? Solution without a problem."
+  },
+  {
+    "id": "idea-270",
+    "title": "Speaking Engagement Pitch Kit Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Speaking engagement pitch kits. I'd need to want to speak at conferences first."
+  },
+  {
+    "id": "idea-271",
+    "title": "GitHub README Profile Enhancer",
+    "sysadmin_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Dynamic GitHub profile README with auto-updating stats is a one-time setup that keeps working. Minimal maintenance, decent visibility."
+  },
+  {
+    "id": "idea-272",
+    "title": "drinkYourOJ Podcast Launch Kit",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Podcast launch kit. This is a commitment to regular content production I'm not sure about."
+  },
+  {
+    "id": "idea-273",
+    "title": "Networking Event Follow-Up Automator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Networking follow-up automation. The personal touch matters in follow-ups. Automation risks making them feel generic."
+  },
+  {
+    "id": "idea-274",
+    "title": "drinkYourOJ Content Monetization Analyzer",
+    "sysadmin_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Content monetization analysis. I don't want to monetize content. I want to build useful tools."
+  },
+  {
+    "id": "idea-275",
+    "title": "Personal OKR Tracker with Weekly Reviews",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Personal OKR tracking in Notion is fine. I prefer simple task lists to formal OKR frameworks."
+  },
+  {
+    "id": "idea-276",
+    "title": "LinkedIn Content Strategy Pipeline",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "LinkedIn content strategy pipeline. LinkedIn posts optimized for the algorithm. This is the definition of performing for an audience."
+  },
+  {
+    "id": "idea-277",
+    "title": "drinkYourOJ YouTube Channel Launch Kit",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "YouTube channel launch kit. Another content platform commitment I don't need."
+  },
+  {
+    "id": "idea-278",
+    "title": "Cold Email Template Library for Job Search",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Cold email templates for job search are useful but cold outreach success rates are abysmal regardless of template quality."
+  },
+  {
+    "id": "idea-279",
+    "title": "Personal Brand Competitor Analysis",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Personal brand competitor analysis. I'm not competing with other content creators. I'm trying to be useful."
+  },
+  {
+    "id": "idea-280",
+    "title": "drinkYourOJ Media Kit Generator",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Media kit for sponsorships. I don't have sponsors and I don't want to optimize for getting them."
+  },
+  {
+    "id": "idea-281",
+    "title": "Technical Writing Portfolio Builder",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Technical writing portfolio is useful for job applications. Practical, one-time effort."
+  },
+  {
+    "id": "idea-282",
+    "title": "GhostEditor Marketing Site",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "GhostEditor marketing site is useful if GhostEditor is a real product being launched. Context-dependent."
+  },
+  {
+    "id": "idea-283",
+    "title": "ClipForge Documentation Site",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "ClipForge documentation site is responsible product development. If it's a real tool, it needs docs."
+  },
+  {
+    "id": "idea-284",
+    "title": "drinkYourOJ Community Guidelines Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Community guidelines are necessary but it's a document, not a software project."
+  },
+  {
+    "id": "idea-285",
+    "title": "Personal CRM for Professional Network",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Personal CRM in Notion. Duplicate concept of idea-226. Same data entry problem."
+  },
+  {
+    "id": "idea-286",
+    "title": "drinkYourOJ Twitch Overlay Suite",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Twitch overlay suite. Same as idea-256 \u2014 only useful if streaming is a priority."
+  },
+  {
+    "id": "idea-287",
+    "title": "Weekly Build-in-Public Update Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Build-in-public weekly updates are content creation dressed up as engineering output."
+  },
+  {
+    "id": "idea-288",
+    "title": "Freelance Rate Calculator and Proposal Tool",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Freelance rate calculator is useful if freelancing. It's a tool for a specific career path."
+  },
+  {
+    "id": "idea-289",
+    "title": "Personal Tech Stack Documentation",
+    "sysadmin_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Personal tech stack documentation is actually something I'd reference. A living document of what I use and why, auto-generated from my actual setup."
+  },
+  {
+    "id": "idea-290",
+    "title": "drinkYourOJ Newsletter Referral Program Builder",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Newsletter referral programs. Growth hacking mechanics for a newsletter. Not interested."
+  },
+  {
+    "id": "idea-291",
+    "title": "Career Transition Blog Series",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Career transition blog series. Content, not tooling. Same as idea-267."
+  },
+  {
+    "id": "idea-292",
+    "title": "Project Ideas Voting Board for Community",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Community voting board for project ideas. This requires a community first. Classic chicken-and-egg."
+  },
+  {
+    "id": "idea-293",
+    "title": "Automated Portfolio Project Updater",
+    "sysadmin_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Portfolio auto-updater from GitHub is good set-and-forget automation. Build once, stays current."
+  },
+  {
+    "id": "idea-294",
+    "title": "drinkYourOJ Brand Voice Training Dataset",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Brand voice training dataset. This is for fine-tuning AI to sound like you. Feels narcissistic."
+  },
+  {
+    "id": "idea-295",
+    "title": "Testimonial Collection and Display System",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Testimonial collection system. Requires asking people for testimonials, which I find deeply uncomfortable."
+  },
+  {
+    "id": "idea-296",
+    "title": "SE Michigan Tech Community Directory",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "SE Michigan tech community directory has local value but needs ongoing curation to stay relevant."
+  },
+  {
+    "id": "idea-297",
+    "title": "Personal Knowledge Graph Visualizer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Knowledge graph visualization from Notion is technically interesting but the actionable value of seeing a graph is unclear."
+  },
+  {
+    "id": "idea-298",
+    "title": "drinkYourOJ Annual Review Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Annual review posts are content. Nice to have, not a tool."
+  },
+  {
+    "id": "idea-299",
+    "title": "Cover Letter Generator for Target Companies",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Cover letter generator for specific companies is practically useful during job search."
+  },
+  {
+    "id": "idea-300",
+    "title": "drinkYourOJ Ecosystem Dashboard",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Ecosystem dashboard for all drinkYourOJ properties. This is building infrastructure for a brand empire I'm not sure exists yet."
+  },
+  {
+    "id": "idea-301",
+    "title": "Terraform Module Generator from Infrastructure",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Terraform module generation from existing infrastructure. Reverse-engineering running infra into IaC is exactly the kind of tedious-but-critical work I love automating."
+  },
+  {
+    "id": "idea-302",
+    "title": "Ansible Playbook Generator from Shell Scripts",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Shell scripts to Ansible playbooks. I have a folder of bash scripts that should have been playbooks years ago. This is debt repayment automation."
+  },
+  {
+    "id": "idea-303",
+    "title": "Docker Image Security Scanner",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Docker image security scanning is important but Trivy and Snyk already exist. The Dockerfile analysis angle is the differentiator."
+  },
+  {
+    "id": "idea-304",
+    "title": "CI/CD Pipeline Template Library",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "CI/CD pipeline template library customized to the project. Every new project starts with copying and modifying YAML. This is real time savings."
+  },
+  {
+    "id": "idea-305",
+    "title": "Infrastructure Cost Optimizer",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Cloud cost optimization from usage analysis. Money saved is money earned. I've seen teams waste thousands on oversized instances."
+  },
+  {
+    "id": "idea-306",
+    "title": "Kubernetes Manifest Generator from Docker Compose",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Docker Compose to Kubernetes manifest conversion. This is a migration path everyone hits eventually and the manual translation is error-prone."
+  },
+  {
+    "id": "idea-307",
+    "title": "Server Hardening Checklist Generator",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Server hardening checklists with Ansible remediation. Security hardening is boring, critical, and perfect for automation."
+  },
+  {
+    "id": "idea-308",
+    "title": "DNS Record Manager CLI",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Multi-provider DNS management CLI. Managing DNS across Cloudflare and Route53 from one tool with diff preview is practical."
+  },
+  {
+    "id": "idea-309",
+    "title": "Backup Strategy Planner and Validator",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Backup strategy with validation scripts. Backups that aren't tested aren't backups. Automating the validation is the most important part."
+  },
+  {
+    "id": "idea-310",
+    "title": "Nginx to Caddy Migration Tool",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Nginx to Caddy migration. Useful one-time migration tool. Caddy is better for most use cases but the migration is a one-time event."
+  },
+  {
+    "id": "idea-311",
+    "title": "GitHub Actions Self-Hosted Runner Manager",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Self-hosted GitHub Actions runner management. If you need self-hosted runners, managing them is a real operational burden. Good automation target."
+  },
+  {
+    "id": "idea-312",
+    "title": "Infrastructure Diagram Generator from Code",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Infrastructure diagrams from IaC code. Documentation that stays in sync with infrastructure because it's generated from the source of truth."
+  },
+  {
+    "id": "idea-313",
+    "title": "Secrets Rotation Automation Tool",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Secrets rotation automation with zero downtime. This is one of those things everyone knows they should do but nobody does because it's scary. Automating it removes the fear."
+  },
+  {
+    "id": "idea-314",
+    "title": "Docker Compose Local Dev Environment Manager",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Docker Compose environment manager for multiple projects. Port conflicts and resource contention are real problems when running multiple stacks locally."
+  },
+  {
+    "id": "idea-315",
+    "title": "Prometheus Alert Rules Generator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Prometheus alert rules from plain English. Writing PromQL is a skill that takes months to develop. This democratizes monitoring."
+  },
+  {
+    "id": "idea-316",
+    "title": "Log Aggregation Pipeline Builder",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Log aggregation pipeline setup. Getting Loki, Promtail, and Grafana configured correctly is a full day of work. Automating it is pure time savings."
+  },
+  {
+    "id": "idea-317",
+    "title": "Systemd Service File Generator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Systemd service file generation. I've written hundreds of these. Every one starts by copying the last one. Let Claude do it right from the app requirements."
+  },
+  {
+    "id": "idea-318",
+    "title": "Cloud Provider Migration Planner",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Cloud migration planning is complex enough that a tool can't fully handle it. Good for a starting point but needs heavy human review."
+  },
+  {
+    "id": "idea-319",
+    "title": "Grafana Dashboard Generator from Metrics",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Grafana dashboard generation from metrics. Dashboard JSON is tedious to write by hand. Generating it from a description saves hours."
+  },
+  {
+    "id": "idea-320",
+    "title": "SSL/TLS Configuration Auditor",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "SSL/TLS configuration auditing. Weak ciphers and expiring certs are security debt that compounds. Automated auditing catches what manual review misses."
+  },
+  {
+    "id": "idea-321",
+    "title": "Dotfiles Manager with Machine Profiles",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Dotfiles management with machine-specific profiles. I've rebuilt my dotfiles setup four times. Having a proper system with machine profiles would be the last time."
+  },
+  {
+    "id": "idea-322",
+    "title": "Redis Configuration Optimizer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Redis configuration optimization from usage patterns. Most Redis instances run on defaults. Tuning based on actual patterns prevents memory issues."
+  },
+  {
+    "id": "idea-323",
+    "title": "PostgreSQL Performance Tuner",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "PostgreSQL performance tuning from workload analysis. pg_tune exists but Claude can be more specific about the actual query patterns."
+  },
+  {
+    "id": "idea-324",
+    "title": "Firewall Rule Generator from Network Policy",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Firewall rules from network policy documents. Translating policy to implementation is error-prone manual work. Automation reduces misconfigurations."
+  },
+  {
+    "id": "idea-325",
+    "title": "Automated Staging Environment Provisioner",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "One-command staging environment with data sanitization. The data masking part is the real value \u2014 nobody wants production PII in staging."
+  },
+  {
+    "id": "idea-326",
+    "title": "Crontab Manager and Documentation Tool",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Crontab management with monitoring. Cron jobs fail silently. Wrapping them with failure notifications is basic operational hygiene that most people skip."
+  },
+  {
+    "id": "idea-327",
+    "title": "Load Testing Script Generator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Load testing script generation from API specs. Writing realistic load test scenarios is time-consuming. Claude can scaffold them from the API definition."
+  },
+  {
+    "id": "idea-328",
+    "title": "VPN and Network Tunnel Manager",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "WireGuard/Tailscale VPN configuration management. Managing VPN configs across machines is fiddly. Centralized management with key rotation is practical."
+  },
+  {
+    "id": "idea-329",
+    "title": "Container Orchestration Decision Guide",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Container orchestration decision guide. This is a blog post disguised as a tool. Just tell people to use Docker Compose unless they have a reason not to."
+  },
+  {
+    "id": "idea-330",
+    "title": "Infrastructure Documentation Generator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Infrastructure documentation from IaC files. Same principle as idea-312 \u2014 docs generated from the source of truth stay accurate."
+  },
+  {
+    "id": "idea-331",
+    "title": "Automated Database Migration Tester",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Database migration testing against production-like data. Testing migrations on empty databases catches nothing. Testing on real data catches everything."
+  },
+  {
+    "id": "idea-332",
+    "title": "Zero-Downtime Deployment Script Generator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Zero-downtime deployment scripts. Blue-green and rolling deploys are well-understood patterns but implementing them correctly is hard. Good automation target."
+  },
+  {
+    "id": "idea-333",
+    "title": "Cloud Resource Tagging Enforcer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Cloud resource tagging enforcement. Untagged resources are cost attribution black holes. Enforcing tags from policy prevents this."
+  },
+  {
+    "id": "idea-334",
+    "title": "Service Mesh Configuration Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Service mesh configuration is complex enough that generated configs need heavy review. Fragile automation."
+  },
+  {
+    "id": "idea-335",
+    "title": "Automated Cert-Manager Setup for Kubernetes",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Cert-manager setup is a one-time Kubernetes task. Useful guide, not an ongoing tool."
+  },
+  {
+    "id": "idea-336",
+    "title": "Multi-Cloud Terraform State Manager",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Terraform state management across accounts. State management mistakes can be catastrophic. Having this properly configured is worth the setup."
+  },
+  {
+    "id": "idea-337",
+    "title": "Container Image Build Pipeline Optimizer",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Container build optimization. Slow builds waste developer time daily. Optimizing cache utilization pays off continuously."
+  },
+  {
+    "id": "idea-338",
+    "title": "SSH Config Manager and Key Rotator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "SSH config and key rotation management. I have SSH configs for 30+ machines that I manage by hand. This would eliminate a real maintenance burden."
+  },
+  {
+    "id": "idea-339",
+    "title": "Network Topology Mapper",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Network topology mapping from configs is useful for documentation but the manual effort is in keeping it updated."
+  },
+  {
+    "id": "idea-340",
+    "title": "Automated Security Patch Planner",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Security patch planning with prioritized schedule. Patch management is the most neglected aspect of operations. A prioritized plan with rollback procedures makes it actionable."
+  },
+  {
+    "id": "idea-341",
+    "title": "GitHub Branch Protection Policy Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Branch protection policy generation is a one-time setup. Useful but low repeat value."
+  },
+  {
+    "id": "idea-342",
+    "title": "Automated Smoke Test Suite Generator",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Post-deployment smoke test generation. Every release should have smoke tests. Generating them from app routes makes it easy to keep them current."
+  },
+  {
+    "id": "idea-343",
+    "title": "Infrastructure Runbook Library",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Infrastructure runbook library. Copy-paste runbooks tailored to your stack. This is operational knowledge captured and made executable."
+  },
+  {
+    "id": "idea-344",
+    "title": "Automated DNS Failover Manager",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Automated DNS failover on health check failure. This is the kind of resilience automation that prevents outages instead of just responding to them."
+  },
+  {
+    "id": "idea-345",
+    "title": "Environment Parity Checker",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Environment parity checking. Configuration drift between dev, staging, and prod causes the most confusing bugs. Catching it proactively is valuable."
+  },
+  {
+    "id": "idea-346",
+    "title": "Automated Dependency Vulnerability Scanner",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Dependency vulnerability scanning with auto-generated PRs. Dependabot does this but adding compatibility testing before the PR is the value add."
+  },
+  {
+    "id": "idea-347",
+    "title": "Infrastructure Budget Forecaster",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Infrastructure budget forecasting is useful for planning but the accuracy depends on having good baseline data."
+  },
+  {
+    "id": "idea-348",
+    "title": "Docker Registry Management Tool",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Docker registry lifecycle management. Image cleanup is the kind of thing nobody does until the registry is 500GB. Automation prevents that."
+  },
+  {
+    "id": "idea-349",
+    "title": "Automated Health Check Endpoint Generator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Health check endpoint generation for FastAPI. Every production service needs health checks and most developers forget to write comprehensive ones."
+  },
+  {
+    "id": "idea-350",
+    "title": "Infrastructure Change Request Template System",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Change request templates are organizational process. Useful in enterprises, overhead for small teams."
+  },
+  {
+    "id": "idea-351",
+    "title": "GitHub Repository Activity Dashboard",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "GitHub activity dashboard is nice but GitHub already shows most of this. Incremental improvement."
+  },
+  {
+    "id": "idea-352",
+    "title": "Personal Finance Dashboard with Bank API",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Personal finance dashboard with Plaid. Plaid's API is expensive and personal finance apps are everywhere. This is reinventing Mint."
+  },
+  {
+    "id": "idea-353",
+    "title": "Project Time Tracker with Automatic Categorization",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Automatic time tracking from git activity is clever. No manual entry, just inferred time. I like the lazy approach."
+  },
+  {
+    "id": "idea-354",
+    "title": "Notion Database Analytics Dashboard",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Notion analytics dashboard. Notion's own analytics are limited but this requires building and maintaining a separate data pipeline."
+  },
+  {
+    "id": "idea-355",
+    "title": "Job Market Salary Data Aggregator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Salary data aggregation is useful for negotiation but scraping job boards raises legal and ethical concerns."
+  },
+  {
+    "id": "idea-356",
+    "title": "Discord Server Growth Analytics",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Discord growth analytics duplicate of idea-166. Same mild usefulness."
+  },
+  {
+    "id": "idea-357",
+    "title": "Content ROI Calculator Dashboard",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Content ROI calculation. Trying to quantify content creation ROI is an exercise in fooling yourself with numbers."
+  },
+  {
+    "id": "idea-358",
+    "title": "API Uptime and Latency Monitor Dashboard",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "API uptime and latency monitoring. Simple, essential, and the kind of infrastructure I want running quietly in the background."
+  },
+  {
+    "id": "idea-359",
+    "title": "Automated Weekly Report from Multiple Data Sources",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Multi-source weekly report aggregation. Useful concept, complex to implement reliably across different APIs."
+  },
+  {
+    "id": "idea-360",
+    "title": "Tech Industry Job Posting Trend Analyzer",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Job posting trend analysis. Interesting data but hard to act on. Tech trends move faster than career pivots."
+  },
+  {
+    "id": "idea-361",
+    "title": "Personal Productivity Metrics Dashboard",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Personal productivity dashboard. I've tried quantifying productivity before. It usually just makes me feel bad about checking Twitter."
+  },
+  {
+    "id": "idea-362",
+    "title": "Substack Subscriber Cohort Analyzer",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Substack subscriber cohort analysis. More analytics for the content machine."
+  },
+  {
+    "id": "idea-363",
+    "title": "Cloud Cost Dashboard with Forecasting",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Cloud cost dashboard with forecasting. Similar to idea-305 but more dashboard-focused. Cost visibility prevents surprises."
+  },
+  {
+    "id": "idea-364",
+    "title": "GitHub Contribution Streak Tracker",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "GitHub contribution streak tracker. Gamifying commits is how you get empty commits at 11:55pm. Bad incentive."
+  },
+  {
+    "id": "idea-365",
+    "title": "Technical Skill Radar Chart Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Skill radar charts are portfolio polish. Nice to have, not essential."
+  },
+  {
+    "id": "idea-366",
+    "title": "Competitor Product Feature Matrix Builder",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Feature comparison matrices are useful for decision-making but manual work is required to validate the data."
+  },
+  {
+    "id": "idea-367",
+    "title": "Email Newsletter Performance Tracker",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Newsletter performance tracking. Content analytics for the content machine again."
+  },
+  {
+    "id": "idea-368",
+    "title": "Project Burndown Chart Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Burndown charts from GitHub issues. Useful for project tracking but GitHub Projects already has some of this."
+  },
+  {
+    "id": "idea-369",
+    "title": "Social Media Cross-Platform Analytics",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Cross-platform social media analytics. Vanity metrics aggregated across platforms. Pass."
+  },
+  {
+    "id": "idea-370",
+    "title": "Database Query Performance Dashboard",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Database query performance monitoring with pg_stat_statements. Slow queries are silent killers. A dashboard that surfaces them proactively is essential."
+  },
+  {
+    "id": "idea-371",
+    "title": "OKR Progress Dashboard with Auto-Scoring",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "OKR progress dashboard. OKRs are organizational overhead. Automating the tracking doesn't fix the overhead."
+  },
+  {
+    "id": "idea-372",
+    "title": "Customer Support Metrics Dashboard",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Customer support metrics dashboard. Useful for support teams, well-understood problem. Most ticketing systems include this."
+  },
+  {
+    "id": "idea-373",
+    "title": "Code Quality Metrics Over Time Tracker",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Code quality metrics over time. Tracking trends is useful but the metrics themselves (complexity, duplication) are imprecise proxies."
+  },
+  {
+    "id": "idea-374",
+    "title": "Docker Container Resource Usage Dashboard",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Docker container resource monitoring. Knowing which container is eating memory before it OOMs is operational necessitiy. Simple and valuable."
+  },
+  {
+    "id": "idea-375",
+    "title": "Learning Progress Tracker Dashboard",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Learning progress tracker is a personal productivity tool. I'd rather just learn than track learning."
+  },
+  {
+    "id": "idea-376",
+    "title": "Git Statistics Report Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Git statistics reports. Useful for understanding codebase health but git-stats tools already exist."
+  },
+  {
+    "id": "idea-377",
+    "title": "API Usage Analytics Dashboard",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "API usage analytics are useful for understanding how your API is actually used. Good for capacity planning."
+  },
+  {
+    "id": "idea-378",
+    "title": "Habit Tracker with Data Visualization",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Habit tracking with correlation analysis. The quantified self movement peaked in 2015. I just want to drink water and go for walks."
+  },
+  {
+    "id": "idea-379",
+    "title": "Open Source Project Health Scorer",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Open source project health scoring. Useful when evaluating dependencies. Similar to Snyk's health score."
+  },
+  {
+    "id": "idea-380",
+    "title": "Twitch Stream Analytics Dashboard",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Twitch analytics dashboard. Only useful if streaming is a priority."
+  },
+  {
+    "id": "idea-381",
+    "title": "Error Budget Tracker for SRE",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Error budget tracker for SRE. If you're doing SRE, error budgets are the framework. Having a proper tracker makes the methodology actually work."
+  },
+  {
+    "id": "idea-382",
+    "title": "Reading List Progress Dashboard",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Reading progress dashboard. I don't need a dashboard to know I'm not reading enough."
+  },
+  {
+    "id": "idea-383",
+    "title": "Dependency Update Impact Dashboard",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Dependency update impact dashboard with security advisory tracking. Knowing which updates are security-critical vs nice-to-have helps prioritize."
+  },
+  {
+    "id": "idea-384",
+    "title": "Meeting Time Waste Calculator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Meeting time waste calculator. Everyone knows meetings waste time. A calculator doesn't fix the organizational dysfunction causing them."
+  },
+  {
+    "id": "idea-385",
+    "title": "CI/CD Pipeline Performance Dashboard",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "CI/CD pipeline performance tracking. Slow CI is a daily tax on every developer. Identifying bottlenecks leads to real time savings."
+  },
+  {
+    "id": "idea-386",
+    "title": "Content Publication Calendar Heatmap",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Content publication heatmap. More content analytics that don't change behavior."
+  },
+  {
+    "id": "idea-387",
+    "title": "Customer Feedback Sentiment Dashboard",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Customer feedback sentiment dashboard. Useful for product teams, standard NLP application."
+  },
+  {
+    "id": "idea-388",
+    "title": "Infrastructure Dependency Map",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Infrastructure dependency map visualization. Knowing what breaks when something else breaks is critical for incident response."
+  },
+  {
+    "id": "idea-389",
+    "title": "SEO Performance Tracker",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "SEO performance tracker. I don't optimize for search engines. I optimize for usefulness."
+  },
+  {
+    "id": "idea-390",
+    "title": "Podcast Analytics Dashboard",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Podcast analytics dashboard. Only useful if running a podcast."
+  },
+  {
+    "id": "idea-391",
+    "title": "Revenue and Income Tracking Dashboard",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Revenue tracking dashboard. Useful for freelancers and multi-income earners. Practical."
+  },
+  {
+    "id": "idea-392",
+    "title": "Website Performance Monitoring Dashboard",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Web performance monitoring. Lighthouse CI exists. This is incremental improvement on established tooling."
+  },
+  {
+    "id": "idea-393",
+    "title": "Job Application Pipeline Dashboard",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Job application pipeline dashboard. Useful during active job search. Kanban for applications is a common approach."
+  },
+  {
+    "id": "idea-394",
+    "title": "Community Health Metrics Dashboard",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Community health dashboard across platforms. Same as idea-300 \u2014 building infrastructure for a brand that may not need this level of instrumentation."
+  },
+  {
+    "id": "idea-395",
+    "title": "A/B Test Results Analyzer",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "A/B test statistical analysis is a real need. Most people eyeball results when they should be running proper tests."
+  },
+  {
+    "id": "idea-396",
+    "title": "Tech Stack Popularity Tracker",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Tech stack popularity tracking is interesting data but doesn't drive decisions. I use what works, not what's popular."
+  },
+  {
+    "id": "idea-397",
+    "title": "Sprint Velocity Tracker",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Sprint velocity tracking. Agile ceremony tooling. If you need it, your project management tool already has it."
+  },
+  {
+    "id": "idea-398",
+    "title": "Email Response Time Analyzer",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Email response time analysis. I respond when I respond. Analyzing the pattern won't change the behavior."
+  },
+  {
+    "id": "idea-399",
+    "title": "Network Latency World Map Dashboard",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Network latency world map. Cool visualization, unclear practical value unless you're running a CDN."
+  },
+  {
+    "id": "idea-400",
+    "title": "Technical Debt Dashboard",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Technical debt dashboard with prioritized backlog. Making tech debt visible and quantified helps justify the time to fix it."
+  },
+  {
+    "id": "idea-401",
+    "title": "AI Video Clip Selector for ClipForge",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "AI clip selection for ClipForge. If ClipForge already exists, enhancing it with smart highlight detection is a practical product improvement."
+  },
+  {
+    "id": "idea-402",
+    "title": "Automated Podcast Intro/Outro Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Podcast intro/outro generation. This is a creative writing task, not a tool I'd build."
+  },
+  {
+    "id": "idea-403",
+    "title": "FFmpeg Command Builder CLI",
+    "sysadmin_score": 9,
+    "flavor_vote": "approve",
+    "argument": "FFmpeg command builder from natural language. FFmpeg's syntax is hostile to humans. I've spent hours on Stack Overflow building FFmpeg commands. This is a tool I'd use weekly."
+  },
+  {
+    "id": "idea-404",
+    "title": "Twitch Clip to TikTok Pipeline",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Twitch clip to TikTok pipeline. Useful if you're actively streaming and want short-form content. The FFmpeg automation is the real value."
+  },
+  {
+    "id": "idea-405",
+    "title": "AI Thumbnail Generator for YouTube",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "YouTube thumbnail generation. This is visual content creation, not engineering."
+  },
+  {
+    "id": "idea-406",
+    "title": "Audio Transcription and Cleanup Pipeline",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Audio transcription pipeline with cleanup. Whisper produces good raw output but the post-processing \u2014 filler removal, paragraphing \u2014 is the real work. Good automation target."
+  },
+  {
+    "id": "idea-407",
+    "title": "Video Chapter Marker Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Video chapter marker generation from transcripts. Useful for YouTube content. Simple NLP task."
+  },
+  {
+    "id": "idea-408",
+    "title": "Automated Code Walkthrough Video Script",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Code walkthrough video scripts. This is content creation scaffolding. The code reading is the easy part; presenting it well is the hard part."
+  },
+  {
+    "id": "idea-409",
+    "title": "Podcast Episode Cross-Promotion Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Podcast cross-promotion material generation. Marketing for content. Not my area."
+  },
+  {
+    "id": "idea-410",
+    "title": "Animated Code Demo Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Animated code demos are cool but require significant tooling knowledge (Manim, Motion Canvas). The generation is the easy part."
+  },
+  {
+    "id": "idea-411",
+    "title": "AI Music Bed Selector for Videos",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Music bed selection for videos. Subjective creative work that AI handles poorly."
+  },
+  {
+    "id": "idea-412",
+    "title": "Batch Image Resizer and Optimizer for Web",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Batch image processing for web. Sharp.js pipeline for resizing, WebP conversion, and lazy-load placeholders. Practical web performance optimization."
+  },
+  {
+    "id": "idea-413",
+    "title": "Automated Subtitles and Captions Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Subtitle generation with Whisper. Useful for accessibility. Whisper does the hard part; this is pipeline glue."
+  },
+  {
+    "id": "idea-414",
+    "title": "Video B-Roll Suggestion Engine",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Video B-roll suggestions. Creative direction isn't something I want automated."
+  },
+  {
+    "id": "idea-415",
+    "title": "OBS Scene Switcher Automation",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "OBS scene switching automation. Useful for streamers who want polished production. Niche but technically interesting."
+  },
+  {
+    "id": "idea-416",
+    "title": "Audio Noise Reduction Pipeline",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Audio noise reduction pipeline. FFmpeg and Sox can do this but the right settings are magic numbers. Having a pre-configured pipeline is useful."
+  },
+  {
+    "id": "idea-417",
+    "title": "Social Media Video Aspect Ratio Converter",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Video aspect ratio conversion with smart cropping. Practical for multi-platform video publishing."
+  },
+  {
+    "id": "idea-418",
+    "title": "Automated Timelapse Generator for Coding Sessions",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Coding session timelapse. Fun for content but adds friction to the actual coding. I'd rather just code."
+  },
+  {
+    "id": "idea-419",
+    "title": "SVG Icon Generator from Descriptions",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "SVG icon generation from descriptions. Hit or miss quality. Custom SVGs often need manual cleanup."
+  },
+  {
+    "id": "idea-420",
+    "title": "Presentation Slide Design System",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Presentation slide design system. Useful if you present regularly. One-time setup."
+  },
+  {
+    "id": "idea-421",
+    "title": "Audio Podcast to Blog Post Converter",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Podcast to blog post conversion. Same as idea-056/073 territory. Pipeline content transformation."
+  },
+  {
+    "id": "idea-422",
+    "title": "Color Palette Generator from Screenshots",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Color palette extraction from screenshots. Niche design tool. I'm not a designer."
+  },
+  {
+    "id": "idea-423",
+    "title": "Video Compilation Generator from Twitch Clips",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Twitch highlight compilation. Useful for streamers who want auto-generated highlight reels."
+  },
+  {
+    "id": "idea-424",
+    "title": "Branded Social Media Template Pack",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Branded social media templates. Visual content production tools. Not my world."
+  },
+  {
+    "id": "idea-425",
+    "title": "Interactive Code Playground Generator",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Interactive code playgrounds for blog posts are genuinely useful for technical education. The sandbox execution is the tricky part."
+  },
+  {
+    "id": "idea-426",
+    "title": "Mermaid Diagram Generator from Descriptions",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Mermaid diagram generation from descriptions. I use Mermaid frequently for documentation. Having Claude translate my verbal description into diagram syntax saves time."
+  },
+  {
+    "id": "idea-427",
+    "title": "Automated GIF Creator from Screen Recordings",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Screen recording to optimized GIF. I use GIFs in documentation and bug reports constantly. Having a pipeline for this is practical."
+  },
+  {
+    "id": "idea-428",
+    "title": "Generative Art with Code Project",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Generative art publishable as NFTs. The NFT part immediately disqualifies this. We're not doing that again."
+  },
+  {
+    "id": "idea-429",
+    "title": "Voice-Over Script Formatter",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Voice-over script formatting. Niche production tool."
+  },
+  {
+    "id": "idea-430",
+    "title": "CSS Animation Library Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "CSS animation library generation. I don't write enough CSS to need a custom animation library."
+  },
+  {
+    "id": "idea-431",
+    "title": "Terminal Recording and Playback Tool",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Terminal recording and web playback. Asciinema does this but a self-hosted alternative with better embedding is useful for documentation."
+  },
+  {
+    "id": "idea-432",
+    "title": "Photo Gallery Static Site Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Photo gallery static site generator. This is a solved problem with Hugo, Jekyll, etc."
+  },
+  {
+    "id": "idea-433",
+    "title": "Whiteboard to Structured Diagram Converter",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Whiteboard to diagram conversion. Interesting technically but whiteboard photos are often too messy for reliable conversion."
+  },
+  {
+    "id": "idea-434",
+    "title": "Video Intro Template Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Video intro template specs. Production design work, not engineering."
+  },
+  {
+    "id": "idea-435",
+    "title": "ASCII Art Generator for Terminal UIs",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "ASCII art for terminal UIs is fun but figlet and toilet already exist. Marginal improvement."
+  },
+  {
+    "id": "idea-436",
+    "title": "Interactive Tutorial Builder",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Interactive tutorial builder is a product that needs users and ongoing content. High maintenance."
+  },
+  {
+    "id": "idea-437",
+    "title": "Dataviz Component Library",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "D3.js data visualization component library. Useful if you're building dashboards regularly. Niche."
+  },
+  {
+    "id": "idea-438",
+    "title": "Audio Waveform Visualization Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Audio waveform visualization. Nice visual element, limited practical value."
+  },
+  {
+    "id": "idea-439",
+    "title": "Responsive Email Template Builder",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Responsive HTML email templates. Email rendering is genuinely painful. Having tested templates saves debugging time."
+  },
+  {
+    "id": "idea-440",
+    "title": "Code Screenshot Beautifier",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Code screenshot beautifier. Carbon.sh already does this. Marginal improvement."
+  },
+  {
+    "id": "idea-441",
+    "title": "Automated Demo Video Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Automated demo video generation with Playwright. Interesting approach but the output quality depends heavily on the UI being demo-ready."
+  },
+  {
+    "id": "idea-442",
+    "title": "Font Pairing Recommendation Tool",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Font pairing recommendations. Design territory I don't inhabit."
+  },
+  {
+    "id": "idea-443",
+    "title": "Slide Deck from Blog Post Generator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Blog post to slide deck conversion. Same as idea-063. Useful for conference talks."
+  },
+  {
+    "id": "idea-444",
+    "title": "Creative Coding Daily Challenge Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Creative coding challenges require community engagement to be fun. Without participants, it's just homework."
+  },
+  {
+    "id": "idea-445",
+    "title": "3D Model Viewer for Documentation",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "3D model viewer for documentation. Overkill for most documentation needs."
+  },
+  {
+    "id": "idea-446",
+    "title": "Newsletter Design Template System",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Newsletter email template system. Same as idea-439 territory. Email HTML is painful."
+  },
+  {
+    "id": "idea-447",
+    "title": "Video Transcript to Animated Infographic",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Video transcript to animated infographic. Complex pipeline for a niche use case."
+  },
+  {
+    "id": "idea-448",
+    "title": "Custom Emoji Pack Generator for Discord",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Custom Discord emoji pack. This is brand design, not engineering."
+  },
+  {
+    "id": "idea-449",
+    "title": "Interactive Architecture Decision Explorer",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Interactive architecture decision explorer. Technically interesting but ADRs in markdown are sufficient for most teams."
+  },
+  {
+    "id": "idea-450",
+    "title": "Synthwave-Themed Terminal Dashboard",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Synthwave terminal dashboard. I know this is purely aesthetic but I would actually use a cool-looking system metrics terminal. Rich/textual makes this feasible and fun."
+  },
+  {
+    "id": "idea-451",
+    "title": "AI-Powered Rubber Duck Debugger",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "AI rubber duck debugger. The Socratic questioning approach to debugging, backed by codebase context, is genuinely useful. Better than talking to a literal rubber duck."
+  },
+  {
+    "id": "idea-452",
+    "title": "Home Lab Inventory and Documentation System",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Home lab inventory and documentation. I have a home lab. I have no documentation for it. This solves a real personal pain point."
+  },
+  {
+    "id": "idea-453",
+    "title": "Personal API for Life Metrics",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Personal life metrics API. Interesting project but the data aggregation from health devices is the hard part, not the API."
+  },
+  {
+    "id": "idea-454",
+    "title": "Startup Name Generator and Domain Checker",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Startup name generator with domain checking. Fun project, low ongoing value. Use it once and move on."
+  },
+  {
+    "id": "idea-455",
+    "title": "Recipe Scaling and Meal Planning App",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Recipe scaling and meal planning. I'm a sysadmin, not a chef. This is scope creep from my life."
+  },
+  {
+    "id": "idea-456",
+    "title": "Local Event Finder for SE Michigan Tech Scene",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "SE Michigan tech event aggregator. Locally useful but requires ongoing scraping maintenance."
+  },
+  {
+    "id": "idea-457",
+    "title": "AI Dungeon Master for Discord",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "AI dungeon master for Discord. Fun but it's a game, not a tool. High ongoing maintenance for entertainment."
+  },
+  {
+    "id": "idea-458",
+    "title": "Daily Standup Bot for Solo Developers",
+    "sysadmin_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Solo developer standup bot. Accountability without a team. Tracks what I actually did versus what I planned. Useful for staying honest with myself."
+  },
+  {
+    "id": "idea-459",
+    "title": "Personal Weather Dashboard with Activity Suggestions",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Personal weather dashboard with activity suggestions. Weather apps exist. Adding activity suggestions is a gimmick."
+  },
+  {
+    "id": "idea-460",
+    "title": "AI Pair Programming Session Recorder",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Pair programming session recording with Claude. Documenting AI-assisted decisions has future reference value."
+  },
+  {
+    "id": "idea-461",
+    "title": "Keyboard Shortcut Trainer App",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Keyboard shortcut trainer. I already know my shortcuts after fifteen years. For juniors, maybe."
+  },
+  {
+    "id": "idea-462",
+    "title": "Coffee Shop Work Spot Finder",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Coffee shop rating database for SE Michigan. This is a Yelp feature, not a standalone project."
+  },
+  {
+    "id": "idea-463",
+    "title": "Parking Lot Ideas Vault",
+    "sysadmin_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Parking lot ideas vault with deduplication. I have ideas scattered across Notion, Notes, and random text files. Centralizing with dedup is practical."
+  },
+  {
+    "id": "idea-464",
+    "title": "Tech Salary Negotiation Prep Tool",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Salary negotiation prep is useful but it's a one-time use per job offer. High value, low frequency."
+  },
+  {
+    "id": "idea-465",
+    "title": "Dream Home Lab Configurator",
+    "sysadmin_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Home lab configurator with pricing. I'm always planning my next home lab upgrade. Having a tool that generates recommendations with costs is useful."
+  },
+  {
+    "id": "idea-466",
+    "title": "AI-Powered Typo and Grammar Fix Git Hook",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Typo-catching git hook for comments and docs. Useful but codespell already does most of this. AI adds marginal improvement."
+  },
+  {
+    "id": "idea-467",
+    "title": "Personal Carbon Footprint Calculator for Tech Workers",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Personal carbon footprint calculator for tech. I appreciate the intent but this is virtue signaling as a software project."
+  },
+  {
+    "id": "idea-468",
+    "title": "Michigan Tech Meetup Organizer Toolkit",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Meetup organizer toolkit. Only useful if organizing meetups, which I'm not currently doing."
+  },
+  {
+    "id": "idea-469",
+    "title": "Developer Burnout Detection Journal",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Developer burnout detection journal. As someone who has burned out, I take this seriously. Tracking energy and stress patterns with early warnings has real value."
+  },
+  {
+    "id": "idea-470",
+    "title": "AI Writing Partner for Fiction",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "AI fiction writing partner. I'm not a fiction writer. Wrong audience."
+  },
+  {
+    "id": "idea-471",
+    "title": "Tech Stack Decision Matrix Tool",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Tech stack decision matrix. Structured decision-making is useful but this feels over-engineered for most stack choices."
+  },
+  {
+    "id": "idea-472",
+    "title": "Automated Birthday and Anniversary Reminder Bot",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Birthday reminder bot. Calendar reminders exist. This is a bot for something a calendar already does."
+  },
+  {
+    "id": "idea-473",
+    "title": "Developer Excuse Generator (Humorous)",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Developer excuse generator. This is a joke project. Funny once, forgotten quickly."
+  },
+  {
+    "id": "idea-474",
+    "title": "Personal DNS Sinkhole with Analytics",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Personal DNS sinkhole with analytics. Pi-hole is great but a custom alternative with better analytics would be a fun and useful home lab project."
+  },
+  {
+    "id": "idea-475",
+    "title": "Claude Code Project Template Library",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "CLAUDE.md template library for different project types. Meta and practical. Having optimized starting points for Claude Code projects saves real time."
+  },
+  {
+    "id": "idea-476",
+    "title": "Remote Work Ergonomics Advisor",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Remote work ergonomics advisor. This is a questionnaire app. Not a real engineering project."
+  },
+  {
+    "id": "idea-477",
+    "title": "Tech Podcast Recommendation Engine",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Podcast recommendation engine. Apple Podcasts and Spotify already do recommendations. Hard to beat their data."
+  },
+  {
+    "id": "idea-478",
+    "title": "GitHub Stars Portfolio Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "GitHub stars portfolio. My starred repos are a mess, true, but I doubt I'd maintain a curated view of them."
+  },
+  {
+    "id": "idea-479",
+    "title": "AI-Powered Plant Care Reminder",
+    "sysadmin_score": 1,
+    "flavor_vote": "reject",
+    "argument": "AI plant care reminder. I'm trying to keep servers alive, not succulents. Wrong tool, wrong person."
+  },
+  {
+    "id": "idea-480",
+    "title": "Retro Computing Emulator Dashboard",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Retro computing emulator dashboard. Fun nostalgia project but low practical value."
+  },
+  {
+    "id": "idea-481",
+    "title": "Developer Quotes API",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Developer quotes API. A fun weekend project. No ongoing value."
+  },
+  {
+    "id": "idea-482",
+    "title": "AI Commit Streak Motivator",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Commit streak motivator bot. Gamifying commits produces garbage commits. Bad incentive structure."
+  },
+  {
+    "id": "idea-483",
+    "title": "Tech Debt Poker Planning Tool",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Tech debt poker planning. Planning poker tools exist. Adding a tech debt skin is marginal."
+  },
+  {
+    "id": "idea-484",
+    "title": "Dad Joke API with Tech Flavor",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Dad joke API. Funny for five minutes. Not a serious project."
+  },
+  {
+    "id": "idea-485",
+    "title": "Local First Bookmarks Manager",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Local-first bookmarks manager. Privacy-focused and practical. IndexedDB storage is a good approach."
+  },
+  {
+    "id": "idea-486",
+    "title": "Weekend Project Idea Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Weekend project idea generator. If you need a generator to tell you what to build on weekends, maybe rest instead."
+  },
+  {
+    "id": "idea-487",
+    "title": "Michigan Tech Job Board Aggregator",
+    "sysadmin_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Michigan tech job board aggregator. Practically useful for job search. Scraping sustainability is the concern."
+  },
+  {
+    "id": "idea-488",
+    "title": "Developer Workspace Photo Gallery",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Developer workspace photo gallery. This is interior design for nerds. Not a software project."
+  },
+  {
+    "id": "idea-489",
+    "title": "AI-Powered Typing Speed Trainer for Developers",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Typing speed trainer for developers. I type fast enough. The bottleneck is thinking, not typing."
+  },
+  {
+    "id": "idea-490",
+    "title": "Personal Server Status Page",
+    "sysadmin_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Personal server status page. Self-hosted status page for my services. Simple, useful, and I'd check it daily."
+  },
+  {
+    "id": "idea-491",
+    "title": "Developer Fortune Cookie CLI",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Developer fortune cookie CLI. Fun shell customization. Fortune already exists on most systems."
+  },
+  {
+    "id": "idea-492",
+    "title": "AI Study Group Facilitator Bot",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Study group facilitator bot. Needs an active study group to be useful. Community-dependent."
+  },
+  {
+    "id": "idea-493",
+    "title": "Personal Data Export and Backup Orchestrator",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Personal data backup orchestrator from cloud services. Notion, GitHub, Google Drive \u2014 all in one backup script with integrity checks. This is responsible data stewardship."
+  },
+  {
+    "id": "idea-494",
+    "title": "Developer Advent Calendar Generator",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Developer advent calendar generator. Fun seasonal content but it's a one-time annual thing."
+  },
+  {
+    "id": "idea-495",
+    "title": "AI Conference Networking Prep Tool",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Conference networking prep. Over-engineering social interaction makes it feel more awkward, not less."
+  },
+  {
+    "id": "idea-496",
+    "title": "Tech Community Discord Server Directory",
+    "sysadmin_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "Discord server directory. Disboard already exists. Hard to compete with established directories."
+  },
+  {
+    "id": "idea-497",
+    "title": "Automated Thank You Note Generator",
+    "sysadmin_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Thank you note generator. Automated gratitude feels less genuine than a quick handwritten email."
+  },
+  {
+    "id": "idea-498",
+    "title": "Developer Bingo Card Generator",
+    "sysadmin_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Developer bingo card generator. This is a novelty project with a shelf life of one meeting."
+  },
+  {
+    "id": "idea-499",
+    "title": "AI-Powered Decision Journal",
+    "sysadmin_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Decision journal with outcome tracking is a useful self-improvement tool. The retrospective analysis adds real value to future decisions."
+  },
+  {
+    "id": "idea-500",
+    "title": "The Meta Project: Claude Code Building Claude Code Projects",
+    "sysadmin_score": 8,
+    "flavor_vote": "approve",
+    "argument": "The meta project \u2014 Claude Code building Claude Code projects documented as content. This is recursively useful: the process produces both the tool and the content. Efficient."
+  }
+]
