@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "idea-001",
+    "title": "Claude Code Git Hook Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "I can't imagine the tweet for this. 'I made git hooks smarter' gets zero engagement. It's invisible plumbing \u2014 useful, but nobody's sharing it."
+  },
+  {
+    "id": "idea-002",
+    "title": "Dockerfile Optimizer Agent",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Same energy as reorganizing your closet. Important? Sure. But there's no story here, no audience hook. Pure behind-the-scenes work."
+  },
+  {
+    "id": "idea-003",
+    "title": "FastAPI Boilerplate Scaffold CLI",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Scaffolding tools get a nod in dev circles but they're commoditized. I could write about the opinionated choices, but the tool itself isn't the content."
+  },
+  {
+    "id": "idea-004",
+    "title": "PR Description Auto-Writer",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Mildly interesting as a productivity hack post. But the artifact disappears into a PR body \u2014 nobody's bookmarking that."
+  },
+  {
+    "id": "idea-005",
+    "title": "Dependency Upgrade Planner",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Dependency management is the vegetables of software. Necessary, never interesting to talk about. No audience for this."
+  },
+  {
+    "id": "idea-006",
+    "title": "Environment Variable Auditor",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "This solves a real problem that exactly zero people want to read about. Complete invisible work."
+  },
+  {
+    "id": "idea-007",
+    "title": "Test Coverage Gap Finder",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Testing tools are respected but not shared. Nobody's retweeting 'check out this coverage gap finder.' The content angle is nonexistent."
+  },
+  {
+    "id": "idea-008",
+    "title": "Regex Explainer and Builder CLI",
+    "creative_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Okay, regex is universally hated enough that 'I made regex not suck' is actually a hook. The explainer angle gives it educational content value."
+  },
+  {
+    "id": "idea-009",
+    "title": "API Rate Limiter Config Generator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Configuration generation is the most invisible work possible. No shareable artifact, no story, no audience."
+  },
+  {
+    "id": "idea-010",
+    "title": "Codebase Onboarding Doc Generator",
+    "creative_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "There's a content angle here \u2014 'AI reads your entire codebase and writes the docs nobody else will.' That's a hook. The output is actually readable content."
+  },
+  {
+    "id": "idea-011",
+    "title": "SQL Migration Reviewer",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Important safety tool, zero content potential. Nobody wants to watch someone review migrations."
+  },
+  {
+    "id": "idea-012",
+    "title": "GitHub Actions Workflow Debugger",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "CI debugging frustration is universal enough to get sympathetic engagement, but the tool itself isn't shareable."
+  },
+  {
+    "id": "idea-013",
+    "title": "Config File Translator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Purely mechanical transformation. There's no narrative, no audience, no reason anyone would share this."
+  },
+  {
+    "id": "idea-014",
+    "title": "Dead Code Eliminator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "There's a mildly satisfying 'look how much garbage was in your codebase' angle. Before/after stats could make a decent tweet."
+  },
+  {
+    "id": "idea-015",
+    "title": "Error Message Style Guide Enforcer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Error message quality is an underrated UX topic. I could write a whole post about why your error messages suck, using this as the hook."
+  },
+  {
+    "id": "idea-016",
+    "title": "Changelog Generator from Git History",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "The output is content, which I respect. But changelogs aren't exactly going viral. Solid utility, low shareability."
+  },
+  {
+    "id": "idea-017",
+    "title": "Mock Data Factory CLI",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Generating fake data is developer plumbing. No audience hook, no shareable output."
+  },
+  {
+    "id": "idea-018",
+    "title": "README Template Engine",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "READMEs are the front door of a project. There's a 'first impressions matter' content angle, but the tool itself is generic."
+  },
+  {
+    "id": "idea-019",
+    "title": "Makefile Generator for Python Projects",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "A Makefile. I love pragmatism but I cannot make a Makefile generator interesting to anyone outside a very narrow circle."
+  },
+  {
+    "id": "idea-020",
+    "title": "API Client SDK Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "SDK generation is developer infrastructure. The output is code that other code calls. Zero content surface area."
+  },
+  {
+    "id": "idea-021",
+    "title": "Git Bisect Automation Helper",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Cool for the 12 people who regularly use git bisect. Not a content play."
+  },
+  {
+    "id": "idea-022",
+    "title": "Monorepo Dependency Graph Visualizer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Visualizations are inherently shareable. A gorgeous dependency graph could make a good tweet. The visual output saves this from reject territory."
+  },
+  {
+    "id": "idea-023",
+    "title": "CLI Argument Parser Generator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Generating argparse boilerplate is necessary and soul-crushingly uninteresting to talk about."
+  },
+  {
+    "id": "idea-024",
+    "title": "Code Review Checklist Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Code review culture is a decent content topic but the tool is an internal workflow aid. Nobody outside sees it."
+  },
+  {
+    "id": "idea-025",
+    "title": "Python Type Annotation Backfiller",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Type annotations are the flossing of Python. Everyone knows they should, nobody wants to hear about the tool that does it."
+  },
+  {
+    "id": "idea-026",
+    "title": "Docker Compose Service Diagram Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Visual output is always more shareable. 'Here's my entire architecture in one diagram' is a reasonable tweet."
+  },
+  {
+    "id": "idea-027",
+    "title": "Commit Message Linter and Rewriter",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Commit message enforcement is team process work. No external audience cares."
+  },
+  {
+    "id": "idea-028",
+    "title": "Shell Script to Python Converter",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "The before/after of a gnarly bash script becoming clean Python has meme potential. The transformation is the content."
+  },
+  {
+    "id": "idea-029",
+    "title": "Postman Collection to pytest Converter",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Migration tools between specific platforms are useful but generate no content interest whatsoever."
+  },
+  {
+    "id": "idea-030",
+    "title": "Cron Expression Builder and Explainer",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Cron is universally confusing enough to have a small content angle. But it's a solved problem with existing tools."
+  },
+  {
+    "id": "idea-031",
+    "title": "SQLAlchemy Model Generator from Existing DB",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "ORM model generation from a database. I'm falling asleep writing this argument. No content play."
+  },
+  {
+    "id": "idea-032",
+    "title": "Pydantic Model Generator from JSON Samples",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Useful dev tool, zero audience appeal. Nobody's sharing their Pydantic models on Twitter."
+  },
+  {
+    "id": "idea-033",
+    "title": "Local Dev SSL Certificate Manager",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "SSL certs for localhost. The content potential is literally zero."
+  },
+  {
+    "id": "idea-034",
+    "title": "React Component Prop Documenter",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Documentation generation is good practice but invisible work. No shareable artifact for an audience."
+  },
+  {
+    "id": "idea-035",
+    "title": "FastAPI to OpenAPI Spec Enhancer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Enriching an API spec is deep infrastructure work. Nobody outside the team will ever see or care about it."
+  },
+  {
+    "id": "idea-036",
+    "title": "VS Code Extension Settings Sync Tool",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Dotfiles and setup sharing is a minor content genre. 'Here's my exact VS Code setup' gets some engagement."
+  },
+  {
+    "id": "idea-037",
+    "title": "Feature Flag Configuration Generator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Feature flag boilerplate is operational infrastructure. Zero content surface."
+  },
+  {
+    "id": "idea-038",
+    "title": "HTTP Request Replay Tool",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Debugging tool that nobody outside the team will ever know exists. Invisible work."
+  },
+  {
+    "id": "idea-039",
+    "title": "Multi-Repo Changelog Aggregator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Aggregating changelogs across repos. The content is a wall of text nobody asked for."
+  },
+  {
+    "id": "idea-040",
+    "title": "Python Poetry to UV Migration Script",
+    "creative_score": 3,
+    "flavor_vote": "neutral",
+    "argument": "UV is trendy enough that a migration story could get some dev Twitter engagement. Timely but narrow."
+  },
+  {
+    "id": "idea-041",
+    "title": "JWT Debugger and Generator CLI",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "JWT tools exist. This is rebuilding jwt.io as a CLI. No content differentiation."
+  },
+  {
+    "id": "idea-042",
+    "title": "Database Seed File Generator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Seed data generation. I literally cannot conceive of who would share this or why."
+  },
+  {
+    "id": "idea-043",
+    "title": "API Endpoint Security Scanner",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Security has a fear-based content angle. 'I scanned my API and found these terrifying holes' is a decent hook. The findings are the content."
+  },
+  {
+    "id": "idea-044",
+    "title": "WebSocket Testing Harness Generator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Test harness generation for WebSockets. Deeply specific, deeply invisible."
+  },
+  {
+    "id": "idea-045",
+    "title": "Nginx Config Generator for FastAPI",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Nginx config files. The least shareable artifact in all of software engineering."
+  },
+  {
+    "id": "idea-046",
+    "title": "Python Async Refactor Assistant",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Async Python is confusing enough that 'watch AI refactor sync to async' could be a decent tutorial topic."
+  },
+  {
+    "id": "idea-047",
+    "title": "GitHub Issue Template Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Issue templates are process work. Good for a project, invisible to an audience."
+  },
+  {
+    "id": "idea-048",
+    "title": "Log Format Standardizer",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Standardizing log formats is the definition of invisible ops work. No content angle exists."
+  },
+  {
+    "id": "idea-049",
+    "title": "CORS Policy Generator and Tester",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "CORS is a universal pain point but 'I generated a CORS config' is not content anyone wants."
+  },
+  {
+    "id": "idea-050",
+    "title": "Multi-Stage Docker Build Optimizer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Docker optimization is respected but invisible. The before/after image size could be a tweet, barely."
+  },
+  {
+    "id": "idea-051",
+    "title": "Substack Post Scheduler Pipeline",
+    "creative_score": 9,
+    "flavor_vote": "approve",
+    "argument": "This is my content engine. A pipeline that takes ideas from Notion and turns them into scheduled Substack posts in my voice? That's the content flywheel I've been dreaming about. And I can write about building it ON Substack. Meta content gold."
+  },
+  {
+    "id": "idea-052",
+    "title": "Blog Post to Twitter Thread Converter",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Every creator needs this. One blog post becomes a thread becomes engagement becomes subscribers. I can demo this live and the output IS the marketing. The thread promotes the tool that made the thread."
+  },
+  {
+    "id": "idea-053",
+    "title": "YouTube Video Script Generator",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Scripts in my voice with retention-optimized pacing? Yes. And documenting the process of AI-assisted scriptwriting is itself great content for the creator audience."
+  },
+  {
+    "id": "idea-054",
+    "title": "Substack Analytics Dashboard",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Creators love seeing behind the curtain of other creators' numbers. 'Here's what I learned from my Substack data' is premium content. The dashboard is the artifact."
+  },
+  {
+    "id": "idea-055",
+    "title": "Newsletter Content Repurposer",
+    "creative_score": 9,
+    "flavor_vote": "approve",
+    "argument": "One piece of content becomes five. This is literally the content multiplication strategy every creator talks about but nobody automates well. I'd use this daily and write about using it."
+  },
+  {
+    "id": "idea-056",
+    "title": "Podcast Show Notes Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Show notes are the unsexy part of podcasting that everyone skips. Automating them means more time for actual content. Plus the output is searchable content itself."
+  },
+  {
+    "id": "idea-057",
+    "title": "Content Calendar Auto-Planner",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "A 30-day content calendar that actually knows my brand and audience? I'd screenshot this and share it immediately. Other creators would want one too. The planning content is content about content."
+  },
+  {
+    "id": "idea-058",
+    "title": "Twitch Stream Recap Generator",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "This turns ephemeral stream content into permanent blog content. Every stream becomes a post, every post drives people to the next stream. That's the flywheel. drinkThatOJ needs this."
+  },
+  {
+    "id": "idea-059",
+    "title": "SEO Blog Post Optimizer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "SEO optimization is necessary evil work. It helps content get found but isn't itself interesting content. Functional, not inspiring."
+  },
+  {
+    "id": "idea-060",
+    "title": "Ghost to Substack Migration Tool",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Migration tools serve a moment, not a movement. Useful for the people who need it, but there's no ongoing content angle."
+  },
+  {
+    "id": "idea-061",
+    "title": "Technical Tutorial Generator",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Tutorials ARE content. This tool produces the thing I want to be known for \u2014 clear technical explanations. And 'I used AI to write a tutorial about using AI' is the kind of recursive hook that gets shared."
+  },
+  {
+    "id": "idea-062",
+    "title": "Email Course Drip Sequence Builder",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Email courses are underrated lead magnets. A 5-day email course on Claude Code techniques? That's subscriber acquisition AND content. The drip sequence builds the audience."
+  },
+  {
+    "id": "idea-063",
+    "title": "Markdown to Slide Deck Converter",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Turning blog posts into conference talks is content multiplication. The slides themselves can be shared. It's practical and has a visual output."
+  },
+  {
+    "id": "idea-064",
+    "title": "Content Idea Brainstorm Pipeline",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Ideas are the oxygen of content creation. An automated brainstorm pipeline tuned to my niche means I never stare at a blank page. Meta enough to write about too."
+  },
+  {
+    "id": "idea-065",
+    "title": "Substack Series Outline Generator",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Series are how you build narrative momentum on Substack. A tool that plans interconnected posts with callbacks and arcs? That's how you turn casual readers into subscribers who need the next installment."
+  },
+  {
+    "id": "idea-066",
+    "title": "Cross-Platform Content Syndication Bot",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Write once, publish everywhere. The dream. Every creator wants this. The syndication itself drives reach, and I can write about the automation as content."
+  },
+  {
+    "id": "idea-067",
+    "title": "Writing Voice Consistency Checker",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Voice consistency is what separates a brand from a blog. A tool that keeps the drinkYourOJ voice on point across platforms? That's brand infrastructure. And 'how I codified my writing voice' is a killer post."
+  },
+  {
+    "id": "idea-068",
+    "title": "Interview Content Extractor",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "If I start doing interviews, this turns one conversation into five pieces of content. The extracted soundbites become social posts. Good content multiplication."
+  },
+  {
+    "id": "idea-069",
+    "title": "Product Hunt Launch Content Kit",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Product Hunt launches are events, and events are content. The launch kit makes the launch smoother, and documenting the launch is its own content series. Win-win."
+  },
+  {
+    "id": "idea-070",
+    "title": "Notion to Static Site Publisher",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Notion as CMS is a trend with legs. Building a static site from Notion pages means I write in one place and publish everywhere. The setup itself is tutorial content."
+  },
+  {
+    "id": "idea-071",
+    "title": "Case Study Template Engine",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Case studies are the highest-converting content for professional credibility. Turning project notes into polished case studies builds the portfolio AND the brand."
+  },
+  {
+    "id": "idea-072",
+    "title": "DevLog Auto-Formatter",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Build in public is the move, and devlogs are the format. Automating the polish means I actually ship them instead of letting raw notes rot. The devlogs ARE the content strategy."
+  },
+  {
+    "id": "idea-073",
+    "title": "Changelog to Blog Post Converter",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Turning technical changelogs into user-friendly posts is a content multiplication trick. The post explains why users should care about what changed."
+  },
+  {
+    "id": "idea-074",
+    "title": "Micro-Content Batch Generator",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "30 days of micro-content from one long-form piece? That's a month of social media presence from a single morning of writing. This is the content leverage play every creator needs."
+  },
+  {
+    "id": "idea-075",
+    "title": "Technical Glossary Builder",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "A glossary is evergreen reference content but it's not exciting. It serves SEO more than audience. Useful foundation, not a headline."
+  },
+  {
+    "id": "idea-076",
+    "title": "AI Image Prompt Library for Blog Posts",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Consistent visual branding across posts is what separates amateur from professional. A prompt library that maintains the drinkYourOJ aesthetic saves time and builds brand recognition."
+  },
+  {
+    "id": "idea-077",
+    "title": "Substack A/B Subject Line Tester",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Subject lines are make-or-break for newsletters. Testing what works and writing about the results? That's meta-content that every other newsletter writer wants to read."
+  },
+  {
+    "id": "idea-078",
+    "title": "Content Pillar Strategy Builder",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Strategy content is respected in creator circles. 'Here's how I structured my content pillars' is a post that positions me as someone who thinks strategically about this stuff."
+  },
+  {
+    "id": "idea-079",
+    "title": "RSS Feed Aggregator and Summarizer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Curated content feeds are useful for research but the tool itself isn't a content play. It supports content creation without being visible."
+  },
+  {
+    "id": "idea-080",
+    "title": "Conference Talk Proposal Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Getting on stage at conferences is a massive brand multiplier. Anything that lowers the friction of CFP submissions increases my chances. And writing about the CFP process is meta-content gold."
+  },
+  {
+    "id": "idea-081",
+    "title": "Landing Page Copy Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Landing pages are where projects become products. Good copy converts visitors into users. And showcasing the copy generation process is a content marketing tutorial."
+  },
+  {
+    "id": "idea-082",
+    "title": "Video Description and Tag Optimizer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "YouTube SEO is important but writing about optimizing video descriptions is not interesting content. It's support work for content, not content itself."
+  },
+  {
+    "id": "idea-083",
+    "title": "Weekly Digest Email Generator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Weekly digests keep the audience engaged between big posts. Automating the compilation means consistent touchpoints without constant manual effort."
+  },
+  {
+    "id": "idea-084",
+    "title": "Notion Knowledge Base Article Writer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Knowledge base articles are functional content. They serve users but don't build an audience. Support documentation, not brand content."
+  },
+  {
+    "id": "idea-085",
+    "title": "Comment Response Template Library",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Templates for responses feel inauthentic. The drinkYourOJ voice needs to feel genuine, not templated. I'd rather write real responses."
+  },
+  {
+    "id": "idea-086",
+    "title": "Long-Form to Short-Form Video Script Adapter",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Short-form video is where discovery happens. Converting long-form into TikTok/Shorts scripts means every piece of content has a viral-format derivative. This is how you grow."
+  },
+  {
+    "id": "idea-087",
+    "title": "Automated Proofreader for Technical Posts",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Proofreading is quality control, not content creation. Important behind the scenes, invisible to the audience."
+  },
+  {
+    "id": "idea-088",
+    "title": "Portfolio Project Write-Up Generator",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Portfolio write-ups are career content AND brand content. A polished project description gets shared on LinkedIn, impresses hiring managers, and demonstrates craft. Triple value."
+  },
+  {
+    "id": "idea-089",
+    "title": "Content Performance Comparison Report",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Cross-platform performance data tells you where to invest time. And sharing the insights \u2014 'here's what actually works across platforms' \u2014 is genuinely useful creator content."
+  },
+  {
+    "id": "idea-090",
+    "title": "Guest Post Pitch Generator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Guest posts expand reach to new audiences. Lowering the friction of pitching means more guest post opportunities, more backlinks, more brand exposure."
+  },
+  {
+    "id": "idea-091",
+    "title": "Automated Blog Post Featured Image Text Overlay",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Consistent featured images are good branding but the automation itself isn't interesting content. It's production infrastructure."
+  },
+  {
+    "id": "idea-092",
+    "title": "Content Audit Spreadsheet Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Content audits are important strategy work but they're internal. Nobody wants to read about your content audit spreadsheet."
+  },
+  {
+    "id": "idea-093",
+    "title": "Competitive Content Analysis Tool",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Competitive analysis informs strategy but publishing it feels awkward. It's intelligence work, not content work."
+  },
+  {
+    "id": "idea-094",
+    "title": "Evergreen Content Updater Pipeline",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Keeping old content fresh is smart SEO but it's maintenance, not creation. Nobody gets excited about content updates."
+  },
+  {
+    "id": "idea-095",
+    "title": "Thread-Based Writing App",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Writing in tweet-sized chunks that assemble into long-form? That matches how my brain actually works. And the writing app itself is a product I could launch and write about."
+  },
+  {
+    "id": "idea-096",
+    "title": "Content Licensing and Syndication Tracker",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Licensing tracking is administrative work. Completely invisible to any audience. Backend operations."
+  },
+  {
+    "id": "idea-097",
+    "title": "Quote Card Generator for Social Media",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Quote cards are one of the most shareable content formats on social media. Automated extraction of quotable lines plus brand-consistent design? That's a content distribution machine."
+  },
+  {
+    "id": "idea-098",
+    "title": "Publishing Workflow Notion Template Pack",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Notion templates are a proven content format. People love downloading and copying them. A publishing workflow template is genuinely useful AND shareable."
+  },
+  {
+    "id": "idea-099",
+    "title": "Automated Copyright and Attribution Checker",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Legal compliance checking. Necessary, invisible, and nobody will ever know it exists."
+  },
+  {
+    "id": "idea-100",
+    "title": "Content Backlink Opportunity Finder",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Internal linking is an SEO play, not a content play. Smart strategy but invisible to the audience."
+  },
+  {
+    "id": "idea-101",
+    "title": "Ticket Triage Auto-Classifier",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Support automation is Justin's domain expertise, so there's an authority angle. But the tool itself is invisible team infrastructure."
+  },
+  {
+    "id": "idea-102",
+    "title": "Runbook Generator from Incident Reports",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Runbooks from incidents has a 'learn from failure' narrative that could work as a blog post. The process is more interesting than the tool."
+  },
+  {
+    "id": "idea-103",
+    "title": "Support Response Template Library Builder",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Template libraries are internal tools. Nobody outside the support team will ever see or care about these."
+  },
+  {
+    "id": "idea-104",
+    "title": "Incident Timeline Reconstructor",
+    "creative_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Incident stories are surprisingly compelling content. The timeline reconstruction is the framework for a great 'what went wrong' post."
+  },
+  {
+    "id": "idea-105",
+    "title": "SLA Compliance Dashboard",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Internal dashboard. Good for portfolio screenshots, but nobody's engaging with SLA compliance content."
+  },
+  {
+    "id": "idea-106",
+    "title": "Customer Health Score Calculator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Health scoring is a good concept to explain in a post but the tool is deeply internal. No shareable artifact."
+  },
+  {
+    "id": "idea-107",
+    "title": "Knowledge Base Gap Analyzer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "The gap analysis angle \u2014 'here's what your customers are asking that you haven't documented' \u2014 is a decent content hook for a support audience."
+  },
+  {
+    "id": "idea-108",
+    "title": "Escalation Decision Tree Builder",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "The Mermaid diagram output is visual and shareable. Decision trees have a clarity that people appreciate. Decent portfolio piece."
+  },
+  {
+    "id": "idea-109",
+    "title": "Support Ticket Sentiment Analyzer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Sentiment analysis has enough AI buzz to get attention. 'We can detect frustrated customers before they escalate' is a decent hook."
+  },
+  {
+    "id": "idea-110",
+    "title": "On-Call Rotation Manager",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "On-call scheduling is team operations. Zero content potential, zero audience outside the team using it."
+  },
+  {
+    "id": "idea-111",
+    "title": "Post-Mortem Report Generator",
+    "creative_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Post-mortems are great content when shared publicly. The blameless framing angle is a culture topic people engage with."
+  },
+  {
+    "id": "idea-112",
+    "title": "Status Page Content Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Status page writing is an underrated skill. 'How to communicate during outages' is a real content topic, but the tool is invisible."
+  },
+  {
+    "id": "idea-113",
+    "title": "Support Metrics Weekly Report Automator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Internal reporting. The metrics might be interesting to analyze in a blog post, but the automator itself is invisible."
+  },
+  {
+    "id": "idea-114",
+    "title": "Customer Feedback Categorizer",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Feedback categorization is useful analysis but it's internal work. No audience-facing artifact."
+  },
+  {
+    "id": "idea-115",
+    "title": "Debug Log Explainer",
+    "creative_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Everyone's been confused by a stack trace. 'Paste your error, get a human explanation' has broad appeal. Could be a popular web tool."
+  },
+  {
+    "id": "idea-116",
+    "title": "Support Agent Onboarding Curriculum Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Onboarding content for support engineers is niche but Justin has real authority here. Could be a Substack series."
+  },
+  {
+    "id": "idea-117",
+    "title": "API Error Response Standardizer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Standardizing error responses is internal code quality work. Nobody outside the dev team sees it."
+  },
+  {
+    "id": "idea-118",
+    "title": "Support Ticket Deduplicator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Ticket deduplication is operational housekeeping. Invisible, internal, no content angle."
+  },
+  {
+    "id": "idea-119",
+    "title": "Customer Communication Audit Tool",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Communication quality is a topic people care about. 'Grading your support team's emails' has mild content potential."
+  },
+  {
+    "id": "idea-120",
+    "title": "Ops Alert Noise Reducer",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Alert fatigue is a real topic in ops circles but the tool is purely internal. Maybe a blog post about alert philosophy."
+  },
+  {
+    "id": "idea-121",
+    "title": "Interactive Troubleshooting Chatbot Builder",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Chatbots are visible, interactive, and demonstrable. Building a troubleshooting chatbot from runbooks is a great demo for a portfolio and a solid tutorial topic."
+  },
+  {
+    "id": "idea-122",
+    "title": "Customer Journey Mapper from Support Data",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Journey maps are visual artifacts that look good in presentations and portfolios. The visualization is shareable even if the data is internal."
+  },
+  {
+    "id": "idea-123",
+    "title": "Support Queue Priority Rebalancer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Queue management is operational machinery. Nobody outside the team will ever see or care about the rebalancing logic."
+  },
+  {
+    "id": "idea-124",
+    "title": "Release Notes Impact Assessor",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Predicting support impact from release notes is a clever angle. 'We predicted the ticket spike before it happened' is a decent story."
+  },
+  {
+    "id": "idea-125",
+    "title": "Internal Wiki Search Enhancer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Internal search improvement. By definition, nobody outside the org will ever interact with this."
+  },
+  {
+    "id": "idea-126",
+    "title": "Support Macro Optimizer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Optimizing canned responses is micro-optimization of invisible work. No content play here."
+  },
+  {
+    "id": "idea-127",
+    "title": "Change Management Checklist Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Change management checklists are process documents. Important but aggressively unsexy."
+  },
+  {
+    "id": "idea-128",
+    "title": "Cross-Team Dependency Tracker for Ops",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Service ownership tracking is org infrastructure. Internal, invisible, and not content."
+  },
+  {
+    "id": "idea-129",
+    "title": "Automated Capacity Planning Report",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Capacity planning has some educational content potential for ops folks. But the report itself is deeply internal."
+  },
+  {
+    "id": "idea-130",
+    "title": "Support SOP Document Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "SOPs are process documents that live in internal wikis. No audience, no shareability, no brand value."
+  },
+  {
+    "id": "idea-131",
+    "title": "Customer Account Health Dashboard",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Dashboards photograph well for portfolios but this is deeply internal customer data work. No public content angle."
+  },
+  {
+    "id": "idea-132",
+    "title": "Automated Regression Test Trigger for Support Bugs",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Auto-generating tests from bug reports is a cool workflow but invisible to any audience. Pure internal automation."
+  },
+  {
+    "id": "idea-133",
+    "title": "Support Agent Performance Coach",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "AI coaching for support agents is a concept that gets attention. 'Can AI make you a better support engineer?' is a real content question."
+  },
+  {
+    "id": "idea-134",
+    "title": "Infrastructure Cost Anomaly Detector",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Cost anomalies make for dramatic stories \u2014 'how a misconfigured Lambda cost us $10K overnight.' But the detector is invisible infrastructure."
+  },
+  {
+    "id": "idea-135",
+    "title": "Service Dependency Health Checker",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Health checking is monitoring infrastructure. Important, invisible, and not shareable."
+  },
+  {
+    "id": "idea-136",
+    "title": "Support Ticket to Bug Report Converter",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Converting ticket formats between systems. Purely operational, zero audience appeal."
+  },
+  {
+    "id": "idea-137",
+    "title": "Outage Communication Template Engine",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Outage communication is a real skill. 'How to tell your customers everything is on fire without panicking them' is legitimate content."
+  },
+  {
+    "id": "idea-138",
+    "title": "Third-Party API Status Aggregator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Status page monitoring is infrastructure work. Nobody's sharing their dependency status aggregator."
+  },
+  {
+    "id": "idea-139",
+    "title": "Support Coverage Gap Analyzer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Staffing optimization is HR-adjacent work. No content angle, no audience interest."
+  },
+  {
+    "id": "idea-140",
+    "title": "Feature Request Vote Aggregator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Feature request boards are community-facing, which is better than most support tools. The voting board is a visible artifact."
+  },
+  {
+    "id": "idea-141",
+    "title": "Ops Playbook Version Controller",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Version controlling playbooks is good practice but it's process infrastructure. No content play."
+  },
+  {
+    "id": "idea-142",
+    "title": "Customer Churn Risk Predictor",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Churn prediction is a topic with enough business interest to write about. The AI angle adds appeal. But the tool itself is internal."
+  },
+  {
+    "id": "idea-143",
+    "title": "Automated SSL Certificate Monitor",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "SSL monitoring is infrastructure that should just work silently. The most invisible of invisible work."
+  },
+  {
+    "id": "idea-144",
+    "title": "Support Channel Routing Optimizer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Routing optimization is operations research. Intellectually interesting, zero content appeal."
+  },
+  {
+    "id": "idea-145",
+    "title": "Compliance Audit Preparation Kit",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Compliance documentation is the opposite of content people want to consume. Necessary evil, not brand building."
+  },
+  {
+    "id": "idea-146",
+    "title": "Log Query Builder for Non-Engineers",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Natural language to log queries is a decent demo. 'Ask your logs questions in English' is a hook that non-engineers would actually appreciate."
+  },
+  {
+    "id": "idea-147",
+    "title": "Support Handoff Document Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Shift handoff documents are internal team operations. Nobody outside the team will ever see these."
+  },
+  {
+    "id": "idea-148",
+    "title": "Database Query Performance Explainer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Explaining query plans in plain English has educational content potential. Devs love understanding why their queries are slow."
+  },
+  {
+    "id": "idea-149",
+    "title": "Automated Disaster Recovery Test Runner",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "DR testing is critical but invisible. Nobody is creating content about their disaster recovery test automation."
+  },
+  {
+    "id": "idea-150",
+    "title": "Support Team OKR Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "OKR generation is management process work. No audience, no brand value, no shareability."
+  },
+  {
+    "id": "idea-151",
+    "title": "Discord Moderation Bot with AI Judgment",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "An AI mod bot that understands sarcasm and context? For a 60K community? That's a fascinating technical challenge with a great story. 'How I taught AI to moderate my Discord' writes itself as content."
+  },
+  {
+    "id": "idea-152",
+    "title": "Discord Welcome Funnel Automator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Onboarding funnels are community growth infrastructure. The A/B testing angle means I can write about what actually converts new members. Data-driven community building is good content."
+  },
+  {
+    "id": "idea-153",
+    "title": "Discord Server Analytics Dashboard",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Community analytics are shareable insights. 'What I learned from analyzing 60K Discord members' is content other community managers want to read."
+  },
+  {
+    "id": "idea-154",
+    "title": "Community FAQ Bot Builder",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "FAQ bots are useful but not exciting. They reduce mod work without producing anything an audience would engage with."
+  },
+  {
+    "id": "idea-155",
+    "title": "Discord Event Scheduler and RSVP Tracker",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Event management is community infrastructure. Useful but not content-generating. The events themselves are the content, not the scheduler."
+  },
+  {
+    "id": "idea-156",
+    "title": "Community Content Highlight Bot",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Auto-curating the best community contributions rewards engagement and creates a highlights feed. It's community content that writes itself. Members share their highlights."
+  },
+  {
+    "id": "idea-157",
+    "title": "Discord Role Progression System",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Gamification drives engagement and creates natural content moments. 'I just hit Level 10!' posts spread organically. The progression system generates its own social proof."
+  },
+  {
+    "id": "idea-158",
+    "title": "Community Pulse Survey Bot",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Surveys gather data but the surveys themselves aren't content. The results could be, but that's a separate thing."
+  },
+  {
+    "id": "idea-159",
+    "title": "Discord Moderation Action Logger",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Mod logging is backend infrastructure. Important for governance, invisible to the community and any audience."
+  },
+  {
+    "id": "idea-160",
+    "title": "Community Member CRM for Discord",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Member tracking is useful for community management but it's admin tooling, not audience-facing content."
+  },
+  {
+    "id": "idea-161",
+    "title": "Discord Thread Summarizer Bot",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Thread summaries are genuinely useful for members and they showcase AI capability in a visible way. 'Catch up on this thread in 30 seconds' is a great user experience."
+  },
+  {
+    "id": "idea-162",
+    "title": "Anti-Spam ML Filter for Discord",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Spam filtering should be invisible when it works. No content angle \u2014 success means nobody notices it."
+  },
+  {
+    "id": "idea-163",
+    "title": "Discord Ticket System Bot",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Ticket systems are operational infrastructure for communities. Useful but not content-generating."
+  },
+  {
+    "id": "idea-164",
+    "title": "Community Contributor Spotlight Automator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Spotlights celebrate community members and those members share the recognition. It's content that generates goodwill AND social media shares. Everyone loves being recognized."
+  },
+  {
+    "id": "idea-165",
+    "title": "Discord Channel Archiver and Search Tool",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Archiving and search are infrastructure. Important for community knowledge, invisible to an external audience."
+  },
+  {
+    "id": "idea-166",
+    "title": "Community Growth Tracker Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Growth metrics are interesting internally but sharing raw growth numbers requires hitting impressive milestones first."
+  },
+  {
+    "id": "idea-167",
+    "title": "Discord Auto-Responder for Common Questions",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Auto-responders reduce mod work but nobody's sharing 'look at my auto-responder.' It's invisible efficiency."
+  },
+  {
+    "id": "idea-168",
+    "title": "Community Challenge and Contest Bot",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Challenges and contests ARE content events. They generate participation, submissions, voting, and winners \u2014 all of which are shareable moments. Community engagement gold."
+  },
+  {
+    "id": "idea-169",
+    "title": "Discord Server Template Exporter",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Server templates are useful for other community builders but the export tool itself isn't content."
+  },
+  {
+    "id": "idea-170",
+    "title": "Twitch Chat to Discord Bridge",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Bridging drinkThatOJ's Twitch chat to Discord connects the community across platforms. It's brand infrastructure that keeps the community cohesive."
+  },
+  {
+    "id": "idea-171",
+    "title": "Community Resource Library Bot",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Curated resources are valuable but the library itself is infrastructure. The curation could be content if shared publicly."
+  },
+  {
+    "id": "idea-172",
+    "title": "Discord Raid Protection System",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Raid protection is security infrastructure. Success means nothing bad happens, which is not a content event."
+  },
+  {
+    "id": "idea-173",
+    "title": "Community Mentorship Matching Bot",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Mentorship programs are community differentiators. 'Our community matches you with a mentor' is a compelling value proposition that attracts quality members."
+  },
+  {
+    "id": "idea-174",
+    "title": "Discord Server Health Report Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Server health reports are admin tools. The insights could be content but the report generator itself isn't."
+  },
+  {
+    "id": "idea-175",
+    "title": "Community Onboarding Drip Message System",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Drip messages improve retention but they're invisible infrastructure. Good community management, not content creation."
+  },
+  {
+    "id": "idea-176",
+    "title": "Discord Reaction Role Manager",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Reaction roles are table stakes for Discord servers. Everyone has them, nobody writes about them."
+  },
+  {
+    "id": "idea-177",
+    "title": "Community Project Showcase Board",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "A showcase board is community content that members create themselves. They submit projects, the community votes, and the gallery becomes a living portfolio of the community's work. That's content that compounds."
+  },
+  {
+    "id": "idea-178",
+    "title": "Discord Webhook Integration Hub",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Webhook management is plumbing. Completely invisible to the community and any audience."
+  },
+  {
+    "id": "idea-179",
+    "title": "Community Conflict Resolution Tracker",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Private mod tooling for tracking conflicts. The most invisible, most internal tool possible. Good governance, zero content."
+  },
+  {
+    "id": "idea-180",
+    "title": "Discord Channel Topic Rotation Bot",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Rotating discussion prompts keep the community active and generate conversations. Each prompt is a micro-content event. It's programmatic engagement."
+  },
+  {
+    "id": "idea-181",
+    "title": "Community Feedback Collection Pipeline",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Feedback collection is process work. The feedback itself might be interesting but the pipeline isn't content."
+  },
+  {
+    "id": "idea-182",
+    "title": "Discord Stream Notification System",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Go-live notifications for drinkThatOJ are brand infrastructure. Rich embeds with stream info drive viewership. It connects the Twitch and Discord ecosystems."
+  },
+  {
+    "id": "idea-183",
+    "title": "Community Leaderboard and Achievements System",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Leaderboards drive competition and achievement posts. Members share their ranks, chase badges, and compete. It's gamification that generates organic social proof."
+  },
+  {
+    "id": "idea-184",
+    "title": "Discord Moderation Playbook Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Moderation playbooks are internal documents. Important for consistency, invisible to the community."
+  },
+  {
+    "id": "idea-185",
+    "title": "Community AMA Bot",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "AMAs are premium community events. The bot manages the event, but the event itself generates content \u2014 quotes, insights, and a recap that can be repurposed across platforms."
+  },
+  {
+    "id": "idea-186",
+    "title": "Discord AutoMod Rule Optimizer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "AutoMod tuning is backend moderation work. Success is invisible \u2014 fewer false positives, fewer missed catches."
+  },
+  {
+    "id": "idea-187",
+    "title": "Community Newsletter from Discord Activity",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "A weekly newsletter generated from Discord highlights? That's content multiplication from community activity. Members see themselves featured, which drives more engagement. The newsletter bridges Discord to email subscribers."
+  },
+  {
+    "id": "idea-188",
+    "title": "Discord Bot Command Framework Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Bot scaffolding is developer tooling. The bot that gets built might be interesting, but the framework generator isn't content."
+  },
+  {
+    "id": "idea-189",
+    "title": "Community Partner Management Dashboard",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Partner management is admin work. CRM for community partnerships has no audience-facing component."
+  },
+  {
+    "id": "idea-190",
+    "title": "Discord Message Formatting Helper Bot",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Formatting help is useful QoL but it's not content. It's invisible infrastructure that makes messages look better."
+  },
+  {
+    "id": "idea-191",
+    "title": "Community Skill Tree Tracker",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Skill trees are visual, gamified, and shareable. Members can show their progress, unlock achievements, and the visual tree itself is an attractive artifact. Great for community retention."
+  },
+  {
+    "id": "idea-192",
+    "title": "Discord Scheduled Message Manager",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Scheduling messages is admin infrastructure. Useful, invisible, not content."
+  },
+  {
+    "id": "idea-193",
+    "title": "Community Voice Channel Activity Tracker",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Voice channel analytics are internal insights. Useful for optimizing community events but not shareable content."
+  },
+  {
+    "id": "idea-194",
+    "title": "Discord Server Backup and Restore Tool",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Server backup is the insurance policy of Discord management. You only think about it when everything goes wrong. Zero content appeal."
+  },
+  {
+    "id": "idea-195",
+    "title": "Community Polls and Governance Bot",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Community governance is engagement. Polls give members voice, and the results are content moments. 'The community voted and here's what happened' is a narrative."
+  },
+  {
+    "id": "idea-196",
+    "title": "Discord Link Preview Enhancer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Better link previews improve message quality but the enhancement is subtle. Nobody notices when previews work well."
+  },
+  {
+    "id": "idea-197",
+    "title": "Community Timezone Coordinator Bot",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Timezone coordination is utility work. Solves a real problem but generates no content."
+  },
+  {
+    "id": "idea-198",
+    "title": "Discord Engagement Heatmap Generator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Heatmaps are inherently visual and shareable. 'When is our community most active?' is an interesting data visualization that other community managers want to see."
+  },
+  {
+    "id": "idea-199",
+    "title": "Community Code Review Bot",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "A code review bot that helps members learn is educational content in bot form. It generates teaching moments that can be highlighted and shared."
+  },
+  {
+    "id": "idea-200",
+    "title": "Discord Server Migration Planner",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Server restructuring is admin work. Nobody content-worthy happens during a channel reorganization."
+  },
+  {
+    "id": "idea-201",
+    "title": "AI Meeting Notes Summarizer SaaS",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Meeting notes is a crowded space but it's one everyone understands. 'Never take meeting notes again' is a hook that resonates. The SaaS angle means it's a product with a landing page."
+  },
+  {
+    "id": "idea-202",
+    "title": "AI Resume Tailor Tool",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Everyone applying for jobs needs this. The audience is massive and personally invested. 'AI rewrote my resume for each application and here's what happened' is viral-format content."
+  },
+  {
+    "id": "idea-203",
+    "title": "AI Code Review as a Service",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "AI code review is a hot topic with strong opinions. The GitHub App is a real product people can install. Building it in public would generate developer audience engagement."
+  },
+  {
+    "id": "idea-204",
+    "title": "AI Customer Email Drafting Tool",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Email drafting for support teams is Justin's domain expertise. Useful tool, but the content angle is narrow \u2014 support managers, not general audience."
+  },
+  {
+    "id": "idea-205",
+    "title": "AI Changelog Writer SaaS",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Changelogs that write themselves is a mild hook. The hosted changelog pages are visible output. But it's not going to generate excitement."
+  },
+  {
+    "id": "idea-206",
+    "title": "AI-Powered Technical Writing Assistant",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Technical writing is a skill gap most developers have. A tool that helps them write better docs? Large audience, real pain point. And the assistant itself demonstrates AI capability."
+  },
+  {
+    "id": "idea-207",
+    "title": "AI Commit Message Generator SaaS",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "AI commit messages are a known concept. The VS Code extension distribution is smart, but it's a crowded space with existing tools."
+  },
+  {
+    "id": "idea-208",
+    "title": "AI Interview Prep Coach",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Interview prep is high-anxiety, high-engagement content. A mock interview tool for support and DevOps roles hits Justin's niche perfectly. 'I practiced with AI and landed the job' is the testimonial that markets itself."
+  },
+  {
+    "id": "idea-209",
+    "title": "AI SOW and Proposal Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Proposal generation is useful for freelancers but the output is private business documents. No shareable content angle."
+  },
+  {
+    "id": "idea-210",
+    "title": "AI Documentation Translator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Documentation translation is important but invisible. Nobody shares translated docs as content."
+  },
+  {
+    "id": "idea-211",
+    "title": "AI Standup Report Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Standup reports are internal team communication. Automating them is efficient but not a content play."
+  },
+  {
+    "id": "idea-212",
+    "title": "AI API Documentation Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "API docs generation is a known problem with existing solutions. The interactive docs are nice but it's a crowded space."
+  },
+  {
+    "id": "idea-213",
+    "title": "AI Privacy Policy Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Privacy policies are legally necessary and completely uninteresting as content. Nobody's sharing their AI-generated privacy policy."
+  },
+  {
+    "id": "idea-214",
+    "title": "AI Database Schema Designer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Schema from plain English is a good demo. 'Describe your data and get a database' is a decent hook for developer content."
+  },
+  {
+    "id": "idea-215",
+    "title": "AI Slack Bot for Team Knowledge",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "RAG-powered team knowledge bots are the hot enterprise AI use case. Building one is a great case study and tutorial. The Slack visibility means people actually see it work."
+  },
+  {
+    "id": "idea-216",
+    "title": "AI Time Estimation Tool for Dev Tasks",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Time estimation is a perennial developer pain point. 'AI estimates your tasks' is a mild hook but the accuracy problem makes it risky content."
+  },
+  {
+    "id": "idea-217",
+    "title": "AI Content Moderation API",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Moderation APIs are infrastructure that other products consume. No direct audience-facing component."
+  },
+  {
+    "id": "idea-218",
+    "title": "AI Invoice and Receipt Parser",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Document parsing is useful but generic. No brand angle, no narrative, just utility."
+  },
+  {
+    "id": "idea-219",
+    "title": "AI Bug Report Enhancer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Better bug reports is a topic every developer can relate to. The before/after of a sparse vs enriched bug report is a decent visual."
+  },
+  {
+    "id": "idea-220",
+    "title": "AI Email Unsubscribe Manager",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Everyone has inbox overload. 'AI cleaned up my subscriptions' is relatable content with a satisfying before/after. The utility is obvious and shareable."
+  },
+  {
+    "id": "idea-221",
+    "title": "AI Competitive Analysis Report Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Competitive analysis is internal strategy. The reports are useful but private \u2014 you don't share your competitive intelligence publicly."
+  },
+  {
+    "id": "idea-222",
+    "title": "AI Codebase Q&A Bot",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Asking questions about a codebase in natural language is a great demo. 'I asked AI about my code and it actually understood the architecture' is compelling content for developers."
+  },
+  {
+    "id": "idea-223",
+    "title": "AI Workflow Automation Describer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Describing workflows in English to get automation configs is useful but the output is configs for other platforms. Not a standalone content play."
+  },
+  {
+    "id": "idea-224",
+    "title": "AI Sprint Retrospective Facilitator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Retro facilitation is team process. Internal, invisible, not a brand play."
+  },
+  {
+    "id": "idea-225",
+    "title": "AI Technical Debt Scorer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Technical debt is a topic developers care about. A quantified score could make a good 'how much debt is in YOUR codebase' interactive demo."
+  },
+  {
+    "id": "idea-226",
+    "title": "AI Personal CRM",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Personal CRMs are a productivity content niche. 'How I use AI to never forget a professional contact' is practical content that appeals to networkers."
+  },
+  {
+    "id": "idea-227",
+    "title": "AI Onboarding Checklist Generator for SaaS",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Onboarding checklists are product work. Important for user retention but not a content play for drinkYourOJ."
+  },
+  {
+    "id": "idea-228",
+    "title": "AI Job Description Analyzer",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Job seekers love this. 'AI decoded this job posting and here's what they actually want' is highly shareable content. The red flag detection angle is catnip for LinkedIn."
+  },
+  {
+    "id": "idea-229",
+    "title": "AI Notion Template Generator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Notion templates from plain English descriptions? That's a product with built-in distribution through the Notion community. Templates get shared."
+  },
+  {
+    "id": "idea-230",
+    "title": "AI Error Message Writer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Better error messages is a real UX topic but the tool is used by dev teams internally. The concept is more interesting than the product."
+  },
+  {
+    "id": "idea-231",
+    "title": "AI Weekly Report Writer for Managers",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Weekly reports are internal communication. Automating them saves time but the reports aren't public content."
+  },
+  {
+    "id": "idea-232",
+    "title": "AI Contract Clause Reviewer",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Contract anxiety is universal for freelancers. 'AI found three problematic clauses in my contract' is the kind of practical content people share with their freelancer friends."
+  },
+  {
+    "id": "idea-233",
+    "title": "AI Microservice Name Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Fun and lightweight. Could be a viral micro-tool but it's a novelty, not a brand-building project."
+  },
+  {
+    "id": "idea-234",
+    "title": "AI Learning Path Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Personalized learning paths are high-value content. 'AI designed my study plan for becoming a DevOps engineer' is content that the career-switcher audience deeply wants."
+  },
+  {
+    "id": "idea-235",
+    "title": "AI Git Repository Analyzer",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Bus factor and code ownership insights are fascinating data. 'What your git history reveals about your team' is a hook that gets developer attention."
+  },
+  {
+    "id": "idea-236",
+    "title": "AI Feedback Synthesizer for Product Teams",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Feedback synthesis is internal product work. Useful but no audience-facing component."
+  },
+  {
+    "id": "idea-237",
+    "title": "AI Architecture Decision Record Writer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "ADRs are important but they're internal documentation. The concept of documenting decisions is worth writing about, but the tool itself isn't content."
+  },
+  {
+    "id": "idea-238",
+    "title": "AI Personal Finance Categorizer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Personal finance content is evergreen but crowded. The AI angle is mild differentiation in a saturated market."
+  },
+  {
+    "id": "idea-239",
+    "title": "AI Startup Idea Validator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Everyone has startup ideas and wants validation. 'I ran my idea through AI validation and here's the brutal truth' is engaging content with a built-in narrative arc."
+  },
+  {
+    "id": "idea-240",
+    "title": "AI Meeting Agenda Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Meeting agendas are internal productivity tools. Nobody's sharing their AI-generated meeting agenda."
+  },
+  {
+    "id": "idea-241",
+    "title": "AI Deployment Checklist Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Deployment checklists are operations work. Internal, invisible, no content surface area."
+  },
+  {
+    "id": "idea-242",
+    "title": "AI Customer Success Playbook Builder",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Customer success playbooks are internal strategy documents. Useful for the team, invisible to an audience."
+  },
+  {
+    "id": "idea-243",
+    "title": "AI Slack Channel Summarizer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Slack summaries are useful but it's a feature, not a product. Hard to build a content narrative around catching up on Slack."
+  },
+  {
+    "id": "idea-244",
+    "title": "AI Wireframe to Code Converter",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Sketch-to-code is a compelling visual demo. The before/after of a napkin sketch becoming React components is shareable, impressive content that people retweet."
+  },
+  {
+    "id": "idea-245",
+    "title": "AI Notion Database Query Builder",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Natural language queries for Notion is a nice feature but it's a utility, not a content play."
+  },
+  {
+    "id": "idea-246",
+    "title": "AI Code Refactoring Suggestion Engine",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Before/after code refactoring is educational content. The visual diff is shareable but it's a crowded AI-for-code space."
+  },
+  {
+    "id": "idea-247",
+    "title": "AI Bookmark Organizer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Bookmark chaos is relatable but organizing them isn't exciting content. 'AI organized my 500 bookmarks' is a one-time story."
+  },
+  {
+    "id": "idea-248",
+    "title": "AI Test Data Generator API",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Test data APIs are developer infrastructure. The output is consumed by other code, never by humans."
+  },
+  {
+    "id": "idea-249",
+    "title": "AI GitHub Profile Optimizer",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "GitHub profiles are public-facing developer brands. 'AI optimized my GitHub profile and here's the before/after' is the kind of practical career content that gets massive engagement."
+  },
+  {
+    "id": "idea-250",
+    "title": "AI SaaS Pricing Page Analyzer",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Pricing comparison is useful research but publishing it feels like competitive intelligence, not content."
+  },
+  {
+    "id": "idea-251",
+    "title": "drinkYourOJ Brand Style Guide Generator",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Codifying the drinkYourOJ voice and visual identity is foundational brand work. AND 'how I built a brand style guide with AI' is a fantastic content series for other creators."
+  },
+  {
+    "id": "idea-252",
+    "title": "drinkYourOJ Link-in-Bio Hub",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "The link-in-bio is the front door of the brand. A custom one with analytics and A/B testing means every platform interaction leads somewhere optimized. It's the hub that connects everything."
+  },
+  {
+    "id": "idea-253",
+    "title": "Personal Portfolio Site with Project Showcase",
+    "creative_score": 9,
+    "flavor_vote": "approve",
+    "argument": "The portfolio IS the brand artifact. It's where everything lives, everything links to, and everything points at. Building it in public with Claude Code is content. Launching it is content. Updating it is content."
+  },
+  {
+    "id": "idea-254",
+    "title": "drinkYourOJ Substack Growth Automation",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Growing the newsletter is growing the brand. Automation means consistent growth experiments while I focus on content. And writing about the growth experiments IS the content."
+  },
+  {
+    "id": "idea-255",
+    "title": "Personal Knowledge Management System",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Second brain content is a whole genre. Building a PKM system and writing about the process appeals to the productivity and note-taking audience, which overlaps perfectly with my tech audience."
+  },
+  {
+    "id": "idea-256",
+    "title": "drinkYourOJ Twitch Stream Toolkit",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Custom stream tools for drinkThatOJ make every stream look more professional. Overlays, commands, and automation elevate the production quality. And building them ON stream is meta-content."
+  },
+  {
+    "id": "idea-257",
+    "title": "Career Narrative Document Builder",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Career narratives are deeply personal content. 'How I turned 15 years of sysadmin experience into a compelling story' resonates with every mid-career professional. This is the content that defines the brand."
+  },
+  {
+    "id": "idea-258",
+    "title": "Job Application Tracker with AI Follow-Up",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Job tracking with AI follow-ups is practical career content. But it's more of a personal productivity tool than a brand play."
+  },
+  {
+    "id": "idea-259",
+    "title": "drinkYourOJ Content Repurposing Engine",
+    "creative_score": 9,
+    "flavor_vote": "approve",
+    "argument": "This is the content multiplier. Every piece of drinkYourOJ content automatically adapted for every platform. That's the engine that turns one hour of creation into a week of presence. This is the infrastructure I need."
+  },
+  {
+    "id": "idea-260",
+    "title": "Technical Blog Post Series: Claude Code Deep Dives",
+    "creative_score": 10,
+    "flavor_vote": "approve",
+    "argument": "This is THE content play. A 10-part series on Claude Code techniques positions drinkYourOJ as the go-to source for Claude Code knowledge. It builds authority, generates search traffic, and establishes expertise. This is what the brand should be known for."
+  },
+  {
+    "id": "idea-261",
+    "title": "Personal Brand Analytics Unified Dashboard",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "A unified dashboard across all platforms is a power tool for brand management. And sharing the dashboard and insights is 'building in public' content that other creators want to see."
+  },
+  {
+    "id": "idea-262",
+    "title": "drinkYourOJ Email Signature Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Email signatures with dynamic content are nice touches but they're tiny brand moments, not content events."
+  },
+  {
+    "id": "idea-263",
+    "title": "Resume Variant Generator for Target Roles",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Role-specific resume variants are career content gold. 'How I customize my resume for every application using AI' is practical advice that people share."
+  },
+  {
+    "id": "idea-264",
+    "title": "Open Source Contribution Finder",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Open source contributions build public credibility. Finding the right first issues to contribute to is content \u2014 'my first open source contribution' is a classic dev narrative."
+  },
+  {
+    "id": "idea-265",
+    "title": "drinkYourOJ Merchandise Design Pipeline",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Merch is brand made physical. Stickers, shirts, mugs \u2014 every one is a tiny billboard. And the design process is content. 'I designed merch for my brand using AI' is a fun creative post."
+  },
+  {
+    "id": "idea-266",
+    "title": "Technical Interview Prep Tracker",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Interview prep is high-anxiety content that resonates. A structured system with spaced repetition is practical enough to share and recommend."
+  },
+  {
+    "id": "idea-267",
+    "title": "Substack Series: From Sysadmin to AI Builder",
+    "creative_score": 10,
+    "flavor_vote": "approve",
+    "argument": "This is the origin story. The burned-out sysadmin who discovered AI tools and rebuilt their career? That's a narrative that resonates with thousands of people in the same position. This series IS the brand."
+  },
+  {
+    "id": "idea-268",
+    "title": "drinkYourOJ Discord Community Launch Kit",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Launching a brand-specific community is a milestone event. The launch itself is content, the community becomes content, and the kit helps other creators do the same thing."
+  },
+  {
+    "id": "idea-269",
+    "title": "Personal API: Justin-as-a-Service",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "A personal API is a unique portfolio piece that developers love. It's technically fun, it's a conversation starter, and 'I turned myself into an API' is a hook that gets clicks."
+  },
+  {
+    "id": "idea-270",
+    "title": "Speaking Engagement Pitch Kit Generator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Getting on stages is brand amplification. Lowering the friction to pitch talks means more speaking opportunities, more visibility, more credibility."
+  },
+  {
+    "id": "idea-271",
+    "title": "GitHub README Profile Enhancer",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Dynamic GitHub profiles are developer brand content. Auto-updating stats, latest posts, and project cards make the profile a living resume that impresses visitors."
+  },
+  {
+    "id": "idea-272",
+    "title": "drinkYourOJ Podcast Launch Kit",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Launching a podcast opens a new content channel and audience. The launch process is content. The episodes are content. The podcast creates a content feedback loop with Substack and Twitch."
+  },
+  {
+    "id": "idea-273",
+    "title": "Networking Event Follow-Up Automator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Personalized follow-ups are valuable for networking but it's a private productivity tool. No shareable content angle."
+  },
+  {
+    "id": "idea-274",
+    "title": "drinkYourOJ Content Monetization Analyzer",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Monetization strategy is creator content that other creators want to read. 'Here's how I'm planning to monetize drinkYourOJ' is transparent business content."
+  },
+  {
+    "id": "idea-275",
+    "title": "Personal OKR Tracker with Weekly Reviews",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Personal OKRs are productivity content but it's a well-trodden genre. The Notion template angle is the only shareability."
+  },
+  {
+    "id": "idea-276",
+    "title": "LinkedIn Content Strategy Pipeline",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "LinkedIn is where hiring managers live. A content pipeline optimized for LinkedIn's algorithm builds professional visibility where it matters most for job opportunities."
+  },
+  {
+    "id": "idea-277",
+    "title": "drinkYourOJ YouTube Channel Launch Kit",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "YouTube is the biggest content platform. A launch kit with 10 video outlines, thumbnail templates, and SEO strategy is the foundation for a new audience channel. Video content has the highest shareability."
+  },
+  {
+    "id": "idea-278",
+    "title": "Cold Email Template Library for Job Search",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Cold emails are a job search tool, not a content play. The templates are useful but private."
+  },
+  {
+    "id": "idea-279",
+    "title": "Personal Brand Competitor Analysis",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Competitive analysis is strategy work that stays internal. Publicly comparing yourself to other creators feels off-brand."
+  },
+  {
+    "id": "idea-280",
+    "title": "drinkYourOJ Media Kit Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "A media kit signals professional-grade brand operation. It opens sponsorship and collaboration doors. And sharing a media kit template helps other creators, which builds goodwill."
+  },
+  {
+    "id": "idea-281",
+    "title": "Technical Writing Portfolio Builder",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "A curated technical writing portfolio showcases the skill that defines drinkYourOJ: explaining complex things clearly. The portfolio itself demonstrates the brand's core value proposition."
+  },
+  {
+    "id": "idea-282",
+    "title": "GhostEditor Marketing Site",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "A product marketing site is where projects become real to the world. Landing pages convert visitors into users. GhostEditor deserves a proper home with conversion-optimized copy."
+  },
+  {
+    "id": "idea-283",
+    "title": "ClipForge Documentation Site",
+    "creative_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Documentation sites are necessary but they're reference material, not content that drives engagement or shares."
+  },
+  {
+    "id": "idea-284",
+    "title": "drinkYourOJ Community Guidelines Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Community guidelines are governance documents. Important for community health, not content people engage with."
+  },
+  {
+    "id": "idea-285",
+    "title": "Personal CRM for Professional Network",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Personal CRMs are productivity tools. The Notion template is mildly shareable but it's a duplicate of idea-226."
+  },
+  {
+    "id": "idea-286",
+    "title": "drinkYourOJ Twitch Overlay Suite",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Custom overlays make streams look professional and unique. Every stream becomes a visual showcase of the brand. And building overlays ON stream is meta-content that Twitch viewers love."
+  },
+  {
+    "id": "idea-287",
+    "title": "Weekly Build-in-Public Update Generator",
+    "creative_score": 9,
+    "flavor_vote": "approve",
+    "argument": "Build in public is THE content strategy for solo builders. Automated weekly updates mean consistent presence without manual effort. Each update is a touchpoint that builds audience investment in the journey."
+  },
+  {
+    "id": "idea-288",
+    "title": "Freelance Rate Calculator and Proposal Tool",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Rate calculators are practical tools for freelancers. Useful but not a brand-building content play."
+  },
+  {
+    "id": "idea-289",
+    "title": "Personal Tech Stack Documentation",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "'My tech stack and why' posts are surprisingly popular. Developers love seeing opinionated tool choices with reasoning. It's authoritative content that establishes expertise."
+  },
+  {
+    "id": "idea-290",
+    "title": "drinkYourOJ Newsletter Referral Program Builder",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Referral programs turn subscribers into growth agents. Every subscriber who refers a friend is doing marketing for you. The program mechanics can be a 'how I grew my newsletter' post."
+  },
+  {
+    "id": "idea-291",
+    "title": "Career Transition Blog Series",
+    "creative_score": 9,
+    "flavor_vote": "approve",
+    "argument": "A 12-part career transition series is long-form narrative content that builds a loyal readership. Each installment brings readers back. The story of going from IT to AI builder is the drinkYourOJ origin story told properly."
+  },
+  {
+    "id": "idea-292",
+    "title": "Project Ideas Voting Board for Community",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Community voting on what to build next is engagement gold. It gives the audience ownership of the journey. Every vote is engagement, every result is content, and the chosen project has built-in audience investment."
+  },
+  {
+    "id": "idea-293",
+    "title": "Automated Portfolio Project Updater",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Auto-updating portfolio is maintenance automation. Smart but invisible. The portfolio is the content, not the updater."
+  },
+  {
+    "id": "idea-294",
+    "title": "drinkYourOJ Brand Voice Training Dataset",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "A brand voice dataset is meta-content about content creation. 'How I trained AI to write like me' is a hook that AI enthusiasts and creators both want to read."
+  },
+  {
+    "id": "idea-295",
+    "title": "Testimonial Collection and Display System",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Testimonials are social proof that compounds. Collecting and displaying them on the portfolio builds credibility. Each testimonial is a micro-endorsement."
+  },
+  {
+    "id": "idea-296",
+    "title": "SE Michigan Tech Community Directory",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Local community resources are niche but valuable. Being the go-to directory for SE Michigan tech connects Justin to the local scene and establishes local authority."
+  },
+  {
+    "id": "idea-297",
+    "title": "Personal Knowledge Graph Visualizer",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Knowledge graphs are visually stunning and intellectually impressive. An interactive visualization of how ideas connect is the kind of thing people screenshot and share. 'Look at my brain' is a hook."
+  },
+  {
+    "id": "idea-298",
+    "title": "drinkYourOJ Annual Review Generator",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Year-in-review posts are premium annual content. A comprehensive retrospective with metrics from all platforms is the capstone post that summarizes the brand's journey. Everyone reads year-in-reviews."
+  },
+  {
+    "id": "idea-299",
+    "title": "Cover Letter Generator for Target Companies",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Cover letters are private job search documents. Useful tool but no content angle beyond 'AI wrote my cover letter.'"
+  },
+  {
+    "id": "idea-300",
+    "title": "drinkYourOJ Ecosystem Dashboard",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "A unified dashboard showing all drinkYourOJ projects and platforms is brand command center content. Sharing it demonstrates the scope and seriousness of the operation."
+  },
+  {
+    "id": "idea-301",
+    "title": "Terraform Module Generator from Infrastructure",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Terraform module generation is infrastructure code work. Nobody outside the DevOps team will ever see or share it."
+  },
+  {
+    "id": "idea-302",
+    "title": "Ansible Playbook Generator from Shell Scripts",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Converting shell to Ansible is ops migration work. Technically interesting, zero content appeal outside ops circles."
+  },
+  {
+    "id": "idea-303",
+    "title": "Docker Image Security Scanner",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Security scanning has a fear-based hook but the tool is invisible infrastructure. Findings could be content but the scanner isn't."
+  },
+  {
+    "id": "idea-304",
+    "title": "CI/CD Pipeline Template Library",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Pipeline templates are useful developer resources. Sharing them as open source gets some visibility. But it's commodity work."
+  },
+  {
+    "id": "idea-305",
+    "title": "Infrastructure Cost Optimizer",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Saving money on cloud is universally interesting. 'I saved 40% on my AWS bill' is a hook. But the optimizer itself is invisible tooling."
+  },
+  {
+    "id": "idea-306",
+    "title": "Kubernetes Manifest Generator from Docker Compose",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Manifest conversion is infrastructure plumbing. Nobody's creating content about their K8s manifests."
+  },
+  {
+    "id": "idea-307",
+    "title": "Server Hardening Checklist Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Security checklists have educational value. A 'harden your server in 10 steps' post works. But the generator is invisible."
+  },
+  {
+    "id": "idea-308",
+    "title": "DNS Record Manager CLI",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "DNS management is the most boring infrastructure work imaginable. Nobody is sharing their DNS record manager."
+  },
+  {
+    "id": "idea-309",
+    "title": "Backup Strategy Planner and Validator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Backup planning is insurance work. Important, invisible, and the opposite of engaging content."
+  },
+  {
+    "id": "idea-310",
+    "title": "Nginx to Caddy Migration Tool",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Web server migration is ops work. Caddy fans might care but it's a micro-audience."
+  },
+  {
+    "id": "idea-311",
+    "title": "GitHub Actions Self-Hosted Runner Manager",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Self-hosted runner management is CI infrastructure. Deeply invisible to any audience."
+  },
+  {
+    "id": "idea-312",
+    "title": "Infrastructure Diagram Generator from Code",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Architecture diagrams from IaC code are visual artifacts. The diagram output is shareable and looks good in blog posts about infrastructure."
+  },
+  {
+    "id": "idea-313",
+    "title": "Secrets Rotation Automation Tool",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Secret rotation is security plumbing that must be invisible to be effective. Zero content potential."
+  },
+  {
+    "id": "idea-314",
+    "title": "Docker Compose Local Dev Environment Manager",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Local dev environment management is personal tooling. Nobody outside your machine will ever know it exists."
+  },
+  {
+    "id": "idea-315",
+    "title": "Prometheus Alert Rules Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Alert rules generation is monitoring infrastructure. The PromQL expressions live in config files nobody sees."
+  },
+  {
+    "id": "idea-316",
+    "title": "Log Aggregation Pipeline Builder",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Logging infrastructure is critical but invisible. Building a log stack is not content anyone wants to consume."
+  },
+  {
+    "id": "idea-317",
+    "title": "Systemd Service File Generator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Systemd service files. I genuinely cannot think of less shareable content."
+  },
+  {
+    "id": "idea-318",
+    "title": "Cloud Provider Migration Planner",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Cloud migration stories have some dramatic appeal. 'We moved from AWS to GCP and here's what happened' is a real content genre for ops blogs."
+  },
+  {
+    "id": "idea-319",
+    "title": "Grafana Dashboard Generator from Metrics",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Grafana dashboards are visual and screenshot-worthy. But generating them from descriptions is tooling for ops, not content creation."
+  },
+  {
+    "id": "idea-320",
+    "title": "SSL/TLS Configuration Auditor",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "TLS configuration auditing is security infrastructure work. Nobody is creating content about their cipher suite choices."
+  },
+  {
+    "id": "idea-321",
+    "title": "Dotfiles Manager with Machine Profiles",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Dotfiles are a small but passionate community. 'My dotfiles setup' posts get engagement in dev circles. It's a dev culture content play."
+  },
+  {
+    "id": "idea-322",
+    "title": "Redis Configuration Optimizer",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Redis config tuning is database administration. Invisible, internal, zero content surface."
+  },
+  {
+    "id": "idea-323",
+    "title": "PostgreSQL Performance Tuner",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "PostgreSQL tuning is DBA work. Important but nobody's sharing their postgresql.conf on social media."
+  },
+  {
+    "id": "idea-324",
+    "title": "Firewall Rule Generator from Network Policy",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Firewall rules from policy documents. The most invisible security infrastructure imaginable."
+  },
+  {
+    "id": "idea-325",
+    "title": "Automated Staging Environment Provisioner",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Staging environment provisioning is DevOps automation. Nobody outside the team knows it exists."
+  },
+  {
+    "id": "idea-326",
+    "title": "Crontab Manager and Documentation Tool",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Cron management is server administration. Documenting cron jobs is responsible ops, not content creation."
+  },
+  {
+    "id": "idea-327",
+    "title": "Load Testing Script Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Load testing results can be interesting \u2014 'we stress tested our API to 10K concurrent users.' But the generator is invisible tooling."
+  },
+  {
+    "id": "idea-328",
+    "title": "VPN and Network Tunnel Manager",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "VPN management is networking infrastructure. Invisible by design \u2014 literally tunnel traffic nobody should see."
+  },
+  {
+    "id": "idea-329",
+    "title": "Container Orchestration Decision Guide",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Decision guides are educational content. 'K8s vs Docker Swarm vs just Docker Compose' is a real content topic that developers search for."
+  },
+  {
+    "id": "idea-330",
+    "title": "Infrastructure Documentation Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Infrastructure docs are important but internal. The generated documentation serves the team, not an audience."
+  },
+  {
+    "id": "idea-331",
+    "title": "Automated Database Migration Tester",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Migration testing is invisible safety net work. Nobody's creating content about their migration test harness."
+  },
+  {
+    "id": "idea-332",
+    "title": "Zero-Downtime Deployment Script Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Zero-downtime deployments are a topic DevOps people care about. The educational content angle is there but the tool is invisible."
+  },
+  {
+    "id": "idea-333",
+    "title": "Cloud Resource Tagging Enforcer",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Resource tagging enforcement is cloud governance. The most boring infrastructure work that exists."
+  },
+  {
+    "id": "idea-334",
+    "title": "Service Mesh Configuration Generator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Service mesh config is deep infrastructure. Only people who already know what Istio is would even understand the tool."
+  },
+  {
+    "id": "idea-335",
+    "title": "Automated Cert-Manager Setup for Kubernetes",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Cert-manager setup is K8s infrastructure. Tutorial-grade content at best, but the tool is a one-time setup."
+  },
+  {
+    "id": "idea-336",
+    "title": "Multi-Cloud Terraform State Manager",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Terraform state management. Even other DevOps engineers find state management boring. Zero content potential."
+  },
+  {
+    "id": "idea-337",
+    "title": "Container Image Build Pipeline Optimizer",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Build pipeline optimization is CI infrastructure. The before/after build times could be a tweet, maybe."
+  },
+  {
+    "id": "idea-338",
+    "title": "SSH Config Manager and Key Rotator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "SSH key management is security hygiene. Necessary, invisible, and aggressively unsexy."
+  },
+  {
+    "id": "idea-339",
+    "title": "Network Topology Mapper",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Network topology diagrams are visual artifacts. The generated diagram looks good in documentation and portfolios."
+  },
+  {
+    "id": "idea-340",
+    "title": "Automated Security Patch Planner",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Patch planning is server maintenance scheduling. Important but invisible to everyone except the ops team."
+  },
+  {
+    "id": "idea-341",
+    "title": "GitHub Branch Protection Policy Generator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Branch protection rules are repo governance settings. Nobody is creating content about their branch protection policies."
+  },
+  {
+    "id": "idea-342",
+    "title": "Automated Smoke Test Suite Generator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Smoke tests are quality assurance infrastructure. They run silently after deploys. Nobody sees them."
+  },
+  {
+    "id": "idea-343",
+    "title": "Infrastructure Runbook Library",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Runbooks have some educational content value when shared publicly. 'Here's how we handle scaling events' is genuine ops knowledge sharing."
+  },
+  {
+    "id": "idea-344",
+    "title": "Automated DNS Failover Manager",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "DNS failover is the definition of invisible infrastructure. It works best when nobody notices it."
+  },
+  {
+    "id": "idea-345",
+    "title": "Environment Parity Checker",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Environment parity checking is DevOps hygiene. Internal tooling that nobody outside the team sees or cares about."
+  },
+  {
+    "id": "idea-346",
+    "title": "Automated Dependency Vulnerability Scanner",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Dependency scanning is automated security work. The output is a list of CVEs that gets processed internally."
+  },
+  {
+    "id": "idea-347",
+    "title": "Infrastructure Budget Forecaster",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Budget forecasting is financial planning for infrastructure. Internal spreadsheet work, not content."
+  },
+  {
+    "id": "idea-348",
+    "title": "Docker Registry Management Tool",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Registry management is container infrastructure housekeeping. Invisible, internal, zero content potential."
+  },
+  {
+    "id": "idea-349",
+    "title": "Automated Health Check Endpoint Generator",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Health check endpoints are monitoring infrastructure. They return JSON to load balancers, not to humans."
+  },
+  {
+    "id": "idea-350",
+    "title": "Infrastructure Change Request Template System",
+    "creative_score": 2,
+    "flavor_vote": "reject",
+    "argument": "Change request templates are ITIL process documents. The antithesis of engaging content."
+  },
+  {
+    "id": "idea-351",
+    "title": "GitHub Repository Activity Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Repo activity dashboards are visual and somewhat shareable. 'Here's my coding activity over the past year' is a mild content play."
+  },
+  {
+    "id": "idea-352",
+    "title": "Personal Finance Dashboard with Bank API",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Finance dashboards are a popular project type but the data is too personal to share. The build process could be a tutorial though."
+  },
+  {
+    "id": "idea-353",
+    "title": "Project Time Tracker with Automatic Categorization",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Time tracking insights like 'I spent 40% of my time on this project' are mildly interesting personal analytics content."
+  },
+  {
+    "id": "idea-354",
+    "title": "Notion Database Analytics Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Notion analytics could appeal to the productivity audience. But it's another dashboard that lives on your screen."
+  },
+  {
+    "id": "idea-355",
+    "title": "Job Market Salary Data Aggregator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Salary data is ALWAYS shareable. 'Here's what Support Engineers actually make in Michigan' gets clicks, saves, and shares. People are hungry for salary transparency content."
+  },
+  {
+    "id": "idea-356",
+    "title": "Discord Server Growth Analytics",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Growth analytics for the Discord server could generate insights to share. But the dashboard itself is internal."
+  },
+  {
+    "id": "idea-357",
+    "title": "Content ROI Calculator Dashboard",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "ROI on content creation is a question every creator asks. 'Is my Substack worth the time investment?' with real data is transparent creator content others want to see."
+  },
+  {
+    "id": "idea-358",
+    "title": "API Uptime and Latency Monitor Dashboard",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Uptime monitoring is infrastructure. The dashboard is internal ops tooling."
+  },
+  {
+    "id": "idea-359",
+    "title": "Automated Weekly Report from Multiple Data Sources",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Automated weekly reports are productivity content. The concept is interesting but the reports themselves are personal."
+  },
+  {
+    "id": "idea-360",
+    "title": "Tech Industry Job Posting Trend Analyzer",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Job market trends are highly shareable data content. 'Python is overtaking Go in job postings' or 'remote jobs are declining' gets massive engagement. Data journalism for devs."
+  },
+  {
+    "id": "idea-361",
+    "title": "Personal Productivity Metrics Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Productivity dashboards are a productivity content niche. Sharing your metrics is vulnerable and interesting, but it's a personal tool."
+  },
+  {
+    "id": "idea-362",
+    "title": "Substack Subscriber Cohort Analyzer",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Cohort analysis for Substack is meta-content about newsletter growth. Other newsletter writers want this data. 'What I learned from analyzing my subscriber cohorts' is premium creator content."
+  },
+  {
+    "id": "idea-363",
+    "title": "Cloud Cost Dashboard with Forecasting",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Cloud cost dashboards are internal financial tools. Important for ops budgets, not for content."
+  },
+  {
+    "id": "idea-364",
+    "title": "GitHub Contribution Streak Tracker",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Streak tracking is gamification that motivates and generates shareable milestones. '100-day commit streak!' is organic social media content."
+  },
+  {
+    "id": "idea-365",
+    "title": "Technical Skill Radar Chart Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Skill radar charts are BEAUTIFUL portfolio artifacts. Everyone wants to show off their skill distribution in a visually impressive way. Highly shareable on LinkedIn and GitHub profiles."
+  },
+  {
+    "id": "idea-366",
+    "title": "Competitor Product Feature Matrix Builder",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Feature matrices are useful research but the output is analysis, not content people share."
+  },
+  {
+    "id": "idea-367",
+    "title": "Email Newsletter Performance Tracker",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Newsletter performance data is interesting to other newsletter writers but the tracker is an internal tool."
+  },
+  {
+    "id": "idea-368",
+    "title": "Project Burndown Chart Generator",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Burndown charts are project management artifacts. Useful for tracking but not content people engage with."
+  },
+  {
+    "id": "idea-369",
+    "title": "Social Media Cross-Platform Analytics",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Cross-platform analytics reveal where your audience actually is. 'My LinkedIn posts outperform Twitter by 3x' is the kind of data insight creators share."
+  },
+  {
+    "id": "idea-370",
+    "title": "Database Query Performance Dashboard",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Query performance dashboards are DBA tools. Internal, invisible, and deeply technical."
+  },
+  {
+    "id": "idea-371",
+    "title": "OKR Progress Dashboard with Auto-Scoring",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "OKR dashboards are management tools. Personal OKR tracking is a mild productivity content angle."
+  },
+  {
+    "id": "idea-372",
+    "title": "Customer Support Metrics Dashboard",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Support metrics dashboards are internal tools. Good for portfolio but nobody's engaging with CSAT score charts."
+  },
+  {
+    "id": "idea-373",
+    "title": "Code Quality Metrics Over Time Tracker",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Code quality trends could make a blog post \u2014 'how our code quality improved over 6 months.' The trend data is mildly interesting."
+  },
+  {
+    "id": "idea-374",
+    "title": "Docker Container Resource Usage Dashboard",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Container resource monitoring is ops infrastructure. Internal dashboards that live on a monitoring screen."
+  },
+  {
+    "id": "idea-375",
+    "title": "Learning Progress Tracker Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Learning trackers are productivity content. 'Here's my learning progress this year' is a mild year-end reflection post."
+  },
+  {
+    "id": "idea-376",
+    "title": "Git Statistics Report Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Git statistics are interesting data \u2014 commit patterns, file hotspots, contributor stats. The visualizations are shareable in dev circles."
+  },
+  {
+    "id": "idea-377",
+    "title": "API Usage Analytics Dashboard",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "API usage analytics are internal operational data. Nobody outside the team cares about endpoint popularity metrics."
+  },
+  {
+    "id": "idea-378",
+    "title": "Habit Tracker with Data Visualization",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Habit tracking is a saturated app market but the correlation analysis between habits and outcomes is a genuinely interesting content angle."
+  },
+  {
+    "id": "idea-379",
+    "title": "Open Source Project Health Scorer",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Project health scores are useful and shareable. 'I scored the top 10 Python frameworks on project health' is a post that gets developer attention."
+  },
+  {
+    "id": "idea-380",
+    "title": "Twitch Stream Analytics Dashboard",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Stream analytics for drinkThatOJ inform content strategy. And sharing insights about streaming data is meta-content the Twitch creator community engages with."
+  },
+  {
+    "id": "idea-381",
+    "title": "Error Budget Tracker for SRE",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Error budget tracking is SRE operations. Internal reliability engineering that nobody outside the team sees."
+  },
+  {
+    "id": "idea-382",
+    "title": "Reading List Progress Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Reading trackers generate mild 'look what I read this year' content. The Notion integration makes it useful for the productivity audience."
+  },
+  {
+    "id": "idea-383",
+    "title": "Dependency Update Impact Dashboard",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Dependency update dashboards are internal dev tooling. Security advisory status is important but not content."
+  },
+  {
+    "id": "idea-384",
+    "title": "Meeting Time Waste Calculator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Everyone hates meetings. 'I calculated how much meetings cost my company' is the kind of inflammatory workplace content that gets massive engagement. The numbers are the hook."
+  },
+  {
+    "id": "idea-385",
+    "title": "CI/CD Pipeline Performance Dashboard",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "CI/CD performance is internal DevOps metrics. Pipeline execution times are not content anyone engages with."
+  },
+  {
+    "id": "idea-386",
+    "title": "Content Publication Calendar Heatmap",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "A GitHub-style heatmap of content publication is a visual consistency indicator. 'I published content 280 days this year' is a flex that other creators respect."
+  },
+  {
+    "id": "idea-387",
+    "title": "Customer Feedback Sentiment Dashboard",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Sentiment dashboards are internal customer success tools. The data is interesting but private."
+  },
+  {
+    "id": "idea-388",
+    "title": "Infrastructure Dependency Map",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Dependency maps are visual infrastructure documentation. They look good in presentations but they're internal."
+  },
+  {
+    "id": "idea-389",
+    "title": "SEO Performance Tracker",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "SEO tracking is strategy work. The insights could be content \u2014 'what keywords actually drive traffic to my blog' \u2014 but the tracker is a tool."
+  },
+  {
+    "id": "idea-390",
+    "title": "Podcast Analytics Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Podcast analytics are useful for strategy but the dashboard is a personal tool. Sharing download numbers requires enough scale to be impressive."
+  },
+  {
+    "id": "idea-391",
+    "title": "Revenue and Income Tracking Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Income transparency is trending creator content. 'My income report' posts get huge engagement. But you need income worth reporting first."
+  },
+  {
+    "id": "idea-392",
+    "title": "Website Performance Monitoring Dashboard",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Web performance monitoring is technical infrastructure. Core Web Vitals scores are not content people share."
+  },
+  {
+    "id": "idea-393",
+    "title": "Job Application Pipeline Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Job search tracking is practical career content. The pipeline visualization is a mild content angle for job seekers."
+  },
+  {
+    "id": "idea-394",
+    "title": "Community Health Metrics Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Community health metrics across platforms is interesting internal data. Sharing aggregated health scores is a mild content play."
+  },
+  {
+    "id": "idea-395",
+    "title": "A/B Test Results Analyzer",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "A/B testing is a well-understood concept. The tool is useful but it's statistical analysis software, not content."
+  },
+  {
+    "id": "idea-396",
+    "title": "Tech Stack Popularity Tracker",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Tech stack trends are highly shareable developer content. 'Svelte is growing faster than React in 2026' is the kind of data insight that gets retweeted and debated."
+  },
+  {
+    "id": "idea-397",
+    "title": "Sprint Velocity Tracker",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Sprint velocity is agile process metrics. Internal team data that nobody outside the team cares about."
+  },
+  {
+    "id": "idea-398",
+    "title": "Email Response Time Analyzer",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Response time analytics are mildly interesting productivity content. 'I respond to emails in an average of 4 hours' is a data point, not a story."
+  },
+  {
+    "id": "idea-399",
+    "title": "Network Latency World Map Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "World map visualizations are inherently cool and shareable. A latency heatmap across the globe is a visual that people screenshot."
+  },
+  {
+    "id": "idea-400",
+    "title": "Technical Debt Dashboard",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Technical debt is a topic developers care about but a dashboard tracking it is internal tooling."
+  },
+  {
+    "id": "idea-401",
+    "title": "AI Video Clip Selector for ClipForge",
+    "creative_score": 9,
+    "flavor_vote": "approve",
+    "argument": "This is ClipForge's killer feature. AI that automatically finds the best moments in a stream? That's a product differentiator AND a demo that sells itself. 'Watch AI find the highlights' is a compelling video."
+  },
+  {
+    "id": "idea-402",
+    "title": "Automated Podcast Intro/Outro Generator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Professional intros and outros elevate podcast production quality. The generated scripts with music cues make the brand sound polished."
+  },
+  {
+    "id": "idea-403",
+    "title": "FFmpeg Command Builder CLI",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "FFmpeg is notoriously difficult. 'Describe what you want in English, get the FFmpeg command' is a tool every content creator wants. The pain point is universal."
+  },
+  {
+    "id": "idea-404",
+    "title": "Twitch Clip to TikTok Pipeline",
+    "creative_score": 9,
+    "flavor_vote": "approve",
+    "argument": "This is the content distribution pipeline. Every Twitch clip automatically becomes a TikTok-ready vertical video with captions. That's how you grow from one platform to another. drinkThatOJ clips reaching TikTok audiences is growth on autopilot."
+  },
+  {
+    "id": "idea-405",
+    "title": "AI Thumbnail Generator for YouTube",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Thumbnails determine whether videos get clicked. AI-generated thumbnail concepts with click-optimized design principles help every video perform better. The before/after of thumbnails is visual content."
+  },
+  {
+    "id": "idea-406",
+    "title": "Audio Transcription and Cleanup Pipeline",
+    "creative_score": 6,
+    "flavor_vote": "neutral",
+    "argument": "Transcription cleanup is production infrastructure. Important for content quality but the pipeline itself is invisible. The clean transcript enables other content."
+  },
+  {
+    "id": "idea-407",
+    "title": "Video Chapter Marker Generator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Chapters improve viewer experience and SEO. Automatically generating them from transcripts saves time on every video. Good production tool with mild content angle."
+  },
+  {
+    "id": "idea-408",
+    "title": "Automated Code Walkthrough Video Script",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Code walkthrough videos are premium educational content. Automating the script generation means more videos, faster. And the walkthroughs themselves are the content that builds the technical education brand."
+  },
+  {
+    "id": "idea-409",
+    "title": "Podcast Episode Cross-Promotion Generator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Cross-promotion materials from episodes means every episode gets properly marketed across platforms. The audiogram specs and social posts extend each episode's reach."
+  },
+  {
+    "id": "idea-410",
+    "title": "Animated Code Demo Generator",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Animated code demos are the most impressive way to explain code. They're visually stunning, highly shareable, and position you as someone who goes the extra mile on educational content. The animations ARE the content."
+  },
+  {
+    "id": "idea-411",
+    "title": "AI Music Bed Selector for Videos",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Music selection is production work. Good music improves videos but the selector itself is invisible. The improved video is what matters."
+  },
+  {
+    "id": "idea-412",
+    "title": "Batch Image Resizer and Optimizer for Web",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Image optimization is build pipeline work. Nobody's sharing their image processing scripts."
+  },
+  {
+    "id": "idea-413",
+    "title": "Automated Subtitles and Captions Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Captions are accessibility AND reach. Captioned videos get more engagement, and professional-quality captions signal production value. This tool makes every video better."
+  },
+  {
+    "id": "idea-414",
+    "title": "Video B-Roll Suggestion Engine",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "B-roll suggestions improve video quality but it's a production assistant tool. The improved video is the content, not the suggestion engine."
+  },
+  {
+    "id": "idea-415",
+    "title": "OBS Scene Switcher Automation",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Automated scene switching makes streams look professional. Smooth transitions based on events create a polished streaming experience for drinkThatOJ viewers."
+  },
+  {
+    "id": "idea-416",
+    "title": "Audio Noise Reduction Pipeline",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Noise reduction is audio production infrastructure. Important for quality but invisible to the audience when done right."
+  },
+  {
+    "id": "idea-417",
+    "title": "Social Media Video Aspect Ratio Converter",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Aspect ratio conversion is production tooling. Necessary for multi-platform video distribution but not content itself."
+  },
+  {
+    "id": "idea-418",
+    "title": "Automated Timelapse Generator for Coding Sessions",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Coding timelapses are mesmerizing content. 'Watch me build an app in 60 seconds' is TikTok gold. The timelapse generates shareable content from every coding session automatically."
+  },
+  {
+    "id": "idea-419",
+    "title": "SVG Icon Generator from Descriptions",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Custom SVG icons are useful but the generation itself isn't content. The icons serve other projects."
+  },
+  {
+    "id": "idea-420",
+    "title": "Presentation Slide Design System",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Brand-consistent slides make every presentation look professional. A design system means every talk reinforces the drinkYourOJ visual identity."
+  },
+  {
+    "id": "idea-421",
+    "title": "Audio Podcast to Blog Post Converter",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Podcast-to-blog conversion is content multiplication. One recording becomes two formats, doubling the content surface area. The blog post reaches people who don't listen to podcasts."
+  },
+  {
+    "id": "idea-422",
+    "title": "Color Palette Generator from Screenshots",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Color palette extraction is a design tool. It's a utility with no narrative. The palettes themselves are mildly shareable."
+  },
+  {
+    "id": "idea-423",
+    "title": "Video Compilation Generator from Twitch Clips",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Highlight reels from Twitch clips are premium content. Automated compilation means weekly highlight videos without hours of editing. These drive YouTube discovery for drinkThatOJ."
+  },
+  {
+    "id": "idea-424",
+    "title": "Branded Social Media Template Pack",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Brand-consistent social media templates are visual identity infrastructure. Every post looks like it belongs to drinkYourOJ. And the templates themselves can be shared with other creators."
+  },
+  {
+    "id": "idea-425",
+    "title": "Interactive Code Playground Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Interactive playgrounds transform static blog posts into hands-on learning experiences. Readers can experiment with the code right in the post. That's the kind of content that gets bookmarked and shared."
+  },
+  {
+    "id": "idea-426",
+    "title": "Mermaid Diagram Generator from Descriptions",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Mermaid diagrams from descriptions is useful for documentation. The diagrams are visual but the generator is a utility tool."
+  },
+  {
+    "id": "idea-427",
+    "title": "Automated GIF Creator from Screen Recordings",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "GIFs are the universal medium for showing software in action. Automated GIF creation means every README, every tweet, every blog post can have a visual demo."
+  },
+  {
+    "id": "idea-428",
+    "title": "Generative Art with Code Project",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Generative art is inherently visual and shareable. 'I coded this art' posts get massive engagement. It's the intersection of technical skill and creative expression that drinkYourOJ represents."
+  },
+  {
+    "id": "idea-429",
+    "title": "Voice-Over Script Formatter",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Script formatting is production prep work. It improves recording sessions but the formatter itself isn't content."
+  },
+  {
+    "id": "idea-430",
+    "title": "CSS Animation Library Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "CSS animations are visual and demo-able. A library of custom animations could be an open source project with some visibility."
+  },
+  {
+    "id": "idea-431",
+    "title": "Terminal Recording and Playback Tool",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Terminal recordings are the best way to demonstrate CLI tools. Embeddable animations in blog posts and READMEs make tutorials interactive and engaging."
+  },
+  {
+    "id": "idea-432",
+    "title": "Photo Gallery Static Site Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Photo galleries are visual but generic. Every static site generator has a gallery template. Not enough differentiation."
+  },
+  {
+    "id": "idea-433",
+    "title": "Whiteboard to Structured Diagram Converter",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "The before/after of a messy whiteboard becoming a clean digital diagram is satisfying visual content. 'AI cleaned up my whiteboard sketch' is a hook."
+  },
+  {
+    "id": "idea-434",
+    "title": "Video Intro Template Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Video intros are important for branding but the template generator is production tooling. The intro itself is what matters."
+  },
+  {
+    "id": "idea-435",
+    "title": "ASCII Art Generator for Terminal UIs",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "ASCII art has a nostalgic charm. It's a fun creative coding exercise but not a brand-building project."
+  },
+  {
+    "id": "idea-436",
+    "title": "Interactive Tutorial Builder",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Interactive tutorials are the gold standard of educational content. Code sandboxes, quizzes, and progress tracking create learning experiences people pay for. This is the content product that could monetize."
+  },
+  {
+    "id": "idea-437",
+    "title": "Dataviz Component Library",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "A beautiful data visualization library is a showcase piece. Open source component libraries get GitHub stars and establish you as someone who cares about visual communication."
+  },
+  {
+    "id": "idea-438",
+    "title": "Audio Waveform Visualization Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Audio waveforms are visual elements for blog posts and social media. They look cool but the generator is a utility."
+  },
+  {
+    "id": "idea-439",
+    "title": "Responsive Email Template Builder",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Email templates are production infrastructure. Every newsletter needs them but they're not content."
+  },
+  {
+    "id": "idea-440",
+    "title": "Code Screenshot Beautifier",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Beautiful code screenshots are social media currency. Every code tweet, every blog post hero image benefits from polished code visuals. And a brand-consistent code screenshot style is visual identity."
+  },
+  {
+    "id": "idea-441",
+    "title": "Automated Demo Video Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Product demo videos are the highest-converting content for projects. Automating them means every feature gets a visual demo. The demos market the products."
+  },
+  {
+    "id": "idea-442",
+    "title": "Font Pairing Recommendation Tool",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Font pairing is a micro-decision in web design. Useful utility but too narrow for meaningful content."
+  },
+  {
+    "id": "idea-443",
+    "title": "Slide Deck from Blog Post Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Blog-to-slides is content multiplication for conference talks. Every popular post becomes a potential talk. That's how you get from writing to speaking."
+  },
+  {
+    "id": "idea-444",
+    "title": "Creative Coding Daily Challenge Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Daily challenges are community engagement engines. Members share their solutions, learn from each other, and the challenge generates daily content. It's a content production machine."
+  },
+  {
+    "id": "idea-445",
+    "title": "3D Model Viewer for Documentation",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "3D architecture visualizations are impressive but niche. Most documentation doesn't need 3D. The wow factor is high but the utility is limited."
+  },
+  {
+    "id": "idea-446",
+    "title": "Newsletter Design Template System",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Newsletter design is production infrastructure. Good design improves every issue but the template system is invisible."
+  },
+  {
+    "id": "idea-447",
+    "title": "Video Transcript to Animated Infographic",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Animated infographics from video content are highly shareable on social media. They're visually impressive and convey information quickly. Perfect for repurposing video content."
+  },
+  {
+    "id": "idea-448",
+    "title": "Custom Emoji Pack Generator for Discord",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Custom emojis are community culture. A branded emoji pack gives the drinkYourOJ Discord its own visual language. Members use them everywhere."
+  },
+  {
+    "id": "idea-449",
+    "title": "Interactive Architecture Decision Explorer",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Interactive decision explorers are impressive portfolio pieces. Navigating architecture decisions with expandable nodes and trade-offs shows deep thinking about technical choices."
+  },
+  {
+    "id": "idea-450",
+    "title": "Synthwave-Themed Terminal Dashboard",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "Synthwave aesthetic terminal dashboards are screenshot BAIT. Developers lose their minds over beautiful terminal UIs. This is the kind of thing that gets posted to r/unixporn and goes viral. Pure visual content."
+  },
+  {
+    "id": "idea-451",
+    "title": "AI-Powered Rubber Duck Debugger",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Rubber duck debugging is a beloved developer concept. An AI rubber duck that asks Socratic questions is funny, useful, and demonstrable. 'I explained my bug to an AI duck' is a tweet that writes itself."
+  },
+  {
+    "id": "idea-452",
+    "title": "Home Lab Inventory and Documentation System",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Home lab content is a niche with passionate followers. The setup documentation could be a blog series, but the inventory system itself is personal tooling."
+  },
+  {
+    "id": "idea-453",
+    "title": "Personal API for Life Metrics",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "A personal API aggregating life metrics is quirky enough to be interesting content. 'I built an API for my entire life' is a hook that gets clicks from curious developers."
+  },
+  {
+    "id": "idea-454",
+    "title": "Startup Name Generator and Domain Checker",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Everyone starting a project needs a name. This is a broadly useful tool with a fun, interactive interface that people would share with friends starting businesses."
+  },
+  {
+    "id": "idea-455",
+    "title": "Recipe Scaling and Meal Planning App",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Meal planning apps are a saturated market. Not aligned with the drinkYourOJ brand or technical content angle."
+  },
+  {
+    "id": "idea-456",
+    "title": "Local Event Finder for SE Michigan Tech Scene",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "A local tech event aggregator establishes Justin as a connector in the SE Michigan tech scene. Local community building is real brand building."
+  },
+  {
+    "id": "idea-457",
+    "title": "AI Dungeon Master for Discord",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "An AI dungeon master is FUN and demonstrable. Community members play D&D with AI, generating stories and moments that get shared. It's engagement, entertainment, and a technical showcase all in one."
+  },
+  {
+    "id": "idea-458",
+    "title": "Daily Standup Bot for Solo Developers",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Solo developer standups are accountability content. The weekly summaries from the bot become build-in-public updates automatically."
+  },
+  {
+    "id": "idea-459",
+    "title": "Personal Weather Dashboard with Activity Suggestions",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Weather apps are everywhere. This adds nothing to the drinkYourOJ brand and doesn't serve the tech audience."
+  },
+  {
+    "id": "idea-460",
+    "title": "AI Pair Programming Session Recorder",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Documenting AI pair programming sessions is meta-content about the AI development workflow. 'What AI actually does during a coding session' is fascinating content for developers curious about AI tools."
+  },
+  {
+    "id": "idea-461",
+    "title": "Keyboard Shortcut Trainer App",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Keyboard shortcuts are useful to learn but the app is a tutorial tool, not a content generator. Mildly shareable."
+  },
+  {
+    "id": "idea-462",
+    "title": "Coffee Shop Work Spot Finder",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Coffee shop directories are hyperlocal content. Fun project, limited audience beyond SE Michigan."
+  },
+  {
+    "id": "idea-463",
+    "title": "Parking Lot Ideas Vault",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "An ideas vault is personal productivity tooling. The capture system is useful but it's invisible infrastructure for creativity."
+  },
+  {
+    "id": "idea-464",
+    "title": "Tech Salary Negotiation Prep Tool",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Salary negotiation is high-stakes content that everyone googles before a job offer. 'AI helped me negotiate a 15% higher offer' is the testimonial format that goes viral in career communities."
+  },
+  {
+    "id": "idea-465",
+    "title": "Dream Home Lab Configurator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Home lab enthusiasts are a passionate niche. A configurator that plans and prices setups generates dreams and wishlists that people share."
+  },
+  {
+    "id": "idea-466",
+    "title": "AI-Powered Typo and Grammar Fix Git Hook",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "A typo-catching git hook is invisible quality work. It works best when nobody notices it running."
+  },
+  {
+    "id": "idea-467",
+    "title": "Personal Carbon Footprint Calculator for Tech Workers",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Carbon footprint calculators tap into climate awareness but tech worker specific is a narrow angle. Mildly shareable."
+  },
+  {
+    "id": "idea-468",
+    "title": "Michigan Tech Meetup Organizer Toolkit",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Meetup organizer toolkits serve community builders. Useful for the local scene but limited content reach."
+  },
+  {
+    "id": "idea-469",
+    "title": "Developer Burnout Detection Journal",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Burnout is the topic nobody talks about enough. A journal that detects burnout patterns resonates deeply with developers. 'AI predicted my burnout before I noticed' is vulnerable, shareable content."
+  },
+  {
+    "id": "idea-470",
+    "title": "AI Writing Partner for Fiction",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "AI fiction writing is a fascinating creative exploration. The process of collaborating with AI on stories is content \u2014 the partnership, the surprises, the limitations."
+  },
+  {
+    "id": "idea-471",
+    "title": "Tech Stack Decision Matrix Tool",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Decision matrices are practical tools. 'How to choose your tech stack' is evergreen content but the tool is a spreadsheet replacement."
+  },
+  {
+    "id": "idea-472",
+    "title": "Automated Birthday and Anniversary Reminder Bot",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Birthday bots are nice community touches but they're simple enough that everyone has one. Not differentiated content."
+  },
+  {
+    "id": "idea-473",
+    "title": "Developer Excuse Generator (Humorous)",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Humor content is viral content. A developer excuse generator that draws from real sysadmin war stories is funny, shareable, and showcases Justin's ops experience. The tweets write themselves."
+  },
+  {
+    "id": "idea-474",
+    "title": "Personal DNS Sinkhole with Analytics",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "DNS sinkholes are home lab content. The analytics dashboard could be interesting to show but it's personal infrastructure."
+  },
+  {
+    "id": "idea-475",
+    "title": "Claude Code Project Template Library",
+    "creative_score": 8,
+    "flavor_vote": "approve",
+    "argument": "CLAUDE.md templates are content for the emerging Claude Code community. Being the go-to source for project templates establishes authority in this new ecosystem. It's content AND tooling AND brand positioning."
+  },
+  {
+    "id": "idea-476",
+    "title": "Remote Work Ergonomics Advisor",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Ergonomics advice is useful but generic. Not aligned with the technical brand."
+  },
+  {
+    "id": "idea-477",
+    "title": "Tech Podcast Recommendation Engine",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Podcast recommendations are mildly shareable. 'AI found me the perfect tech podcasts' is a light hook."
+  },
+  {
+    "id": "idea-478",
+    "title": "GitHub Stars Portfolio Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Organized starred repos is a personal utility. The organized portfolio is mildly shareable as a resource list."
+  },
+  {
+    "id": "idea-479",
+    "title": "AI-Powered Plant Care Reminder",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Plant care apps are completely off-brand for drinkYourOJ. No technical content alignment, no audience overlap."
+  },
+  {
+    "id": "idea-480",
+    "title": "Retro Computing Emulator Dashboard",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Retro computing has a nostalgic audience. The dashboard could be fun content but it's niche entertainment, not brand building."
+  },
+  {
+    "id": "idea-481",
+    "title": "Developer Quotes API",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "A quotes API is a fun micro-project. The quotes themselves are shareable but the API is a commodity."
+  },
+  {
+    "id": "idea-482",
+    "title": "AI Commit Streak Motivator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Streak motivation is gamification. The celebration messages could generate social posts but it's a lightweight tool."
+  },
+  {
+    "id": "idea-483",
+    "title": "Tech Debt Poker Planning Tool",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Planning poker for tech debt is a team process tool. Internal use, limited content potential."
+  },
+  {
+    "id": "idea-484",
+    "title": "Dad Joke API with Tech Flavor",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Tech dad jokes are evergreen humor content. Slack and Discord bots powered by the API spread organically. Humor is the most shareable content format."
+  },
+  {
+    "id": "idea-485",
+    "title": "Local First Bookmarks Manager",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Privacy-focused bookmarks is a values-aligned project but it's a personal utility with limited content appeal."
+  },
+  {
+    "id": "idea-486",
+    "title": "Weekend Project Idea Generator",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Weekend project ideas are content that developers actively search for. An interactive generator that matches skill level and time is a tool people bookmark and share."
+  },
+  {
+    "id": "idea-487",
+    "title": "Michigan Tech Job Board Aggregator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "A local job board serves the Michigan tech community. Good for local presence but limited content reach beyond the region."
+  },
+  {
+    "id": "idea-488",
+    "title": "Developer Workspace Photo Gallery",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Workspace photos are consistently popular content on Reddit and Twitter. A gallery with gear lists and setup details is a community-driven content engine."
+  },
+  {
+    "id": "idea-489",
+    "title": "AI-Powered Typing Speed Trainer for Developers",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Typing trainers are educational tools. Code-specific typing practice is a niche but the gamification element is mildly shareable."
+  },
+  {
+    "id": "idea-490",
+    "title": "Personal Server Status Page",
+    "creative_score": 4,
+    "flavor_vote": "neutral",
+    "argument": "Status pages are infrastructure. Self-hosted status pages are home lab content but the page itself is boring when everything is green."
+  },
+  {
+    "id": "idea-491",
+    "title": "Developer Fortune Cookie CLI",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Fortune cookies in the terminal are charming but tiny. A fun detail, not a content strategy."
+  },
+  {
+    "id": "idea-492",
+    "title": "AI Study Group Facilitator Bot",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Study groups in Discord are community engagement. An AI facilitator that generates quizzes and tracks progress makes learning social. Members share their progress and achievements."
+  },
+  {
+    "id": "idea-493",
+    "title": "Personal Data Export and Backup Orchestrator",
+    "creative_score": 3,
+    "flavor_vote": "reject",
+    "argument": "Data backup automation is invisible infrastructure. Important for peace of mind, zero content potential."
+  },
+  {
+    "id": "idea-494",
+    "title": "Developer Advent Calendar Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Advent calendars are annual content events that build anticipation. 25 days of developer challenges generates daily engagement, social sharing, and community participation. Seasonal content gold."
+  },
+  {
+    "id": "idea-495",
+    "title": "AI Conference Networking Prep Tool",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Conference prep with personalized talking points makes networking less terrifying. 'AI researched every speaker so I didn't have to' is relatable content for conference-goers."
+  },
+  {
+    "id": "idea-496",
+    "title": "Tech Community Discord Server Directory",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "A Discord server directory serves the community and positions drinkYourOJ as a community hub. People share directory listings, driving traffic back to the brand."
+  },
+  {
+    "id": "idea-497",
+    "title": "Automated Thank You Note Generator",
+    "creative_score": 5,
+    "flavor_vote": "neutral",
+    "argument": "Thank you notes are private professional communication. The automation helps but it's invisible etiquette work."
+  },
+  {
+    "id": "idea-498",
+    "title": "Developer Bingo Card Generator",
+    "creative_score": 7,
+    "flavor_vote": "approve",
+    "argument": "Bingo cards are viral meeting entertainment. 'Meeting bingo' and 'conference talk bingo' get screenshotted and shared everywhere. Humor content with built-in shareability."
+  },
+  {
+    "id": "idea-499",
+    "title": "AI-Powered Decision Journal",
+    "creative_score": 6,
+    "flavor_vote": "approve",
+    "argument": "Decision journals are thoughtful productivity content. 'How I use AI to review my decisions' is a personal development angle with a technical twist."
+  },
+  {
+    "id": "idea-500",
+    "title": "The Meta Project: Claude Code Building Claude Code Projects",
+    "creative_score": 10,
+    "flavor_vote": "approve",
+    "argument": "This is peak meta-content. Claude Code agents debating and building projects from their own list, live-streamed on Twitch, documented on Substack? The recursion is the hook. The process IS the content. This is the drinkYourOJ signature project."
+  }
+]
