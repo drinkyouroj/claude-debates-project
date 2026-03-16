@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "idea-001",
+    "title": "Claude Code Git Hook Generator",
+    "category": "Developer tooling & automation",
+    "description": "CLI tool that generates custom pre-commit, pre-push, and commit-msg hooks based on project conventions described in natural language.",
+    "claude_code_angle": "Claude Code analyzes repo structure and generates context-aware hook scripts, testing them in-place."
+  },
+  {
+    "id": "idea-002",
+    "title": "Dockerfile Optimizer Agent",
+    "category": "Developer tooling & automation",
+    "description": "Takes an existing Dockerfile and rewrites it for smaller image size, fewer layers, and better caching.",
+    "claude_code_angle": "Claude Code reads the Dockerfile, understands the app context from surrounding files, and rewrites with explanations."
+  },
+  {
+    "id": "idea-003",
+    "title": "FastAPI Boilerplate Scaffold CLI",
+    "category": "Developer tooling & automation",
+    "description": "Interactive CLI that generates a production-ready FastAPI project with auth, CORS, DB migrations, and Docker Compose.",
+    "claude_code_angle": "Claude Code generates the entire scaffold including tests, adapting to user-specified database and auth choices."
+  },
+  {
+    "id": "idea-004",
+    "title": "PR Description Auto-Writer",
+    "category": "Developer tooling & automation",
+    "description": "GitHub Action that reads the diff of a pull request and writes a structured PR description with summary, risk assessment, and test plan.",
+    "claude_code_angle": "Claude Code drafts the PR body by analyzing the full diff context, linking to related issues automatically."
+  },
+  {
+    "id": "idea-005",
+    "title": "Dependency Upgrade Planner",
+    "category": "Developer tooling & automation",
+    "description": "Scans package.json or requirements.txt, identifies outdated deps, and creates a prioritized upgrade plan with breaking-change warnings.",
+    "claude_code_angle": "Claude Code reads changelogs and migration guides to produce actionable upgrade steps per dependency."
+  },
+  {
+    "id": "idea-006",
+    "title": "Environment Variable Auditor",
+    "category": "Developer tooling & automation",
+    "description": "CLI that scans a codebase for all referenced env vars, compares against .env files, and reports missing or unused variables.",
+    "claude_code_angle": "Claude Code traces env var usage across Python, JS, Docker, and shell files to produce a unified audit report."
+  },
+  {
+    "id": "idea-007",
+    "title": "Test Coverage Gap Finder",
+    "category": "Developer tooling & automation",
+    "description": "Analyzes source code and existing tests to identify untested functions, edge cases, and critical paths missing coverage.",
+    "claude_code_angle": "Claude Code reads both source and test files to recommend specific test cases with generated starter code."
+  },
+  {
+    "id": "idea-008",
+    "title": "Regex Explainer and Builder CLI",
+    "category": "Developer tooling & automation",
+    "description": "Command-line tool where you describe a pattern in English and get a tested regex with explanation and edge-case samples.",
+    "claude_code_angle": "Claude Code generates regex, writes test assertions, and validates against user-provided sample strings."
+  },
+  {
+    "id": "idea-009",
+    "title": "API Rate Limiter Config Generator",
+    "category": "Developer tooling & automation",
+    "description": "Generates rate limiting middleware configs for FastAPI or Express based on described traffic patterns and business rules.",
+    "claude_code_angle": "Claude Code produces middleware code, Redis config, and load test scripts tailored to the app's endpoints."
+  },
+  {
+    "id": "idea-010",
+    "title": "Codebase Onboarding Doc Generator",
+    "category": "Developer tooling & automation",
+    "description": "Reads an entire repo and produces a developer onboarding guide covering architecture, key files, setup steps, and conventions.",
+    "claude_code_angle": "Claude Code's large context window lets it ingest the full repo and produce a coherent walkthrough document."
+  },
+  {
+    "id": "idea-011",
+    "title": "SQL Migration Reviewer",
+    "category": "Developer tooling & automation",
+    "description": "Reviews Alembic or raw SQL migration files for safety issues like missing indexes, destructive operations, or locking risks.",
+    "claude_code_angle": "Claude Code understands the schema context and flags migrations that could cause downtime in production."
+  },
+  {
+    "id": "idea-012",
+    "title": "GitHub Actions Workflow Debugger",
+    "category": "Developer tooling & automation",
+    "description": "Paste a failing GitHub Actions log and get a root-cause analysis with a suggested fix for the workflow YAML.",
+    "claude_code_angle": "Claude Code parses CI logs, cross-references with the workflow file, and patches the YAML directly."
+  },
+  {
+    "id": "idea-013",
+    "title": "Config File Translator",
+    "category": "Developer tooling & automation",
+    "description": "Converts config between formats — YAML to TOML, JSON to env, docker-compose to Kubernetes manifests — preserving semantics.",
+    "claude_code_angle": "Claude Code understands the semantic meaning of each config key and maps it correctly to the target format."
+  },
+  {
+    "id": "idea-014",
+    "title": "Dead Code Eliminator",
+    "category": "Developer tooling & automation",
+    "description": "Scans a Python or JS codebase and identifies functions, imports, and variables that are never referenced.",
+    "claude_code_angle": "Claude Code traces call graphs across files and confidently identifies safe-to-remove code with explanations."
+  },
+  {
+    "id": "idea-015",
+    "title": "Error Message Style Guide Enforcer",
+    "category": "Developer tooling & automation",
+    "description": "Linter that checks user-facing error messages against a style guide for tone, clarity, and actionability.",
+    "claude_code_angle": "Claude Code evaluates natural language quality of error strings and rewrites them to match the guide."
+  },
+  {
+    "id": "idea-016",
+    "title": "Changelog Generator from Git History",
+    "category": "Developer tooling & automation",
+    "description": "Reads conventional commits since last tag and produces a grouped, human-readable changelog in Markdown.",
+    "claude_code_angle": "Claude Code interprets commit messages, groups by type, and writes release notes with context beyond the diff."
+  },
+  {
+    "id": "idea-017",
+    "title": "Mock Data Factory CLI",
+    "category": "Developer tooling & automation",
+    "description": "Generates realistic mock data (JSON, CSV, SQL inserts) from a schema definition or database model file.",
+    "claude_code_angle": "Claude Code reads model definitions and generates contextually appropriate fake data, not just random strings."
+  },
+  {
+    "id": "idea-018",
+    "title": "README Template Engine",
+    "category": "Developer tooling & automation",
+    "description": "Scans a project and auto-generates a README with badges, install instructions, usage examples, and API docs.",
+    "claude_code_angle": "Claude Code reads package files, entry points, and docstrings to produce an accurate, non-generic README."
+  },
+  {
+    "id": "idea-019",
+    "title": "Makefile Generator for Python Projects",
+    "category": "Developer tooling & automation",
+    "description": "Creates a Makefile with targets for lint, test, build, deploy, and clean based on the project's actual toolchain.",
+    "claude_code_angle": "Claude Code detects the tools in use (pytest, ruff, docker) and generates correct make targets with help text."
+  },
+  {
+    "id": "idea-020",
+    "title": "API Client SDK Generator",
+    "category": "Developer tooling & automation",
+    "description": "Takes an OpenAPI spec and generates a typed Python or TypeScript SDK with error handling and retry logic.",
+    "claude_code_angle": "Claude Code produces idiomatic client code with docstrings, not just mechanical code-gen from the spec."
+  },
+  {
+    "id": "idea-021",
+    "title": "Git Bisect Automation Helper",
+    "category": "Developer tooling & automation",
+    "description": "Wraps git bisect with an AI layer that suggests which commit likely introduced the bug based on diff analysis.",
+    "claude_code_angle": "Claude Code reads diffs at each bisect step and narrows the search by understanding code semantics."
+  },
+  {
+    "id": "idea-022",
+    "title": "Monorepo Dependency Graph Visualizer",
+    "category": "Developer tooling & automation",
+    "description": "Scans a monorepo and generates a visual dependency graph showing which packages depend on which.",
+    "claude_code_angle": "Claude Code parses import statements and package configs to build the graph data, outputting Mermaid or DOT format."
+  },
+  {
+    "id": "idea-023",
+    "title": "CLI Argument Parser Generator",
+    "category": "Developer tooling & automation",
+    "description": "Describe your CLI's commands in English and get a fully wired argparse or click implementation with help text.",
+    "claude_code_angle": "Claude Code generates the parser, subcommands, validators, and shell completion scripts from a plain description."
+  },
+  {
+    "id": "idea-024",
+    "title": "Code Review Checklist Generator",
+    "category": "Developer tooling & automation",
+    "description": "Generates a PR review checklist customized to the type of change (API, UI, migration, infra) detected in the diff.",
+    "claude_code_angle": "Claude Code classifies the change type and produces relevant review items, not a generic checklist."
+  },
+  {
+    "id": "idea-025",
+    "title": "Python Type Annotation Backfiller",
+    "category": "Developer tooling & automation",
+    "description": "Adds type hints to untyped Python functions by inferring types from usage, tests, and docstrings.",
+    "claude_code_angle": "Claude Code reads calling code and test assertions to infer accurate types, then edits files in-place."
+  },
+  {
+    "id": "idea-026",
+    "title": "Docker Compose Service Diagram Generator",
+    "category": "Developer tooling & automation",
+    "description": "Reads a docker-compose.yml and generates an architecture diagram showing services, networks, volumes, and ports.",
+    "claude_code_angle": "Claude Code parses the compose file and generates Mermaid or SVG diagrams with labeled connections."
+  },
+  {
+    "id": "idea-027",
+    "title": "Commit Message Linter and Rewriter",
+    "category": "Developer tooling & automation",
+    "description": "Git hook that checks commit messages against conventional commits spec and suggests rewrites for non-conforming ones.",
+    "claude_code_angle": "Claude Code understands the diff context to suggest a semantically accurate conventional commit message."
+  },
+  {
+    "id": "idea-028",
+    "title": "Shell Script to Python Converter",
+    "category": "Developer tooling & automation",
+    "description": "Takes brittle bash scripts and rewrites them as maintainable Python with proper error handling and logging.",
+    "claude_code_angle": "Claude Code understands shell idioms and translates them to Pythonic equivalents with subprocess and pathlib."
+  },
+  {
+    "id": "idea-029",
+    "title": "Postman Collection to pytest Converter",
+    "category": "Developer tooling & automation",
+    "description": "Imports a Postman collection JSON and generates pytest test functions with assertions for each endpoint.",
+    "claude_code_angle": "Claude Code reads the collection, understands the request/response patterns, and writes idiomatic pytest code."
+  },
+  {
+    "id": "idea-030",
+    "title": "Cron Expression Builder and Explainer",
+    "category": "Developer tooling & automation",
+    "description": "CLI where you describe a schedule in English and get the cron expression, plus a human-readable explanation of any cron expression.",
+    "claude_code_angle": "Claude Code handles complex scheduling logic and generates both the expression and next-N-runs preview."
+  },
+  {
+    "id": "idea-031",
+    "title": "SQLAlchemy Model Generator from Existing DB",
+    "category": "Developer tooling & automation",
+    "description": "Connects to a PostgreSQL database and generates SQLAlchemy ORM models with relationships and type annotations.",
+    "claude_code_angle": "Claude Code introspects the schema and produces clean, well-documented model classes with proper relationship mapping."
+  },
+  {
+    "id": "idea-032",
+    "title": "Pydantic Model Generator from JSON Samples",
+    "category": "Developer tooling & automation",
+    "description": "Feed it example JSON payloads and get Pydantic v2 models with validators, optional fields, and docstrings.",
+    "claude_code_angle": "Claude Code infers field types, optionality, and constraints from multiple JSON samples to produce robust models."
+  },
+  {
+    "id": "idea-033",
+    "title": "Local Dev SSL Certificate Manager",
+    "category": "Developer tooling & automation",
+    "description": "CLI that generates and manages mkcert-based local SSL certs for development domains with auto-renewal.",
+    "claude_code_angle": "Claude Code generates the setup scripts, Nginx/Caddy configs, and trust store commands for the user's OS."
+  },
+  {
+    "id": "idea-034",
+    "title": "React Component Prop Documenter",
+    "category": "Developer tooling & automation",
+    "description": "Scans React components and generates prop documentation tables with types, defaults, and usage examples.",
+    "claude_code_angle": "Claude Code reads component source and usage sites to produce accurate, example-rich documentation."
+  },
+  {
+    "id": "idea-035",
+    "title": "FastAPI to OpenAPI Spec Enhancer",
+    "category": "Developer tooling & automation",
+    "description": "Takes a FastAPI app's auto-generated OpenAPI spec and enriches it with better descriptions, examples, and error schemas.",
+    "claude_code_angle": "Claude Code reads the route handlers and adds meaningful descriptions and realistic examples to the spec."
+  },
+  {
+    "id": "idea-036",
+    "title": "VS Code Extension Settings Sync Tool",
+    "category": "Developer tooling & automation",
+    "description": "CLI that exports, versions, and restores VS Code settings and extensions as a reproducible dotfile config.",
+    "claude_code_angle": "Claude Code generates the export/import scripts and documents what each setting does in a settings manifest."
+  },
+  {
+    "id": "idea-037",
+    "title": "Feature Flag Configuration Generator",
+    "category": "Developer tooling & automation",
+    "description": "Generates feature flag boilerplate (LaunchDarkly, Unleash, or homegrown) with rollout strategies and fallback defaults.",
+    "claude_code_angle": "Claude Code wires the flag checks into existing code paths and generates the configuration with gradual rollout plans."
+  },
+  {
+    "id": "idea-038",
+    "title": "HTTP Request Replay Tool",
+    "category": "Developer tooling & automation",
+    "description": "Captures HTTP requests from logs and replays them against a staging environment with diff comparison of responses.",
+    "claude_code_angle": "Claude Code parses various log formats and generates the replay scripts with configurable headers and auth."
+  },
+  {
+    "id": "idea-039",
+    "title": "Multi-Repo Changelog Aggregator",
+    "category": "Developer tooling & automation",
+    "description": "Pulls changelogs from multiple repos and merges them into a single release summary for a product team.",
+    "claude_code_angle": "Claude Code reads and summarizes changelogs across repos, deduplicating and grouping by feature area."
+  },
+  {
+    "id": "idea-040",
+    "title": "Python Poetry to UV Migration Script",
+    "category": "Developer tooling & automation",
+    "description": "Converts a Poetry-based Python project to use UV package manager, migrating pyproject.toml and lock files.",
+    "claude_code_angle": "Claude Code understands both tool configurations and performs a semantically correct migration with testing."
+  },
+  {
+    "id": "idea-041",
+    "title": "JWT Debugger and Generator CLI",
+    "category": "Developer tooling & automation",
+    "description": "CLI tool that decodes, validates, and generates JWTs with customizable claims, supporting RS256 and HS256.",
+    "claude_code_angle": "Claude Code generates the token handling code with proper key management and expiration logic."
+  },
+  {
+    "id": "idea-042",
+    "title": "Database Seed File Generator",
+    "category": "Developer tooling & automation",
+    "description": "Reads SQLAlchemy models and generates realistic seed data scripts for local development with proper FK relationships.",
+    "claude_code_angle": "Claude Code understands model relationships and generates insertion-ordered seed data that satisfies all constraints."
+  },
+  {
+    "id": "idea-043",
+    "title": "API Endpoint Security Scanner",
+    "category": "Developer tooling & automation",
+    "description": "Analyzes FastAPI routes for common security issues: missing auth, SQL injection risks, CORS misconfig, and SSRF.",
+    "claude_code_angle": "Claude Code reads the route code and middleware to identify specific vulnerabilities with remediation steps."
+  },
+  {
+    "id": "idea-044",
+    "title": "WebSocket Testing Harness Generator",
+    "category": "Developer tooling & automation",
+    "description": "Generates a test client and assertion framework for WebSocket-based APIs with connection lifecycle testing.",
+    "claude_code_angle": "Claude Code reads the WebSocket handler code and generates test scenarios covering connect, message, and disconnect."
+  },
+  {
+    "id": "idea-045",
+    "title": "Nginx Config Generator for FastAPI",
+    "category": "Developer tooling & automation",
+    "description": "Generates production Nginx reverse proxy configs for FastAPI apps with SSL, rate limiting, and caching rules.",
+    "claude_code_angle": "Claude Code reads the FastAPI routes to generate location blocks with appropriate proxy settings per endpoint."
+  },
+  {
+    "id": "idea-046",
+    "title": "Python Async Refactor Assistant",
+    "category": "Developer tooling & automation",
+    "description": "Converts synchronous Python code to async/await patterns, updating function signatures and callers throughout the codebase.",
+    "claude_code_angle": "Claude Code traces the call chain and converts all affected functions, updating imports and test mocks."
+  },
+  {
+    "id": "idea-047",
+    "title": "GitHub Issue Template Generator",
+    "category": "Developer tooling & automation",
+    "description": "Reads a repo's codebase and generates contextual issue templates for bugs, features, and support requests.",
+    "claude_code_angle": "Claude Code tailors template fields to the actual project stack, including version dropdowns and repro steps."
+  },
+  {
+    "id": "idea-048",
+    "title": "Log Format Standardizer",
+    "category": "Developer tooling & automation",
+    "description": "Scans a codebase for inconsistent logging calls and rewrites them to a structured JSON logging format.",
+    "claude_code_angle": "Claude Code finds all log statements, normalizes format strings, and adds structured context fields."
+  },
+  {
+    "id": "idea-049",
+    "title": "CORS Policy Generator and Tester",
+    "category": "Developer tooling & automation",
+    "description": "CLI that generates CORS middleware config from a list of allowed origins and tests it with simulated cross-origin requests.",
+    "claude_code_angle": "Claude Code generates the middleware code and a test suite that verifies preflight and actual request handling."
+  },
+  {
+    "id": "idea-050",
+    "title": "Multi-Stage Docker Build Optimizer",
+    "category": "Developer tooling & automation",
+    "description": "Refactors single-stage Dockerfiles into multi-stage builds with separate builder and runtime stages for minimal images.",
+    "claude_code_angle": "Claude Code understands which dependencies are build-time vs runtime and restructures the Dockerfile accordingly."
+  },
+  {
+    "id": "idea-051",
+    "title": "Substack Post Scheduler Pipeline",
+    "category": "Content creation & publishing pipelines",
+    "description": "Automated pipeline that drafts, edits, and schedules Substack posts from an ideas backlog in Notion.",
+    "claude_code_angle": "Claude Code generates draft content from Notion entries, applies the drinkYourOJ voice, and formats for Substack."
+  },
+  {
+    "id": "idea-052",
+    "title": "Blog Post to Twitter Thread Converter",
+    "category": "Content creation & publishing pipelines",
+    "description": "Takes a long-form blog post and breaks it into a numbered Twitter/X thread with hooks and CTAs.",
+    "claude_code_angle": "Claude Code identifies key points, crafts thread-optimized copy, and adds engagement hooks at strategic points."
+  },
+  {
+    "id": "idea-053",
+    "title": "YouTube Video Script Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates structured video scripts with intro hooks, B-roll suggestions, and CTAs from a topic outline.",
+    "claude_code_angle": "Claude Code writes scripts in Justin's voice with timestamps, visual cues, and retention-optimized pacing."
+  },
+  {
+    "id": "idea-054",
+    "title": "Substack Analytics Dashboard",
+    "category": "Content creation & publishing pipelines",
+    "description": "Scrapes Substack stats and generates a weekly performance report with growth trends and content recommendations.",
+    "claude_code_angle": "Claude Code analyzes the data patterns and generates actionable insights about what content resonates."
+  },
+  {
+    "id": "idea-055",
+    "title": "Newsletter Content Repurposer",
+    "category": "Content creation & publishing pipelines",
+    "description": "Takes a single newsletter issue and produces derivative content: LinkedIn post, tweet, short video script, and carousel.",
+    "claude_code_angle": "Claude Code adapts tone, length, and format for each platform while preserving the core message."
+  },
+  {
+    "id": "idea-056",
+    "title": "Podcast Show Notes Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Processes a podcast transcript (from Whisper) and generates timestamped show notes, key takeaways, and chapter markers.",
+    "claude_code_angle": "Claude Code reads the full transcript and produces structured notes with accurate timestamps and topic segmentation."
+  },
+  {
+    "id": "idea-057",
+    "title": "Content Calendar Auto-Planner",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates a 30-day content calendar across platforms based on topic pillars, audience data, and trending keywords.",
+    "claude_code_angle": "Claude Code creates the calendar with specific post titles, hooks, and platform-specific formatting notes."
+  },
+  {
+    "id": "idea-058",
+    "title": "Twitch Stream Recap Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Takes a Twitch VOD transcript and generates a blog recap, highlight timestamps, and social media clips list.",
+    "claude_code_angle": "Claude Code processes the stream transcript to identify highlights, quotable moments, and key discussions."
+  },
+  {
+    "id": "idea-059",
+    "title": "SEO Blog Post Optimizer",
+    "category": "Content creation & publishing pipelines",
+    "description": "Takes a draft blog post and rewrites headings, meta description, and structure for target keyword optimization.",
+    "claude_code_angle": "Claude Code restructures content for SEO while maintaining the author's voice and technical accuracy."
+  },
+  {
+    "id": "idea-060",
+    "title": "Ghost to Substack Migration Tool",
+    "category": "Content creation & publishing pipelines",
+    "description": "Exports Ghost blog posts and converts them to Substack-compatible format with preserved formatting and images.",
+    "claude_code_angle": "Claude Code handles the content transformation, fixing formatting differences between the two platforms."
+  },
+  {
+    "id": "idea-061",
+    "title": "Technical Tutorial Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates step-by-step technical tutorials from working code, with explanations, screenshots placeholders, and common pitfalls.",
+    "claude_code_angle": "Claude Code reads the actual code and produces tutorials that match the real implementation, not generic examples."
+  },
+  {
+    "id": "idea-062",
+    "title": "Email Course Drip Sequence Builder",
+    "category": "Content creation & publishing pipelines",
+    "description": "Creates a multi-day email course from a topic outline with progressive complexity and engagement hooks.",
+    "claude_code_angle": "Claude Code writes each email in sequence, building on previous lessons with callbacks and foreshadowing."
+  },
+  {
+    "id": "idea-063",
+    "title": "Markdown to Slide Deck Converter",
+    "category": "Content creation & publishing pipelines",
+    "description": "Converts a Markdown document into a reveal.js or Marp slide deck with speaker notes and visual suggestions.",
+    "claude_code_angle": "Claude Code restructures content into slide-sized chunks and generates speaker notes with talking points."
+  },
+  {
+    "id": "idea-064",
+    "title": "Content Idea Brainstorm Pipeline",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates 50 content ideas weekly based on trending topics in tech support, DevOps, and AI communities.",
+    "claude_code_angle": "Claude Code researches trends and generates ideas tailored to Justin's expertise and audience interests."
+  },
+  {
+    "id": "idea-065",
+    "title": "Substack Series Outline Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Plans a multi-part Substack series with interconnected posts, callbacks, and a narrative arc across 5-10 issues.",
+    "claude_code_angle": "Claude Code designs the series architecture ensuring each post stands alone but builds toward a conclusion."
+  },
+  {
+    "id": "idea-066",
+    "title": "Cross-Platform Content Syndication Bot",
+    "category": "Content creation & publishing pipelines",
+    "description": "Automatically adapts and posts content to Medium, Dev.to, Hashnode, and LinkedIn from a single Markdown source.",
+    "claude_code_angle": "Claude Code reformats content per platform, adjusting code blocks, headers, and CTAs for each site's conventions."
+  },
+  {
+    "id": "idea-067",
+    "title": "Writing Voice Consistency Checker",
+    "category": "Content creation & publishing pipelines",
+    "description": "Analyzes a draft against a corpus of existing posts and flags tone, vocabulary, or style inconsistencies.",
+    "claude_code_angle": "Claude Code compares the draft against established voice patterns and suggests edits for consistency."
+  },
+  {
+    "id": "idea-068",
+    "title": "Interview Content Extractor",
+    "category": "Content creation & publishing pipelines",
+    "description": "Takes a recorded interview transcript and extracts quotable soundbites, key insights, and a structured article draft.",
+    "claude_code_angle": "Claude Code identifies the most compelling quotes and structures them into a narrative article format."
+  },
+  {
+    "id": "idea-069",
+    "title": "Product Hunt Launch Content Kit",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates all content needed for a Product Hunt launch: tagline, description, maker comment, and first-day social posts.",
+    "claude_code_angle": "Claude Code produces the full launch kit with A/B options for taglines and maker comments."
+  },
+  {
+    "id": "idea-070",
+    "title": "Notion to Static Site Publisher",
+    "category": "Content creation & publishing pipelines",
+    "description": "Pulls pages from a Notion database and publishes them as a static site using Next.js or Astro with auto-rebuild on changes.",
+    "claude_code_angle": "Claude Code generates the static site template, Notion API integration, and deployment pipeline."
+  },
+  {
+    "id": "idea-071",
+    "title": "Case Study Template Engine",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates professional case studies from project notes: problem, approach, results, and lessons learned format.",
+    "claude_code_angle": "Claude Code transforms raw project notes into polished case studies with metrics and narrative structure."
+  },
+  {
+    "id": "idea-072",
+    "title": "DevLog Auto-Formatter",
+    "category": "Content creation & publishing pipelines",
+    "description": "Takes raw daily dev notes and formats them into publishable dev logs with context, screenshots, and progress tracking.",
+    "claude_code_angle": "Claude Code enriches sparse notes with technical context and formats them into engaging devlog entries."
+  },
+  {
+    "id": "idea-073",
+    "title": "Changelog to Blog Post Converter",
+    "category": "Content creation & publishing pipelines",
+    "description": "Converts a technical changelog into a user-friendly blog post explaining what changed and why users should care.",
+    "claude_code_angle": "Claude Code translates developer-facing changes into benefit-oriented language for end users."
+  },
+  {
+    "id": "idea-074",
+    "title": "Micro-Content Batch Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates 30 days of micro-content (tips, quotes, one-liners) from a single long-form piece for social media scheduling.",
+    "claude_code_angle": "Claude Code extracts atomic insights and repackages them with platform-specific formatting and hashtags."
+  },
+  {
+    "id": "idea-075",
+    "title": "Technical Glossary Builder",
+    "category": "Content creation & publishing pipelines",
+    "description": "Scans your content archive and builds a searchable glossary of technical terms with definitions and linked articles.",
+    "claude_code_angle": "Claude Code identifies jargon across posts, writes clear definitions, and links back to source articles."
+  },
+  {
+    "id": "idea-076",
+    "title": "AI Image Prompt Library for Blog Posts",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates consistent DALL-E/Midjourney prompts for blog hero images matching the drinkYourOJ brand aesthetic.",
+    "claude_code_angle": "Claude Code creates prompts that maintain visual consistency and match the post topic and mood."
+  },
+  {
+    "id": "idea-077",
+    "title": "Substack A/B Subject Line Tester",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates multiple subject line variants for each newsletter issue and tracks which patterns get higher open rates.",
+    "claude_code_angle": "Claude Code generates subject lines using different psychological triggers and copywriting frameworks."
+  },
+  {
+    "id": "idea-078",
+    "title": "Content Pillar Strategy Builder",
+    "category": "Content creation & publishing pipelines",
+    "description": "Defines 5-7 content pillars for drinkYourOJ and maps existing and future content to each pillar with gap analysis.",
+    "claude_code_angle": "Claude Code analyzes existing content, identifies themes, and recommends a structured pillar strategy."
+  },
+  {
+    "id": "idea-079",
+    "title": "RSS Feed Aggregator and Summarizer",
+    "category": "Content creation & publishing pipelines",
+    "description": "Monitors RSS feeds from tech blogs, summarizes new posts daily, and flags content relevant to Justin's audience.",
+    "claude_code_angle": "Claude Code summarizes articles and identifies which ones warrant a response post or content reference."
+  },
+  {
+    "id": "idea-080",
+    "title": "Conference Talk Proposal Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates CFP submissions for tech conferences based on Justin's projects and expertise with tailored abstracts.",
+    "claude_code_angle": "Claude Code writes compelling abstracts, outlines, and speaker bios customized to each conference's audience."
+  },
+  {
+    "id": "idea-081",
+    "title": "Landing Page Copy Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates conversion-optimized landing page copy for projects like GhostEditor and ClipForge with multiple variants.",
+    "claude_code_angle": "Claude Code writes hero text, feature sections, testimonial prompts, and CTA copy with A/B variants."
+  },
+  {
+    "id": "idea-082",
+    "title": "Video Description and Tag Optimizer",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates YouTube video descriptions, tags, and timestamps optimized for search and click-through.",
+    "claude_code_angle": "Claude Code writes SEO-optimized descriptions with keyword-rich tags and engagement-driving timestamps."
+  },
+  {
+    "id": "idea-083",
+    "title": "Weekly Digest Email Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Automatically compiles a weekly digest email from published content, community highlights, and curated links.",
+    "claude_code_angle": "Claude Code aggregates content from multiple sources and writes a cohesive digest in the brand voice."
+  },
+  {
+    "id": "idea-084",
+    "title": "Notion Knowledge Base Article Writer",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates help center articles from Notion docs, structuring them with searchable headings and troubleshooting steps.",
+    "claude_code_angle": "Claude Code transforms internal docs into user-facing knowledge base articles with consistent formatting."
+  },
+  {
+    "id": "idea-085",
+    "title": "Comment Response Template Library",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates a library of on-brand response templates for common blog and social media comment types.",
+    "claude_code_angle": "Claude Code creates response templates that match the drinkYourOJ voice for various comment scenarios."
+  },
+  {
+    "id": "idea-086",
+    "title": "Long-Form to Short-Form Video Script Adapter",
+    "category": "Content creation & publishing pipelines",
+    "description": "Converts a long YouTube script into TikTok/Shorts scripts under 60 seconds with hooks and rapid pacing.",
+    "claude_code_angle": "Claude Code distills the core message, writes a hook-first script, and times it for short-form delivery."
+  },
+  {
+    "id": "idea-087",
+    "title": "Automated Proofreader for Technical Posts",
+    "category": "Content creation & publishing pipelines",
+    "description": "Checks technical blog posts for factual accuracy, broken code examples, and outdated API references.",
+    "claude_code_angle": "Claude Code validates code snippets, checks API docs, and flags technical inaccuracies in the content."
+  },
+  {
+    "id": "idea-088",
+    "title": "Portfolio Project Write-Up Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates polished portfolio write-ups for GitHub projects with architecture decisions, challenges, and outcomes.",
+    "claude_code_angle": "Claude Code reads the actual codebase and git history to produce accurate, detailed project descriptions."
+  },
+  {
+    "id": "idea-089",
+    "title": "Content Performance Comparison Report",
+    "category": "Content creation & publishing pipelines",
+    "description": "Compares content performance across platforms and generates recommendations for what to double down on.",
+    "claude_code_angle": "Claude Code analyzes metrics and produces a strategic report with specific content pivots to test."
+  },
+  {
+    "id": "idea-090",
+    "title": "Guest Post Pitch Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Generates personalized guest post pitches for target publications based on their content style and recent articles.",
+    "claude_code_angle": "Claude Code researches the publication, matches pitch angles to their editorial preferences, and drafts the email."
+  },
+  {
+    "id": "idea-091",
+    "title": "Automated Blog Post Featured Image Text Overlay",
+    "category": "Content creation & publishing pipelines",
+    "description": "Pipeline that generates consistent blog post header images with title text overlay matching brand colors.",
+    "claude_code_angle": "Claude Code generates the image processing script with Pillow and creates a template system for brand consistency."
+  },
+  {
+    "id": "idea-092",
+    "title": "Content Audit Spreadsheet Generator",
+    "category": "Content creation & publishing pipelines",
+    "description": "Crawls all published content and generates an audit spreadsheet with word count, topics, links, and update recommendations.",
+    "claude_code_angle": "Claude Code analyzes each piece of content and recommends updates, merges, or retirements based on relevance."
+  },
+  {
+    "id": "idea-093",
+    "title": "Competitive Content Analysis Tool",
+    "category": "Content creation & publishing pipelines",
+    "description": "Analyzes competitor newsletters and blogs to identify content gaps and opportunities in Justin's niche.",
+    "claude_code_angle": "Claude Code compares topic coverage, identifies underserved subtopics, and suggests differentiation strategies."
+  },
+  {
+    "id": "idea-094",
+    "title": "Evergreen Content Updater Pipeline",
+    "category": "Content creation & publishing pipelines",
+    "description": "Monitors published evergreen posts and flags ones that need updating due to tool changes, new versions, or outdated info.",
+    "claude_code_angle": "Claude Code checks technical references against current documentation and drafts update patches for stale content."
+  },
+  {
+    "id": "idea-095",
+    "title": "Thread-Based Writing App",
+    "category": "Content creation & publishing pipelines",
+    "description": "Web app that lets you write in tweet-sized chunks that auto-assemble into a blog post or newsletter.",
+    "claude_code_angle": "Claude Code builds the React app and adds AI-powered transitions between chunks for smooth long-form flow."
+  },
+  {
+    "id": "idea-096",
+    "title": "Content Licensing and Syndication Tracker",
+    "category": "Content creation & publishing pipelines",
+    "description": "Tracks where content has been published, syndicated, or licensed with canonical URL management.",
+    "claude_code_angle": "Claude Code builds the tracking system and generates syndication-ready variants with canonical link headers."
+  },
+  {
+    "id": "idea-097",
+    "title": "Quote Card Generator for Social Media",
+    "category": "Content creation & publishing pipelines",
+    "description": "Extracts quotable sentences from blog posts and generates branded quote card images for Instagram and Twitter.",
+    "claude_code_angle": "Claude Code identifies the most shareable quotes and generates image creation scripts with brand templates."
+  },
+  {
+    "id": "idea-098",
+    "title": "Publishing Workflow Notion Template Pack",
+    "category": "Content creation & publishing pipelines",
+    "description": "Pre-built Notion template with databases for editorial calendar, content pipeline, asset tracking, and performance metrics.",
+    "claude_code_angle": "Claude Code generates the Notion API calls to create the full template system with relations and rollups."
+  },
+  {
+    "id": "idea-099",
+    "title": "Automated Copyright and Attribution Checker",
+    "category": "Content creation & publishing pipelines",
+    "description": "Scans blog posts for images, quotes, and code snippets that need attribution and generates proper credit lines.",
+    "claude_code_angle": "Claude Code identifies content that requires attribution and generates correct citation formats."
+  },
+  {
+    "id": "idea-100",
+    "title": "Content Backlink Opportunity Finder",
+    "category": "Content creation & publishing pipelines",
+    "description": "Analyzes published content and identifies internal linking opportunities between posts to improve SEO.",
+    "claude_code_angle": "Claude Code reads all published posts and suggests specific internal links with anchor text recommendations."
+  },
+  {
+    "id": "idea-101",
+    "title": "Ticket Triage Auto-Classifier",
+    "category": "Support engineering & ops tools",
+    "description": "Classifies incoming support tickets by severity, category, and likely resolution path based on historical ticket data.",
+    "claude_code_angle": "Claude Code analyzes past ticket patterns and generates classification rules with confidence scores."
+  },
+  {
+    "id": "idea-102",
+    "title": "Runbook Generator from Incident Reports",
+    "category": "Support engineering & ops tools",
+    "description": "Reads post-incident reports and generates step-by-step runbooks for future occurrences of similar issues.",
+    "claude_code_angle": "Claude Code extracts the resolution steps from narrative incident reports and structures them into executable runbooks."
+  },
+  {
+    "id": "idea-103",
+    "title": "Support Response Template Library Builder",
+    "category": "Support engineering & ops tools",
+    "description": "Generates a comprehensive library of support response templates organized by issue type, tone, and customer tier.",
+    "claude_code_angle": "Claude Code writes templates with placeholder variables, tone variants, and escalation triggers."
+  },
+  {
+    "id": "idea-104",
+    "title": "Incident Timeline Reconstructor",
+    "category": "Support engineering & ops tools",
+    "description": "Aggregates logs, alerts, and chat messages from an incident and produces a chronological timeline with root cause analysis.",
+    "claude_code_angle": "Claude Code correlates events across multiple log sources to build an accurate incident narrative."
+  },
+  {
+    "id": "idea-105",
+    "title": "SLA Compliance Dashboard",
+    "category": "Support engineering & ops tools",
+    "description": "Tracks response and resolution times against SLA targets with breach predictions and team performance metrics.",
+    "claude_code_angle": "Claude Code builds the dashboard backend with PostgreSQL queries and generates the React dashboard components."
+  },
+  {
+    "id": "idea-106",
+    "title": "Customer Health Score Calculator",
+    "category": "Support engineering & ops tools",
+    "description": "Computes customer health scores from support ticket frequency, sentiment, feature usage, and payment history.",
+    "claude_code_angle": "Claude Code designs the scoring algorithm, builds the data pipeline, and generates the scoring API."
+  },
+  {
+    "id": "idea-107",
+    "title": "Knowledge Base Gap Analyzer",
+    "category": "Support engineering & ops tools",
+    "description": "Compares support tickets against knowledge base articles to identify topics that need new or updated documentation.",
+    "claude_code_angle": "Claude Code clusters unanswered questions and drafts the missing KB articles with proper formatting."
+  },
+  {
+    "id": "idea-108",
+    "title": "Escalation Decision Tree Builder",
+    "category": "Support engineering & ops tools",
+    "description": "Creates visual decision trees for support escalation paths based on issue type, customer tier, and severity.",
+    "claude_code_angle": "Claude Code generates the decision tree logic, Mermaid diagrams, and interactive web widget for agents."
+  },
+  {
+    "id": "idea-109",
+    "title": "Support Ticket Sentiment Analyzer",
+    "category": "Support engineering & ops tools",
+    "description": "Real-time sentiment analysis on incoming support tickets to flag frustrated customers before escalation.",
+    "claude_code_angle": "Claude Code builds the FastAPI sentiment endpoint and generates alert rules for negative sentiment spikes."
+  },
+  {
+    "id": "idea-110",
+    "title": "On-Call Rotation Manager",
+    "category": "Support engineering & ops tools",
+    "description": "CLI tool that manages on-call schedules, swap requests, and PagerDuty/Opsgenie integration with fairness tracking.",
+    "claude_code_angle": "Claude Code generates the rotation algorithm ensuring fair distribution and holiday/timezone awareness."
+  },
+  {
+    "id": "idea-111",
+    "title": "Post-Mortem Report Generator",
+    "category": "Support engineering & ops tools",
+    "description": "Generates structured post-mortem documents from incident data with blameless framing and actionable follow-ups.",
+    "claude_code_angle": "Claude Code writes the report in blameless language, extracts action items, and formats for team review."
+  },
+  {
+    "id": "idea-112",
+    "title": "Status Page Content Generator",
+    "category": "Support engineering & ops tools",
+    "description": "Generates clear, non-technical status page updates from raw incident data for customer-facing communication.",
+    "claude_code_angle": "Claude Code translates technical details into customer-friendly status updates with ETA estimates."
+  },
+  {
+    "id": "idea-113",
+    "title": "Support Metrics Weekly Report Automator",
+    "category": "Support engineering & ops tools",
+    "description": "Pulls support metrics from Zendesk/Intercom APIs and generates a weekly narrative report with trends and recommendations.",
+    "claude_code_angle": "Claude Code interprets metric trends and writes actionable recommendations, not just data summaries."
+  },
+  {
+    "id": "idea-114",
+    "title": "Customer Feedback Categorizer",
+    "category": "Support engineering & ops tools",
+    "description": "Processes NPS responses and support feedback to categorize by theme, feature request, bug report, or praise.",
+    "claude_code_angle": "Claude Code reads free-text feedback and produces categorized summaries with priority rankings."
+  },
+  {
+    "id": "idea-115",
+    "title": "Debug Log Explainer",
+    "category": "Support engineering & ops tools",
+    "description": "Paste a stack trace or error log and get a plain-English explanation of what went wrong and likely fixes.",
+    "claude_code_angle": "Claude Code understands error patterns across frameworks and explains root causes with specific fix suggestions."
+  },
+  {
+    "id": "idea-116",
+    "title": "Support Agent Onboarding Curriculum Generator",
+    "category": "Support engineering & ops tools",
+    "description": "Creates a structured onboarding plan for new support engineers based on the product's technical stack and common issues.",
+    "claude_code_angle": "Claude Code reads product docs and ticket history to generate a progressive learning curriculum."
+  },
+  {
+    "id": "idea-117",
+    "title": "API Error Response Standardizer",
+    "category": "Support engineering & ops tools",
+    "description": "Audits API error responses across a codebase and standardizes them with consistent codes, messages, and docs links.",
+    "claude_code_angle": "Claude Code finds all error response patterns and rewrites them to follow RFC 7807 Problem Details format."
+  },
+  {
+    "id": "idea-118",
+    "title": "Support Ticket Deduplicator",
+    "category": "Support engineering & ops tools",
+    "description": "Identifies duplicate or related support tickets and suggests merging them with a combined context summary.",
+    "claude_code_angle": "Claude Code compares ticket descriptions semantically, not just keyword matching, to find true duplicates."
+  },
+  {
+    "id": "idea-119",
+    "title": "Customer Communication Audit Tool",
+    "category": "Support engineering & ops tools",
+    "description": "Reviews outgoing support emails for tone, accuracy, and brand consistency with scoring and suggestions.",
+    "claude_code_angle": "Claude Code evaluates each response against communication guidelines and suggests improvements."
+  },
+  {
+    "id": "idea-120",
+    "title": "Ops Alert Noise Reducer",
+    "category": "Support engineering & ops tools",
+    "description": "Analyzes PagerDuty/Opsgenie alert history and recommends threshold adjustments to reduce alert fatigue.",
+    "claude_code_angle": "Claude Code identifies alert patterns, correlates with actual incidents, and suggests tuning parameters."
+  },
+  {
+    "id": "idea-121",
+    "title": "Interactive Troubleshooting Chatbot Builder",
+    "category": "Support engineering & ops tools",
+    "description": "Generates a troubleshooting chatbot from existing runbooks and KB articles deployable to Slack or web.",
+    "claude_code_angle": "Claude Code converts runbook decision trees into conversational flows with dynamic follow-up questions."
+  },
+  {
+    "id": "idea-122",
+    "title": "Customer Journey Mapper from Support Data",
+    "category": "Support engineering & ops tools",
+    "description": "Reconstructs customer journeys from support interactions to identify friction points and drop-off patterns.",
+    "claude_code_angle": "Claude Code traces ticket sequences per customer and visualizes the journey with pain-point annotations."
+  },
+  {
+    "id": "idea-123",
+    "title": "Support Queue Priority Rebalancer",
+    "category": "Support engineering & ops tools",
+    "description": "CLI tool that reorders a support queue based on SLA deadlines, customer tier, sentiment, and agent availability.",
+    "claude_code_angle": "Claude Code implements the priority scoring algorithm and generates the queue management API."
+  },
+  {
+    "id": "idea-124",
+    "title": "Release Notes Impact Assessor",
+    "category": "Support engineering & ops tools",
+    "description": "Reads release notes and predicts which changes will generate the most support tickets with preparation recommendations.",
+    "claude_code_angle": "Claude Code correlates past releases with ticket spikes to predict support impact of new releases."
+  },
+  {
+    "id": "idea-125",
+    "title": "Internal Wiki Search Enhancer",
+    "category": "Support engineering & ops tools",
+    "description": "Indexes internal documentation and provides semantic search with ranked results and snippet previews.",
+    "claude_code_angle": "Claude Code builds the search indexer and generates embedding-based search with contextual snippets."
+  },
+  {
+    "id": "idea-126",
+    "title": "Support Macro Optimizer",
+    "category": "Support engineering & ops tools",
+    "description": "Analyzes which canned responses are used most and least, suggests updates, and retires unused macros.",
+    "claude_code_angle": "Claude Code evaluates macro effectiveness by comparing CSAT scores when macros are used vs custom responses."
+  },
+  {
+    "id": "idea-127",
+    "title": "Change Management Checklist Generator",
+    "category": "Support engineering & ops tools",
+    "description": "Generates a change management checklist for infrastructure changes with rollback plans and notification templates.",
+    "claude_code_angle": "Claude Code reads the change description and generates a comprehensive checklist tailored to the specific change type."
+  },
+  {
+    "id": "idea-128",
+    "title": "Cross-Team Dependency Tracker for Ops",
+    "category": "Support engineering & ops tools",
+    "description": "Tracks which teams own which services and generates dependency maps for incident response coordination.",
+    "claude_code_angle": "Claude Code builds the service ownership database and generates visual dependency graphs."
+  },
+  {
+    "id": "idea-129",
+    "title": "Automated Capacity Planning Report",
+    "category": "Support engineering & ops tools",
+    "description": "Analyzes infrastructure metrics trends and generates capacity planning reports with scaling recommendations.",
+    "claude_code_angle": "Claude Code interprets growth curves and recommends specific infrastructure changes with cost estimates."
+  },
+  {
+    "id": "idea-130",
+    "title": "Support SOP Document Generator",
+    "category": "Support engineering & ops tools",
+    "description": "Creates standard operating procedure documents for common support workflows with decision points and escalation paths.",
+    "claude_code_angle": "Claude Code structures the SOP with flowcharts, role assignments, and conditional logic in a consistent template."
+  },
+  {
+    "id": "idea-131",
+    "title": "Customer Account Health Dashboard",
+    "category": "Support engineering & ops tools",
+    "description": "Single-pane view of a customer's support history, feature usage, billing status, and risk indicators.",
+    "claude_code_angle": "Claude Code builds the API aggregation layer and React dashboard with actionable risk scoring."
+  },
+  {
+    "id": "idea-132",
+    "title": "Automated Regression Test Trigger for Support Bugs",
+    "category": "Support engineering & ops tools",
+    "description": "When a support ticket is tagged as a bug, auto-generates a regression test and opens a GitHub issue.",
+    "claude_code_angle": "Claude Code reads the bug description, generates a test case, and creates the issue with reproduction steps."
+  },
+  {
+    "id": "idea-133",
+    "title": "Support Agent Performance Coach",
+    "category": "Support engineering & ops tools",
+    "description": "Analyzes an agent's ticket responses and provides coaching feedback on tone, accuracy, and efficiency.",
+    "claude_code_angle": "Claude Code evaluates response quality and generates specific, constructive coaching recommendations."
+  },
+  {
+    "id": "idea-134",
+    "title": "Infrastructure Cost Anomaly Detector",
+    "category": "Support engineering & ops tools",
+    "description": "Monitors cloud billing data and alerts on unusual cost spikes with root-cause identification.",
+    "claude_code_angle": "Claude Code analyzes billing patterns and generates alerts with specific resource identification and fix suggestions."
+  },
+  {
+    "id": "idea-135",
+    "title": "Service Dependency Health Checker",
+    "category": "Support engineering & ops tools",
+    "description": "Pings all service dependencies (APIs, databases, caches) and generates a health report with latency trends.",
+    "claude_code_angle": "Claude Code generates the health check scripts, Docker container, and Slack alert integration."
+  },
+  {
+    "id": "idea-136",
+    "title": "Support Ticket to Bug Report Converter",
+    "category": "Support engineering & ops tools",
+    "description": "Converts a support ticket into a structured bug report with environment info, repro steps, and expected behavior.",
+    "claude_code_angle": "Claude Code extracts technical details from customer language and formats them for engineering consumption."
+  },
+  {
+    "id": "idea-137",
+    "title": "Outage Communication Template Engine",
+    "category": "Support engineering & ops tools",
+    "description": "Generates outage notification emails, Slack messages, and status page updates from incident severity and impact data.",
+    "claude_code_angle": "Claude Code writes audience-appropriate communication for each channel from a single incident description."
+  },
+  {
+    "id": "idea-138",
+    "title": "Third-Party API Status Aggregator",
+    "category": "Support engineering & ops tools",
+    "description": "Monitors status pages of all third-party APIs your product depends on and alerts before they impact your users.",
+    "claude_code_angle": "Claude Code scrapes status pages, correlates with your service health, and generates proactive notifications."
+  },
+  {
+    "id": "idea-139",
+    "title": "Support Coverage Gap Analyzer",
+    "category": "Support engineering & ops tools",
+    "description": "Analyzes support hours, timezone coverage, and ticket volume patterns to identify understaffed time windows.",
+    "claude_code_angle": "Claude Code models ticket arrival patterns and recommends schedule adjustments for optimal coverage."
+  },
+  {
+    "id": "idea-140",
+    "title": "Feature Request Vote Aggregator",
+    "category": "Support engineering & ops tools",
+    "description": "Collects feature requests from tickets, forums, and feedback forms, deduplicates them, and ranks by vote count.",
+    "claude_code_angle": "Claude Code semantically matches duplicate requests and generates a prioritized feature request board."
+  },
+  {
+    "id": "idea-141",
+    "title": "Ops Playbook Version Controller",
+    "category": "Support engineering & ops tools",
+    "description": "Git-based version control for operational playbooks with diff tracking, approval workflows, and rollback.",
+    "claude_code_angle": "Claude Code generates the Git hooks, review templates, and CI checks for playbook changes."
+  },
+  {
+    "id": "idea-142",
+    "title": "Customer Churn Risk Predictor",
+    "category": "Support engineering & ops tools",
+    "description": "Predicts churn risk from support interaction patterns, ticket sentiment trends, and usage decline signals.",
+    "claude_code_angle": "Claude Code builds the prediction model pipeline and generates the risk scoring API with explanations."
+  },
+  {
+    "id": "idea-143",
+    "title": "Automated SSL Certificate Monitor",
+    "category": "Support engineering & ops tools",
+    "description": "Monitors SSL certificate expiration across all domains and sends alerts with renewal instructions 30 days before expiry.",
+    "claude_code_angle": "Claude Code generates the monitoring script, alert system, and renewal automation for Let's Encrypt."
+  },
+  {
+    "id": "idea-144",
+    "title": "Support Channel Routing Optimizer",
+    "category": "Support engineering & ops tools",
+    "description": "Analyzes which support channels (email, chat, phone) are most effective for which issue types and recommends routing rules.",
+    "claude_code_angle": "Claude Code correlates resolution metrics with channel type and generates optimal routing configuration."
+  },
+  {
+    "id": "idea-145",
+    "title": "Compliance Audit Preparation Kit",
+    "category": "Support engineering & ops tools",
+    "description": "Generates audit-ready documentation for SOC2, GDPR, or HIPAA from existing infrastructure configs and policies.",
+    "claude_code_angle": "Claude Code reads infrastructure configs and generates compliance documentation with gap analysis."
+  },
+  {
+    "id": "idea-146",
+    "title": "Log Query Builder for Non-Engineers",
+    "category": "Support engineering & ops tools",
+    "description": "Natural language to log query translator for Elasticsearch, Loki, or CloudWatch so support agents can search logs.",
+    "claude_code_angle": "Claude Code translates plain English queries into the correct log query syntax for the target platform."
+  },
+  {
+    "id": "idea-147",
+    "title": "Support Handoff Document Generator",
+    "category": "Support engineering & ops tools",
+    "description": "Generates shift handoff documents summarizing open issues, pending escalations, and ongoing incidents for the next shift.",
+    "claude_code_angle": "Claude Code aggregates open ticket status and generates a prioritized handoff brief for incoming agents."
+  },
+  {
+    "id": "idea-148",
+    "title": "Database Query Performance Explainer",
+    "category": "Support engineering & ops tools",
+    "description": "Takes a slow PostgreSQL query, runs EXPLAIN ANALYZE, and provides a plain-English optimization recommendation.",
+    "claude_code_angle": "Claude Code interprets query plans, identifies bottlenecks, and suggests specific index or query rewrites."
+  },
+  {
+    "id": "idea-149",
+    "title": "Automated Disaster Recovery Test Runner",
+    "category": "Support engineering & ops tools",
+    "description": "Orchestrates DR test scenarios against staging, validates backup restoration, and generates compliance reports.",
+    "claude_code_angle": "Claude Code generates the DR test scripts, validation checks, and compliance documentation."
+  },
+  {
+    "id": "idea-150",
+    "title": "Support Team OKR Generator",
+    "category": "Support engineering & ops tools",
+    "description": "Generates quarterly OKRs for a support team based on current metrics, company goals, and industry benchmarks.",
+    "claude_code_angle": "Claude Code analyzes current performance data and proposes specific, measurable OKRs with baseline and target."
+  },
+  {
+    "id": "idea-151",
+    "title": "Discord Moderation Bot with AI Judgment",
+    "category": "Community & Discord tooling",
+    "description": "Bot that reads message context before actioning, understanding sarcasm, inside jokes, and escalation patterns in a 60K community.",
+    "claude_code_angle": "Claude Code generates the bot with nuanced content evaluation that understands community-specific context."
+  },
+  {
+    "id": "idea-152",
+    "title": "Discord Welcome Funnel Automator",
+    "category": "Community & Discord tooling",
+    "description": "Multi-step onboarding flow that assigns roles, sends DMs, and tracks completion rates for new Discord members.",
+    "claude_code_angle": "Claude Code builds the bot with event-driven onboarding flows, analytics tracking, and A/B test support."
+  },
+  {
+    "id": "idea-153",
+    "title": "Discord Server Analytics Dashboard",
+    "category": "Community & Discord tooling",
+    "description": "Tracks member activity, channel engagement, peak hours, and retention metrics with a web dashboard.",
+    "claude_code_angle": "Claude Code builds the data collection bot, PostgreSQL schema, and React dashboard with charts."
+  },
+  {
+    "id": "idea-154",
+    "title": "Community FAQ Bot Builder",
+    "category": "Community & Discord tooling",
+    "description": "Trains a FAQ bot from existing Discord messages, pinned posts, and a curated knowledge base for instant answers.",
+    "claude_code_angle": "Claude Code ingests community Q&A history and generates a retrieval-augmented response system."
+  },
+  {
+    "id": "idea-155",
+    "title": "Discord Event Scheduler and RSVP Tracker",
+    "category": "Community & Discord tooling",
+    "description": "Bot that manages community events with RSVP reactions, reminders, calendar sync, and attendance tracking.",
+    "claude_code_angle": "Claude Code generates the event management bot with timezone handling and Google Calendar integration."
+  },
+  {
+    "id": "idea-156",
+    "title": "Community Content Highlight Bot",
+    "category": "Community & Discord tooling",
+    "description": "Automatically identifies and reposts the best community contributions to a highlights channel based on reactions and engagement.",
+    "claude_code_angle": "Claude Code builds the engagement scoring algorithm and auto-curation pipeline with configurable thresholds."
+  },
+  {
+    "id": "idea-157",
+    "title": "Discord Role Progression System",
+    "category": "Community & Discord tooling",
+    "description": "Gamified role system where members level up based on activity, helpfulness, and contribution quality.",
+    "claude_code_angle": "Claude Code generates the XP system, role ladder config, and leaderboard with anti-spam protections."
+  },
+  {
+    "id": "idea-158",
+    "title": "Community Pulse Survey Bot",
+    "category": "Community & Discord tooling",
+    "description": "Weekly pulse surveys in Discord with anonymous responses, trend tracking, and automated summary reports.",
+    "claude_code_angle": "Claude Code builds the survey system with reaction-based and modal-based response collection and analysis."
+  },
+  {
+    "id": "idea-159",
+    "title": "Discord Moderation Action Logger",
+    "category": "Community & Discord tooling",
+    "description": "Comprehensive mod log system that tracks all moderation actions, warns, bans, and mutes with searchable history.",
+    "claude_code_angle": "Claude Code generates the logging bot with PostgreSQL backend, search API, and moderator dashboard."
+  },
+  {
+    "id": "idea-160",
+    "title": "Community Member CRM for Discord",
+    "category": "Community & Discord tooling",
+    "description": "Tracks community member profiles, contribution history, and engagement scores in a lightweight CRM system.",
+    "claude_code_angle": "Claude Code builds the CRM with Discord API integration, member profiles, and engagement scoring."
+  },
+  {
+    "id": "idea-161",
+    "title": "Discord Thread Summarizer Bot",
+    "category": "Community & Discord tooling",
+    "description": "Automatically summarizes long Discord threads when they hit 50+ messages so latecomers can catch up.",
+    "claude_code_angle": "Claude Code generates the bot that reads thread context and produces accurate, concise summaries."
+  },
+  {
+    "id": "idea-162",
+    "title": "Anti-Spam ML Filter for Discord",
+    "category": "Community & Discord tooling",
+    "description": "ML-based spam detection that learns from moderator actions to auto-flag or remove spam in real-time.",
+    "claude_code_angle": "Claude Code builds the classification pipeline with training data from historical mod actions."
+  },
+  {
+    "id": "idea-163",
+    "title": "Discord Ticket System Bot",
+    "category": "Community & Discord tooling",
+    "description": "Creates private support channels from button clicks, tracks ticket status, and archives resolved conversations.",
+    "claude_code_angle": "Claude Code generates the ticket bot with categories, assignment, SLA tracking, and transcript export."
+  },
+  {
+    "id": "idea-164",
+    "title": "Community Contributor Spotlight Automator",
+    "category": "Community & Discord tooling",
+    "description": "Automatically selects and posts weekly contributor spotlights based on engagement metrics and mod nominations.",
+    "claude_code_angle": "Claude Code builds the selection algorithm and generates formatted spotlight announcements."
+  },
+  {
+    "id": "idea-165",
+    "title": "Discord Channel Archiver and Search Tool",
+    "category": "Community & Discord tooling",
+    "description": "Archives Discord messages to a searchable database with full-text search and date filtering.",
+    "claude_code_angle": "Claude Code builds the archival pipeline with PostgreSQL full-text search and a web search interface."
+  },
+  {
+    "id": "idea-166",
+    "title": "Community Growth Tracker Dashboard",
+    "category": "Community & Discord tooling",
+    "description": "Tracks member join/leave rates, active member counts, and growth projections with visual dashboards.",
+    "claude_code_angle": "Claude Code generates the metrics collection, trend analysis, and dashboard with growth projections."
+  },
+  {
+    "id": "idea-167",
+    "title": "Discord Auto-Responder for Common Questions",
+    "category": "Community & Discord tooling",
+    "description": "Detects common questions and replies with relevant resources, reducing repetitive mod work in a large server.",
+    "claude_code_angle": "Claude Code builds semantic matching to identify question intent and serve the right response."
+  },
+  {
+    "id": "idea-168",
+    "title": "Community Challenge and Contest Bot",
+    "category": "Community & Discord tooling",
+    "description": "Manages community coding challenges, writing contests, and creative competitions with submissions and voting.",
+    "claude_code_angle": "Claude Code generates the contest lifecycle management bot with submission tracking and voting system."
+  },
+  {
+    "id": "idea-169",
+    "title": "Discord Server Template Exporter",
+    "category": "Community & Discord tooling",
+    "description": "Exports a Discord server's structure (channels, roles, permissions, bots) as a reproducible template for new servers.",
+    "claude_code_angle": "Claude Code generates the export script and template format with import capability for server cloning."
+  },
+  {
+    "id": "idea-170",
+    "title": "Twitch Chat to Discord Bridge",
+    "category": "Community & Discord tooling",
+    "description": "Bridges Twitch chat messages to a Discord channel and vice versa during live streams on drinkThatOJ.",
+    "claude_code_angle": "Claude Code builds the bidirectional bridge with message formatting and command handling across platforms."
+  },
+  {
+    "id": "idea-171",
+    "title": "Community Resource Library Bot",
+    "category": "Community & Discord tooling",
+    "description": "Curated resource library that members can search by tag, with mod approval workflow and link validation.",
+    "claude_code_angle": "Claude Code generates the bot with tagging system, search, and automated broken link checking."
+  },
+  {
+    "id": "idea-172",
+    "title": "Discord Raid Protection System",
+    "category": "Community & Discord tooling",
+    "description": "Detects and mitigates server raids by monitoring join rate spikes, new account patterns, and message flooding.",
+    "claude_code_angle": "Claude Code builds the detection heuristics, auto-lockdown triggers, and moderator alert system."
+  },
+  {
+    "id": "idea-173",
+    "title": "Community Mentorship Matching Bot",
+    "category": "Community & Discord tooling",
+    "description": "Matches community members seeking help with experienced members based on skills, availability, and topic.",
+    "claude_code_angle": "Claude Code builds the matching algorithm with skill profiles, scheduling, and feedback collection."
+  },
+  {
+    "id": "idea-174",
+    "title": "Discord Server Health Report Generator",
+    "category": "Community & Discord tooling",
+    "description": "Monthly automated report on server health: engagement trends, inactive channels, role distribution, and mod workload.",
+    "claude_code_angle": "Claude Code generates the analysis script and produces a formatted report with actionable recommendations."
+  },
+  {
+    "id": "idea-175",
+    "title": "Community Onboarding Drip Message System",
+    "category": "Community & Discord tooling",
+    "description": "Sends new members a series of DMs over their first week introducing community features, channels, and norms.",
+    "claude_code_angle": "Claude Code writes the drip sequence content and builds the scheduling bot with engagement tracking."
+  },
+  {
+    "id": "idea-176",
+    "title": "Discord Reaction Role Manager",
+    "category": "Community & Discord tooling",
+    "description": "Advanced reaction role system with exclusive groups, time-limited roles, and multi-step role selection flows.",
+    "claude_code_angle": "Claude Code generates the role management bot with complex logic for role dependencies and exclusions."
+  },
+  {
+    "id": "idea-177",
+    "title": "Community Project Showcase Board",
+    "category": "Community & Discord tooling",
+    "description": "Bot that lets members submit project showcases with screenshots, links, and descriptions displayed on a web gallery.",
+    "claude_code_angle": "Claude Code builds the submission flow, moderation queue, and static site gallery generator."
+  },
+  {
+    "id": "idea-178",
+    "title": "Discord Webhook Integration Hub",
+    "category": "Community & Discord tooling",
+    "description": "Centralized management of Discord webhooks for GitHub, Notion, Substack, and other service notifications.",
+    "claude_code_angle": "Claude Code generates webhook receivers with message formatting templates for each integrated service."
+  },
+  {
+    "id": "idea-179",
+    "title": "Community Conflict Resolution Tracker",
+    "category": "Community & Discord tooling",
+    "description": "Private mod tool to track disputes, interventions, and outcomes with patterns analysis for repeat offenders.",
+    "claude_code_angle": "Claude Code builds the tracking system with user history, mod notes, and pattern detection alerts."
+  },
+  {
+    "id": "idea-180",
+    "title": "Discord Channel Topic Rotation Bot",
+    "category": "Community & Discord tooling",
+    "description": "Automatically rotates discussion prompts and channel topics on a schedule to keep conversations fresh.",
+    "claude_code_angle": "Claude Code generates engaging topic prompts and builds the rotation scheduler with engagement tracking."
+  },
+  {
+    "id": "idea-181",
+    "title": "Community Feedback Collection Pipeline",
+    "category": "Community & Discord tooling",
+    "description": "Structured feedback collection from Discord with categorization, priority scoring, and Notion sync for product teams.",
+    "claude_code_angle": "Claude Code builds the collection bot, categorization logic, and Notion database integration."
+  },
+  {
+    "id": "idea-182",
+    "title": "Discord Stream Notification System",
+    "category": "Community & Discord tooling",
+    "description": "Advanced go-live notifications for drinkThatOJ Twitch streams with schedule display, countdown, and role pinging.",
+    "claude_code_angle": "Claude Code integrates Twitch API for stream detection and generates rich embed notifications."
+  },
+  {
+    "id": "idea-183",
+    "title": "Community Leaderboard and Achievements System",
+    "category": "Community & Discord tooling",
+    "description": "Gamification layer with achievements for community milestones, streaks, and special contributions.",
+    "claude_code_angle": "Claude Code designs the achievement system with unlock conditions, badge graphics, and leaderboard API."
+  },
+  {
+    "id": "idea-184",
+    "title": "Discord Moderation Playbook Generator",
+    "category": "Community & Discord tooling",
+    "description": "Generates a comprehensive moderation playbook document from server rules, precedent decisions, and mod team input.",
+    "claude_code_angle": "Claude Code reads existing rules and mod log patterns to produce a detailed decision-making playbook."
+  },
+  {
+    "id": "idea-185",
+    "title": "Community AMA Bot",
+    "category": "Community & Discord tooling",
+    "description": "Manages Ask Me Anything events with question collection, voting, queue management, and transcript generation.",
+    "claude_code_angle": "Claude Code builds the AMA flow with question deduplication, upvoting, and formatted recap generation."
+  },
+  {
+    "id": "idea-186",
+    "title": "Discord AutoMod Rule Optimizer",
+    "category": "Community & Discord tooling",
+    "description": "Analyzes AutoMod false positives and missed catches to recommend rule threshold adjustments.",
+    "claude_code_angle": "Claude Code evaluates mod override patterns and generates optimized AutoMod configurations."
+  },
+  {
+    "id": "idea-187",
+    "title": "Community Newsletter from Discord Activity",
+    "category": "Community & Discord tooling",
+    "description": "Generates a weekly community newsletter from Discord highlights, member achievements, and popular discussions.",
+    "claude_code_angle": "Claude Code aggregates activity data and writes an engaging newsletter with member attribution."
+  },
+  {
+    "id": "idea-188",
+    "title": "Discord Bot Command Framework Generator",
+    "category": "Community & Discord tooling",
+    "description": "Scaffolds a Discord.js or discord.py bot with slash commands, permission checks, and database integration.",
+    "claude_code_angle": "Claude Code generates the full bot scaffold with command handler, database models, and deployment config."
+  },
+  {
+    "id": "idea-189",
+    "title": "Community Partner Management Dashboard",
+    "category": "Community & Discord tooling",
+    "description": "Tracks community partnerships, cross-promotion agreements, and shared event schedules with partner servers.",
+    "claude_code_angle": "Claude Code builds the partner tracking system with Notion integration and scheduled check-ins."
+  },
+  {
+    "id": "idea-190",
+    "title": "Discord Message Formatting Helper Bot",
+    "category": "Community & Discord tooling",
+    "description": "Bot that helps members format code blocks, embeds, and markdown correctly with preview before posting.",
+    "claude_code_angle": "Claude Code generates the formatting assistant with live preview rendering and syntax highlighting hints."
+  },
+  {
+    "id": "idea-191",
+    "title": "Community Skill Tree Tracker",
+    "category": "Community & Discord tooling",
+    "description": "Members track their learning progress through a skill tree with community-verified achievements and badges.",
+    "claude_code_angle": "Claude Code designs the skill tree data model, progression logic, and verification workflow."
+  },
+  {
+    "id": "idea-192",
+    "title": "Discord Scheduled Message Manager",
+    "category": "Community & Discord tooling",
+    "description": "Schedule messages, announcements, and recurring posts across channels with timezone-aware delivery.",
+    "claude_code_angle": "Claude Code builds the scheduling bot with cron-based delivery, timezone handling, and edit/cancel support."
+  },
+  {
+    "id": "idea-193",
+    "title": "Community Voice Channel Activity Tracker",
+    "category": "Community & Discord tooling",
+    "description": "Tracks voice channel usage patterns to optimize channel count, scheduling, and identify peak social hours.",
+    "claude_code_angle": "Claude Code generates the voice state tracking system with analytics and recommendations."
+  },
+  {
+    "id": "idea-194",
+    "title": "Discord Server Backup and Restore Tool",
+    "category": "Community & Discord tooling",
+    "description": "Full server backup including channels, roles, permissions, and settings with one-click restore capability.",
+    "claude_code_angle": "Claude Code generates the backup script that serializes all server config and can reconstruct it."
+  },
+  {
+    "id": "idea-195",
+    "title": "Community Polls and Governance Bot",
+    "category": "Community & Discord tooling",
+    "description": "Structured polling system for community decisions with ranked choice, weighted votes for active members, and results transparency.",
+    "claude_code_angle": "Claude Code implements multiple voting algorithms and generates transparent result calculations."
+  },
+  {
+    "id": "idea-196",
+    "title": "Discord Link Preview Enhancer",
+    "category": "Community & Discord tooling",
+    "description": "Bot that generates rich previews for links Discord doesn't preview well (GitHub repos, Notion pages, code snippets).",
+    "claude_code_angle": "Claude Code fetches and formats link metadata into rich embeds with relevant context."
+  },
+  {
+    "id": "idea-197",
+    "title": "Community Timezone Coordinator Bot",
+    "category": "Community & Discord tooling",
+    "description": "Helps coordinate events across timezones with member timezone registration and meeting time optimization.",
+    "claude_code_angle": "Claude Code builds the timezone overlap calculator and generates optimal meeting time suggestions."
+  },
+  {
+    "id": "idea-198",
+    "title": "Discord Engagement Heatmap Generator",
+    "category": "Community & Discord tooling",
+    "description": "Generates visual heatmaps of server activity by hour and day to optimize posting and event schedules.",
+    "claude_code_angle": "Claude Code collects activity data, generates the heatmap visualization, and recommends optimal timing."
+  },
+  {
+    "id": "idea-199",
+    "title": "Community Code Review Bot",
+    "category": "Community & Discord tooling",
+    "description": "Members post code snippets and the bot provides initial review feedback, encouraging peer learning discussions.",
+    "claude_code_angle": "Claude Code reviews posted code for best practices, bugs, and improvement suggestions in an educational tone."
+  },
+  {
+    "id": "idea-200",
+    "title": "Discord Server Migration Planner",
+    "category": "Community & Discord tooling",
+    "description": "Plans and executes a large Discord server restructure with channel consolidation, role cleanup, and member notification.",
+    "claude_code_angle": "Claude Code generates the migration plan, scripts for batch changes, and communication templates."
+  },
+  {
+    "id": "idea-201",
+    "title": "AI Meeting Notes Summarizer SaaS",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Web app that ingests meeting recordings via Whisper, generates structured notes, action items, and follow-up emails.",
+    "claude_code_angle": "Claude Code builds the full-stack app with Whisper integration, FastAPI backend, and React frontend."
+  },
+  {
+    "id": "idea-202",
+    "title": "AI Resume Tailor Tool",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Paste a job description and your resume, get a tailored version highlighting relevant experience for that specific role.",
+    "claude_code_angle": "Claude Code generates the matching algorithm and rewriting pipeline with ATS keyword optimization."
+  },
+  {
+    "id": "idea-203",
+    "title": "AI Code Review as a Service",
+    "category": "AI-powered SaaS micro-products",
+    "description": "GitHub App that provides AI-powered code review comments on pull requests with configurable review depth.",
+    "claude_code_angle": "Claude Code builds the GitHub App, webhook handlers, and review comment generation pipeline."
+  },
+  {
+    "id": "idea-204",
+    "title": "AI Customer Email Drafting Tool",
+    "category": "AI-powered SaaS micro-products",
+    "description": "SaaS tool for support teams that drafts customer emails from bullet points with configurable tone and brand voice.",
+    "claude_code_angle": "Claude Code builds the web app with tone presets, template management, and team collaboration features."
+  },
+  {
+    "id": "idea-205",
+    "title": "AI Changelog Writer SaaS",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Connects to GitHub repos and auto-generates user-friendly changelogs from commits and PRs for each release.",
+    "claude_code_angle": "Claude Code builds the GitHub integration, commit analysis pipeline, and hosted changelog pages."
+  },
+  {
+    "id": "idea-206",
+    "title": "AI-Powered Technical Writing Assistant",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Web app that helps developers write clear documentation by suggesting structure, improving clarity, and adding examples.",
+    "claude_code_angle": "Claude Code generates the editor interface with real-time suggestions and documentation templates."
+  },
+  {
+    "id": "idea-207",
+    "title": "AI Commit Message Generator SaaS",
+    "category": "AI-powered SaaS micro-products",
+    "description": "VS Code extension and CLI that generates conventional commit messages from staged changes with team style learning.",
+    "claude_code_angle": "Claude Code builds the extension, diff analysis engine, and team style configuration system."
+  },
+  {
+    "id": "idea-208",
+    "title": "AI Interview Prep Coach",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Interactive tool that conducts mock technical interviews for support engineer and DevOps roles with feedback.",
+    "claude_code_angle": "Claude Code generates role-specific question banks and builds the interactive interview simulation."
+  },
+  {
+    "id": "idea-209",
+    "title": "AI SOW and Proposal Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Generates statements of work and project proposals from a brief description with scope, timeline, and pricing.",
+    "claude_code_angle": "Claude Code produces structured proposals with industry-standard sections and customizable templates."
+  },
+  {
+    "id": "idea-210",
+    "title": "AI Documentation Translator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Translates technical documentation between languages while preserving code blocks, formatting, and technical accuracy.",
+    "claude_code_angle": "Claude Code handles the translation with awareness of technical terms that should not be translated."
+  },
+  {
+    "id": "idea-211",
+    "title": "AI Standup Report Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Reads your git commits, Jira/Linear tickets, and calendar to auto-generate daily standup reports.",
+    "claude_code_angle": "Claude Code aggregates data from multiple sources and writes concise, useful standup summaries."
+  },
+  {
+    "id": "idea-212",
+    "title": "AI API Documentation Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "SaaS that reads your API code and generates interactive documentation with examples, error catalogs, and SDKs.",
+    "claude_code_angle": "Claude Code produces comprehensive API docs by understanding the actual code, not just the spec."
+  },
+  {
+    "id": "idea-213",
+    "title": "AI Privacy Policy Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Generates customized privacy policies and terms of service based on what data your app actually collects.",
+    "claude_code_angle": "Claude Code scans the codebase for data collection points and generates accurate legal documents."
+  },
+  {
+    "id": "idea-214",
+    "title": "AI Database Schema Designer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Describe your data model in plain English and get a normalized PostgreSQL schema with migrations and seed data.",
+    "claude_code_angle": "Claude Code designs the schema with proper normalization, indexes, and generates Alembic migrations."
+  },
+  {
+    "id": "idea-215",
+    "title": "AI Slack Bot for Team Knowledge",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Slack bot that answers team questions by searching internal docs, Notion pages, and past Slack conversations.",
+    "claude_code_angle": "Claude Code builds the RAG pipeline with multi-source indexing and conversational search interface."
+  },
+  {
+    "id": "idea-216",
+    "title": "AI Time Estimation Tool for Dev Tasks",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Analyzes a task description and codebase complexity to estimate development time with confidence intervals.",
+    "claude_code_angle": "Claude Code reads the codebase context and provides calibrated estimates based on complexity analysis."
+  },
+  {
+    "id": "idea-217",
+    "title": "AI Content Moderation API",
+    "category": "AI-powered SaaS micro-products",
+    "description": "API service that classifies user-generated content for toxicity, spam, and policy violations with configurable rules.",
+    "claude_code_angle": "Claude Code builds the FastAPI moderation service with customizable rule sets and confidence scoring."
+  },
+  {
+    "id": "idea-218",
+    "title": "AI Invoice and Receipt Parser",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Upload invoices or receipts and get structured data extracted: vendor, amount, date, line items, and tax.",
+    "claude_code_angle": "Claude Code builds the document processing pipeline with OCR integration and structured data extraction."
+  },
+  {
+    "id": "idea-219",
+    "title": "AI Bug Report Enhancer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Takes a sparse bug report and enriches it with suggested repro steps, environment details, and severity assessment.",
+    "claude_code_angle": "Claude Code reads the report context and generates the missing sections with guided questions for the reporter."
+  },
+  {
+    "id": "idea-220",
+    "title": "AI Email Unsubscribe Manager",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Scans your inbox, categorizes subscriptions, and helps bulk unsubscribe from low-value emails with one click.",
+    "claude_code_angle": "Claude Code classifies emails by value and generates the unsubscribe action pipeline."
+  },
+  {
+    "id": "idea-221",
+    "title": "AI Competitive Analysis Report Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Input a product URL and get a competitive analysis report with feature comparison, pricing analysis, and positioning.",
+    "claude_code_angle": "Claude Code scrapes and analyzes competitor pages to produce structured competitive intelligence."
+  },
+  {
+    "id": "idea-222",
+    "title": "AI Codebase Q&A Bot",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Index a GitHub repo and ask natural language questions about the code, architecture, and design decisions.",
+    "claude_code_angle": "Claude Code's large context window enables full-codebase understanding for accurate Q&A responses."
+  },
+  {
+    "id": "idea-223",
+    "title": "AI Workflow Automation Describer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Describe a workflow in English and get a Zapier/n8n/Make automation config with step-by-step setup instructions.",
+    "claude_code_angle": "Claude Code translates natural language workflows into automation platform configurations."
+  },
+  {
+    "id": "idea-224",
+    "title": "AI Sprint Retrospective Facilitator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Collects anonymous retro feedback, clusters themes, and generates a structured retro summary with action items.",
+    "claude_code_angle": "Claude Code identifies patterns in feedback and generates actionable improvement suggestions."
+  },
+  {
+    "id": "idea-225",
+    "title": "AI Technical Debt Scorer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Scans a codebase and assigns a technical debt score with prioritized remediation recommendations.",
+    "claude_code_angle": "Claude Code analyzes code quality, complexity, and maintenance burden to produce a quantified debt assessment."
+  },
+  {
+    "id": "idea-226",
+    "title": "AI Personal CRM",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Lightweight CRM that tracks professional contacts, interaction history, and suggests follow-up timing.",
+    "claude_code_angle": "Claude Code builds the app with natural language interaction logging and smart reminder generation."
+  },
+  {
+    "id": "idea-227",
+    "title": "AI Onboarding Checklist Generator for SaaS",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Generates personalized user onboarding checklists based on the user's role, goals, and product features.",
+    "claude_code_angle": "Claude Code creates the personalization engine and builds the checklist UI with progress tracking."
+  },
+  {
+    "id": "idea-228",
+    "title": "AI Job Description Analyzer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Paste a job posting and get a breakdown of real vs aspirational requirements, red flags, and salary estimate.",
+    "claude_code_angle": "Claude Code identifies common JD patterns to distinguish must-haves from nice-to-haves with market context."
+  },
+  {
+    "id": "idea-229",
+    "title": "AI Notion Template Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Describe your workflow and get a custom Notion workspace template with databases, views, and automations.",
+    "claude_code_angle": "Claude Code generates the Notion API calls to create a fully configured workspace from a description."
+  },
+  {
+    "id": "idea-230",
+    "title": "AI Error Message Writer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "SaaS tool for dev teams that generates user-friendly error messages from technical error codes and contexts.",
+    "claude_code_angle": "Claude Code produces clear, actionable error messages with appropriate tone for end users."
+  },
+  {
+    "id": "idea-231",
+    "title": "AI Weekly Report Writer for Managers",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Aggregates team activity from GitHub, Jira, and Slack to generate a polished weekly status report.",
+    "claude_code_angle": "Claude Code synthesizes multi-source data into a coherent narrative report with highlights and blockers."
+  },
+  {
+    "id": "idea-232",
+    "title": "AI Contract Clause Reviewer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Upload a freelance or SaaS contract and get flagged clauses with plain-English explanations of risk.",
+    "claude_code_angle": "Claude Code identifies problematic clauses and explains their implications in accessible language."
+  },
+  {
+    "id": "idea-233",
+    "title": "AI Microservice Name Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Fun tool that generates creative but meaningful microservice names based on their function and team naming conventions.",
+    "claude_code_angle": "Claude Code understands the service's purpose and generates names that are memorable yet descriptive."
+  },
+  {
+    "id": "idea-234",
+    "title": "AI Learning Path Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Input your current skills and target role, get a personalized learning path with resources, timeline, and milestones.",
+    "claude_code_angle": "Claude Code assesses skill gaps and generates a structured curriculum with specific resource recommendations."
+  },
+  {
+    "id": "idea-235",
+    "title": "AI Git Repository Analyzer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Analyzes a GitHub repo and generates insights: bus factor, code ownership distribution, commit patterns, and health metrics.",
+    "claude_code_angle": "Claude Code reads git history and produces actionable insights about team dynamics and code health."
+  },
+  {
+    "id": "idea-236",
+    "title": "AI Feedback Synthesizer for Product Teams",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Aggregates user feedback from multiple channels and produces themed summaries with sentiment and priority ranking.",
+    "claude_code_angle": "Claude Code clusters feedback by topic, extracts actionable insights, and generates product recommendations."
+  },
+  {
+    "id": "idea-237",
+    "title": "AI Architecture Decision Record Writer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Generates Architecture Decision Records (ADRs) from a description of the decision context and chosen approach.",
+    "claude_code_angle": "Claude Code writes structured ADRs with alternatives considered, trade-offs, and consequences."
+  },
+  {
+    "id": "idea-238",
+    "title": "AI Personal Finance Categorizer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Categorizes bank transactions and generates monthly spending reports with trend analysis and budget recommendations.",
+    "claude_code_angle": "Claude Code classifies transactions contextually and generates insightful spending pattern analysis."
+  },
+  {
+    "id": "idea-239",
+    "title": "AI Startup Idea Validator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Input a startup idea and get a validation report with market size estimate, competitor list, and go-to-market suggestions.",
+    "claude_code_angle": "Claude Code researches the space and produces a structured validation framework with actionable next steps."
+  },
+  {
+    "id": "idea-240",
+    "title": "AI Meeting Agenda Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Generates structured meeting agendas from attendee list, recent project context, and stated objectives.",
+    "claude_code_angle": "Claude Code pulls context from calendars and project tools to create focused, time-boxed agendas."
+  },
+  {
+    "id": "idea-241",
+    "title": "AI Deployment Checklist Generator",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Reads a PR and generates a deployment checklist with environment-specific steps, feature flags, and rollback plan.",
+    "claude_code_angle": "Claude Code understands the change scope and generates a comprehensive, project-specific deployment plan."
+  },
+  {
+    "id": "idea-242",
+    "title": "AI Customer Success Playbook Builder",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Generates customer success playbooks for common scenarios: onboarding, expansion, renewal, and at-risk accounts.",
+    "claude_code_angle": "Claude Code creates detailed playbooks with decision trees, email templates, and success metrics."
+  },
+  {
+    "id": "idea-243",
+    "title": "AI Slack Channel Summarizer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Daily digest of important Slack conversations so you can catch up on channels you missed without reading everything.",
+    "claude_code_angle": "Claude Code identifies decision-relevant messages and generates concise channel summaries."
+  },
+  {
+    "id": "idea-244",
+    "title": "AI Wireframe to Code Converter",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Upload a wireframe sketch and get React components with Tailwind CSS matching the layout and design intent.",
+    "claude_code_angle": "Claude Code interprets visual layouts and generates responsive, accessible React components."
+  },
+  {
+    "id": "idea-245",
+    "title": "AI Notion Database Query Builder",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Natural language queries against Notion databases: ask questions and get filtered, sorted results.",
+    "claude_code_angle": "Claude Code translates natural language into Notion API filter and sort parameters."
+  },
+  {
+    "id": "idea-246",
+    "title": "AI Code Refactoring Suggestion Engine",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Analyzes code and suggests specific refactoring opportunities with before/after examples and effort estimates.",
+    "claude_code_angle": "Claude Code identifies code smells, suggests named refactoring patterns, and generates the refactored code."
+  },
+  {
+    "id": "idea-247",
+    "title": "AI Bookmark Organizer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Imports browser bookmarks, auto-categorizes them, removes dead links, and generates a searchable reference library.",
+    "claude_code_angle": "Claude Code classifies bookmarks by content analysis and generates an organized, tagged library."
+  },
+  {
+    "id": "idea-248",
+    "title": "AI Test Data Generator API",
+    "category": "AI-powered SaaS micro-products",
+    "description": "API that generates realistic test data for any schema with configurable distributions, relationships, and edge cases.",
+    "claude_code_angle": "Claude Code generates contextually appropriate data that respects relationships and business rules."
+  },
+  {
+    "id": "idea-249",
+    "title": "AI GitHub Profile Optimizer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Analyzes your GitHub profile and suggests improvements: bio, pinned repos, README, and contribution strategy.",
+    "claude_code_angle": "Claude Code reviews your profile against best practices and generates optimized content for visibility."
+  },
+  {
+    "id": "idea-250",
+    "title": "AI SaaS Pricing Page Analyzer",
+    "category": "AI-powered SaaS micro-products",
+    "description": "Scrapes SaaS pricing pages and generates comparison tables with feature matrices and value analysis.",
+    "claude_code_angle": "Claude Code extracts pricing tiers, features, and limitations to produce structured comparison data."
+  },
+  {
+    "id": "idea-251",
+    "title": "drinkYourOJ Brand Style Guide Generator",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Comprehensive brand style guide for drinkYourOJ covering voice, visual identity, content templates, and platform guidelines.",
+    "claude_code_angle": "Claude Code analyzes existing content to codify the brand voice and generates a complete style guide document."
+  },
+  {
+    "id": "idea-252",
+    "title": "drinkYourOJ Link-in-Bio Hub",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Custom link-in-bio page for drinkYourOJ with analytics, A/B testing, and dynamic content based on referral source.",
+    "claude_code_angle": "Claude Code builds the static site with analytics tracking and generates platform-specific landing variants."
+  },
+  {
+    "id": "idea-253",
+    "title": "Personal Portfolio Site with Project Showcase",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Portfolio website highlighting GhostEditor, ClipForge, and other projects with live demos and case studies.",
+    "claude_code_angle": "Claude Code generates the Astro/Next.js site with project cards, live demo embeds, and GitHub integration."
+  },
+  {
+    "id": "idea-254",
+    "title": "drinkYourOJ Substack Growth Automation",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Automated workflows for growing the Substack: cross-posting, referral tracking, and welcome sequence optimization.",
+    "claude_code_angle": "Claude Code builds the automation pipelines and generates A/B test variants for growth experiments."
+  },
+  {
+    "id": "idea-255",
+    "title": "Personal Knowledge Management System",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Second brain system in Notion with automated capture from bookmarks, highlights, and voice notes into a zettelkasten.",
+    "claude_code_angle": "Claude Code builds the Notion database structure and automation scripts for content capture and linking."
+  },
+  {
+    "id": "idea-256",
+    "title": "drinkYourOJ Twitch Stream Toolkit",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Custom OBS overlays, chat commands, and stream automation tools for drinkThatOJ coding streams.",
+    "claude_code_angle": "Claude Code generates the overlay HTML/CSS, chatbot commands, and stream event integrations."
+  },
+  {
+    "id": "idea-257",
+    "title": "Career Narrative Document Builder",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Generates a career narrative document that connects 15+ years of sysadmin/support experience into a compelling story.",
+    "claude_code_angle": "Claude Code weaves together career milestones into a narrative that resonates with hiring managers."
+  },
+  {
+    "id": "idea-258",
+    "title": "Job Application Tracker with AI Follow-Up",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Tracks job applications in Notion with automated follow-up reminders and AI-drafted follow-up emails.",
+    "claude_code_angle": "Claude Code builds the Notion tracker and generates personalized follow-up emails based on application context."
+  },
+  {
+    "id": "idea-259",
+    "title": "drinkYourOJ Content Repurposing Engine",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Takes any drinkYourOJ content piece and automatically generates derivatives for all active platforms.",
+    "claude_code_angle": "Claude Code adapts content for Substack, Twitter, LinkedIn, Discord, and Twitch with platform-native formatting."
+  },
+  {
+    "id": "idea-260",
+    "title": "Technical Blog Post Series: Claude Code Deep Dives",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "10-part Substack series documenting advanced Claude Code techniques, agent teams, and real project builds.",
+    "claude_code_angle": "Claude Code helps write each post with real code examples and architectural walkthroughs."
+  },
+  {
+    "id": "idea-261",
+    "title": "Personal Brand Analytics Unified Dashboard",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Single dashboard pulling metrics from Substack, Twitch, Discord, GitHub, and Twitter for drinkYourOJ brand health.",
+    "claude_code_angle": "Claude Code builds the API aggregation layer and React dashboard with cross-platform correlation."
+  },
+  {
+    "id": "idea-262",
+    "title": "drinkYourOJ Email Signature Generator",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Generates on-brand email signatures with dynamic elements: latest blog post, Discord invite, and project links.",
+    "claude_code_angle": "Claude Code creates the HTML email signature template with API-powered dynamic content injection."
+  },
+  {
+    "id": "idea-263",
+    "title": "Resume Variant Generator for Target Roles",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Generates role-specific resume variants for Support Engineer, SysAdmin, and DevOps positions from a master resume.",
+    "claude_code_angle": "Claude Code tailors each variant with role-specific keywords, highlighted experience, and project emphasis."
+  },
+  {
+    "id": "idea-264",
+    "title": "Open Source Contribution Finder",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Scans GitHub for good-first-issue opportunities in projects matching Justin's tech stack and career goals.",
+    "claude_code_angle": "Claude Code filters issues by relevance, estimates effort, and suggests which contributions would be most impactful."
+  },
+  {
+    "id": "idea-265",
+    "title": "drinkYourOJ Merchandise Design Pipeline",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Generates merch designs (stickers, shirts, mugs) with brand-consistent artwork and automated print-on-demand upload.",
+    "claude_code_angle": "Claude Code generates design concepts, SVG templates, and integration scripts for print-on-demand APIs."
+  },
+  {
+    "id": "idea-266",
+    "title": "Technical Interview Prep Tracker",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Notion-based prep system for support engineer and DevOps interviews with question banks and practice scheduling.",
+    "claude_code_angle": "Claude Code generates role-specific question banks and builds the Notion tracking system with spaced repetition."
+  },
+  {
+    "id": "idea-267",
+    "title": "Substack Series: From Sysadmin to AI Builder",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "8-part narrative series documenting the career transition from burned-out sysadmin to AI-powered solo builder.",
+    "claude_code_angle": "Claude Code helps structure the narrative arc and drafts each installment in an authentic voice."
+  },
+  {
+    "id": "idea-268",
+    "title": "drinkYourOJ Discord Community Launch Kit",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Complete setup kit for launching a brand-specific Discord community with channels, roles, bots, and onboarding.",
+    "claude_code_angle": "Claude Code generates the server template, bot configurations, and onboarding flow documentation."
+  },
+  {
+    "id": "idea-269",
+    "title": "Personal API: Justin-as-a-Service",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Public API serving Justin's bio, projects, blog posts, and social links as structured JSON for integrations.",
+    "claude_code_angle": "Claude Code builds the FastAPI service with auto-updating endpoints pulling from GitHub, Substack, and Notion."
+  },
+  {
+    "id": "idea-270",
+    "title": "Speaking Engagement Pitch Kit Generator",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Generates speaker bios, talk abstracts, and pitch emails for meetups and conferences based on expertise areas.",
+    "claude_code_angle": "Claude Code produces multiple talk pitches tailored to different conference audiences and formats."
+  },
+  {
+    "id": "idea-271",
+    "title": "GitHub README Profile Enhancer",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Dynamic GitHub profile README with auto-updating stats, latest blog posts, and project showcase cards.",
+    "claude_code_angle": "Claude Code generates the README template with GitHub Actions for auto-updating dynamic content sections."
+  },
+  {
+    "id": "idea-272",
+    "title": "drinkYourOJ Podcast Launch Kit",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Everything needed to launch a tech podcast: intro/outro scripts, episode template, RSS feed setup, and distribution.",
+    "claude_code_angle": "Claude Code generates scripts, episode templates, and the technical setup for podcast hosting and distribution."
+  },
+  {
+    "id": "idea-273",
+    "title": "Networking Event Follow-Up Automator",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "After meetups or conferences, generates personalized follow-up emails for each new contact based on conversation notes.",
+    "claude_code_angle": "Claude Code writes personalized follow-ups that reference specific conversation topics and shared interests."
+  },
+  {
+    "id": "idea-274",
+    "title": "drinkYourOJ Content Monetization Analyzer",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Analyzes all content channels and recommends monetization strategies: paid newsletter, sponsorships, courses, consulting.",
+    "claude_code_angle": "Claude Code evaluates audience size, engagement, and content type to recommend viable revenue streams."
+  },
+  {
+    "id": "idea-275",
+    "title": "Personal OKR Tracker with Weekly Reviews",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Notion-based OKR system with automated weekly review prompts and progress visualizations.",
+    "claude_code_angle": "Claude Code builds the Notion databases, generates review templates, and creates progress calculation formulas."
+  },
+  {
+    "id": "idea-276",
+    "title": "LinkedIn Content Strategy Pipeline",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Generates LinkedIn posts optimized for the algorithm: hooks, formatting, hashtags, and engagement patterns.",
+    "claude_code_angle": "Claude Code writes LinkedIn-native content adapting drinkYourOJ material for professional audience engagement."
+  },
+  {
+    "id": "idea-277",
+    "title": "drinkYourOJ YouTube Channel Launch Kit",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Channel branding, first 10 video outlines, thumbnail templates, and SEO strategy for a YouTube presence.",
+    "claude_code_angle": "Claude Code generates the complete channel strategy with video scripts and SEO-optimized descriptions."
+  },
+  {
+    "id": "idea-278",
+    "title": "Cold Email Template Library for Job Search",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Library of cold outreach email templates for connecting with hiring managers at target companies.",
+    "claude_code_angle": "Claude Code generates personalized templates that highlight relevant experience for each target company type."
+  },
+  {
+    "id": "idea-279",
+    "title": "Personal Brand Competitor Analysis",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Analyzes similar tech content creators and identifies differentiation opportunities for drinkYourOJ.",
+    "claude_code_angle": "Claude Code researches competitor content and positioning to recommend strategic differentiation."
+  },
+  {
+    "id": "idea-280",
+    "title": "drinkYourOJ Media Kit Generator",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Professional media kit with audience stats, content samples, collaboration options, and rate card for sponsorships.",
+    "claude_code_angle": "Claude Code aggregates platform metrics and generates a polished media kit document with rate suggestions."
+  },
+  {
+    "id": "idea-281",
+    "title": "Technical Writing Portfolio Builder",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Curates and presents technical writing samples in a portfolio format optimized for support engineer job applications.",
+    "claude_code_angle": "Claude Code selects the strongest samples, writes introductions, and generates the portfolio site."
+  },
+  {
+    "id": "idea-282",
+    "title": "GhostEditor Marketing Site",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Landing page and marketing site for GhostEditor with feature showcase, demo video embed, and waitlist signup.",
+    "claude_code_angle": "Claude Code generates the Astro site with conversion-optimized copy and waitlist management backend."
+  },
+  {
+    "id": "idea-283",
+    "title": "ClipForge Documentation Site",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Documentation site for ClipForge with getting started guide, API reference, and video tutorials index.",
+    "claude_code_angle": "Claude Code reads the ClipForge codebase and generates accurate documentation with working examples."
+  },
+  {
+    "id": "idea-284",
+    "title": "drinkYourOJ Community Guidelines Generator",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Comprehensive community guidelines document for all drinkYourOJ platforms reflecting values and moderation philosophy.",
+    "claude_code_angle": "Claude Code generates guidelines that balance openness with safety, informed by 60K+ Discord moderation experience."
+  },
+  {
+    "id": "idea-285",
+    "title": "Personal CRM for Professional Network",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Notion-based CRM tracking professional contacts, interaction history, and relationship strength with follow-up reminders.",
+    "claude_code_angle": "Claude Code builds the Notion database with automation scripts for contact enrichment and reminder scheduling."
+  },
+  {
+    "id": "idea-286",
+    "title": "drinkYourOJ Twitch Overlay Suite",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Custom stream overlays, alerts, and widgets for drinkThatOJ Twitch channel matching brand aesthetics.",
+    "claude_code_angle": "Claude Code generates HTML/CSS/JS overlays with StreamElements/OBS integration and brand-consistent design."
+  },
+  {
+    "id": "idea-287",
+    "title": "Weekly Build-in-Public Update Generator",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Aggregates weekly GitHub commits, Notion updates, and notes into a polished build-in-public update for Twitter and Substack.",
+    "claude_code_angle": "Claude Code compiles activity data and writes engaging progress updates in Justin's authentic voice."
+  },
+  {
+    "id": "idea-288",
+    "title": "Freelance Rate Calculator and Proposal Tool",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Calculates freelance rates based on experience, market data, and project scope, then generates client proposals.",
+    "claude_code_angle": "Claude Code generates rate justification and proposal documents tailored to each project type."
+  },
+  {
+    "id": "idea-289",
+    "title": "Personal Tech Stack Documentation",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Living document of every tool, service, and technique in Justin's tech stack with reasons and alternatives considered.",
+    "claude_code_angle": "Claude Code catalogs the full stack and writes opinionated explanations for each choice."
+  },
+  {
+    "id": "idea-290",
+    "title": "drinkYourOJ Newsletter Referral Program Builder",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Referral program for the Substack newsletter with reward tiers, tracking, and automated reward fulfillment.",
+    "claude_code_angle": "Claude Code builds the referral tracking system and generates reward tier content and automation."
+  },
+  {
+    "id": "idea-291",
+    "title": "Career Transition Blog Series",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "12-part blog series chronicling the journey from traditional IT to AI-powered development with lessons learned.",
+    "claude_code_angle": "Claude Code outlines the series arc and drafts each installment with authentic storytelling."
+  },
+  {
+    "id": "idea-292",
+    "title": "Project Ideas Voting Board for Community",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Public voting board where the drinkYourOJ community votes on which project Justin should build next.",
+    "claude_code_angle": "Claude Code builds the voting web app with React frontend, FastAPI backend, and Discord integration."
+  },
+  {
+    "id": "idea-293",
+    "title": "Automated Portfolio Project Updater",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Keeps the portfolio site updated by pulling latest project status, stars, and activity from GitHub automatically.",
+    "claude_code_angle": "Claude Code generates the GitHub Actions workflow and API integration for auto-updating project cards."
+  },
+  {
+    "id": "idea-294",
+    "title": "drinkYourOJ Brand Voice Training Dataset",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Curated dataset of Justin's writing for fine-tuning or prompting AI to write in the drinkYourOJ voice consistently.",
+    "claude_code_angle": "Claude Code analyzes existing content to extract voice characteristics and creates a style prompt library."
+  },
+  {
+    "id": "idea-295",
+    "title": "Testimonial Collection and Display System",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Automated system to collect, curate, and display testimonials from community members, clients, and collaborators.",
+    "claude_code_angle": "Claude Code builds the collection form, approval workflow, and display widget for the portfolio site."
+  },
+  {
+    "id": "idea-296",
+    "title": "SE Michigan Tech Community Directory",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Directory of tech meetups, coworking spaces, and community resources in SE Michigan for local networking.",
+    "claude_code_angle": "Claude Code builds the directory site with search, filtering, and community submission workflow."
+  },
+  {
+    "id": "idea-297",
+    "title": "Personal Knowledge Graph Visualizer",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Visualizes connections between notes, projects, and ideas from Notion as an interactive knowledge graph.",
+    "claude_code_angle": "Claude Code extracts relationships from Notion and generates a D3.js interactive graph visualization."
+  },
+  {
+    "id": "idea-298",
+    "title": "drinkYourOJ Annual Review Generator",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Generates a comprehensive year-in-review post pulling metrics from all platforms and projects.",
+    "claude_code_angle": "Claude Code aggregates a full year of data and writes an engaging retrospective with visualizations."
+  },
+  {
+    "id": "idea-299",
+    "title": "Cover Letter Generator for Target Companies",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Generates customized cover letters for specific companies by researching their culture, stack, and recent news.",
+    "claude_code_angle": "Claude Code researches the company and writes cover letters that demonstrate genuine interest and relevant fit."
+  },
+  {
+    "id": "idea-300",
+    "title": "drinkYourOJ Ecosystem Dashboard",
+    "category": "Personal brand & drinkYourOJ ecosystem",
+    "description": "Unified dashboard showing the health of all drinkYourOJ projects, platforms, and content pipelines in one view.",
+    "claude_code_angle": "Claude Code builds the aggregation layer connecting GitHub, Notion, Substack, Twitch, and Discord APIs."
+  },
+  {
+    "id": "idea-301",
+    "title": "Terraform Module Generator from Infrastructure",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Reverse-engineers existing cloud infrastructure into reusable Terraform modules with variables and documentation.",
+    "claude_code_angle": "Claude Code reads cloud provider configs and generates well-structured Terraform modules with best practices."
+  },
+  {
+    "id": "idea-302",
+    "title": "Ansible Playbook Generator from Shell Scripts",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Converts ad-hoc shell scripts and manual server setup steps into idempotent Ansible playbooks.",
+    "claude_code_angle": "Claude Code understands shell commands and translates them to proper Ansible modules with handlers and variables."
+  },
+  {
+    "id": "idea-303",
+    "title": "Docker Image Security Scanner",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Scans Docker images for known vulnerabilities, unnecessary packages, and security misconfigurations.",
+    "claude_code_angle": "Claude Code analyzes Dockerfile layers, identifies risky packages, and suggests hardened alternatives."
+  },
+  {
+    "id": "idea-304",
+    "title": "CI/CD Pipeline Template Library",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Collection of production-ready CI/CD pipeline templates for GitHub Actions covering test, build, deploy, and rollback.",
+    "claude_code_angle": "Claude Code generates pipeline YAML customized to the project's language, framework, and deployment target."
+  },
+  {
+    "id": "idea-305",
+    "title": "Infrastructure Cost Optimizer",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Analyzes cloud resource usage and recommends right-sizing, reserved instances, and cost-saving opportunities.",
+    "claude_code_angle": "Claude Code reads infrastructure configs and usage metrics to generate specific cost reduction recommendations."
+  },
+  {
+    "id": "idea-306",
+    "title": "Kubernetes Manifest Generator from Docker Compose",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Converts docker-compose.yml to production-ready Kubernetes manifests with services, deployments, and ingress.",
+    "claude_code_angle": "Claude Code understands the semantic differences between Compose and K8s and generates proper manifests."
+  },
+  {
+    "id": "idea-307",
+    "title": "Server Hardening Checklist Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates OS-specific server hardening checklists with Ansible playbooks to implement each recommendation.",
+    "claude_code_angle": "Claude Code produces CIS benchmark-aligned checklists with automated remediation playbooks."
+  },
+  {
+    "id": "idea-308",
+    "title": "DNS Record Manager CLI",
+    "category": "Infrastructure & DevOps automation",
+    "description": "CLI tool to manage DNS records across Cloudflare, Route53, and other providers with diff preview and batch updates.",
+    "claude_code_angle": "Claude Code generates the multi-provider DNS management tool with safe change previews."
+  },
+  {
+    "id": "idea-309",
+    "title": "Backup Strategy Planner and Validator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Designs a backup strategy for all data stores and generates scripts to implement and validate backups.",
+    "claude_code_angle": "Claude Code assesses data criticality and generates backup scripts with restoration testing automation."
+  },
+  {
+    "id": "idea-310",
+    "title": "Nginx to Caddy Migration Tool",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Converts Nginx configurations to Caddyfile format preserving all routing, SSL, and proxy settings.",
+    "claude_code_angle": "Claude Code understands both config formats and translates complex Nginx directives to Caddy equivalents."
+  },
+  {
+    "id": "idea-311",
+    "title": "GitHub Actions Self-Hosted Runner Manager",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Manages self-hosted GitHub Actions runners with auto-scaling, health monitoring, and cost tracking.",
+    "claude_code_angle": "Claude Code generates the runner management infrastructure with Docker, monitoring, and scaling scripts."
+  },
+  {
+    "id": "idea-312",
+    "title": "Infrastructure Diagram Generator from Code",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Reads Terraform, CloudFormation, or Pulumi code and generates architecture diagrams automatically.",
+    "claude_code_angle": "Claude Code parses IaC files and generates accurate Mermaid or Diagrams-as-code visualizations."
+  },
+  {
+    "id": "idea-313",
+    "title": "Secrets Rotation Automation Tool",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Automates rotation of API keys, database passwords, and certificates with zero-downtime deployment.",
+    "claude_code_angle": "Claude Code generates the rotation scripts with proper secret manager integration and rollout coordination."
+  },
+  {
+    "id": "idea-314",
+    "title": "Docker Compose Local Dev Environment Manager",
+    "category": "Infrastructure & DevOps automation",
+    "description": "CLI that manages multiple Docker Compose environments for different projects with resource limits and port management.",
+    "claude_code_angle": "Claude Code generates the management CLI with conflict detection and resource allocation optimization."
+  },
+  {
+    "id": "idea-315",
+    "title": "Prometheus Alert Rules Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates Prometheus alerting rules from plain English descriptions of what conditions should trigger alerts.",
+    "claude_code_angle": "Claude Code translates monitoring requirements into PromQL expressions with appropriate thresholds and labels."
+  },
+  {
+    "id": "idea-316",
+    "title": "Log Aggregation Pipeline Builder",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates a complete log aggregation setup with Loki, Promtail, and Grafana configured for your services.",
+    "claude_code_angle": "Claude Code generates the full stack config with log parsing rules tailored to your application's log format."
+  },
+  {
+    "id": "idea-317",
+    "title": "Systemd Service File Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Creates production-ready systemd service files for applications with proper dependencies, restart policies, and logging.",
+    "claude_code_angle": "Claude Code understands the application's requirements and generates secure, well-configured service files."
+  },
+  {
+    "id": "idea-318",
+    "title": "Cloud Provider Migration Planner",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Plans migration between cloud providers with service mapping, cost comparison, and step-by-step migration runbook.",
+    "claude_code_angle": "Claude Code maps services between providers and generates a detailed migration plan with rollback checkpoints."
+  },
+  {
+    "id": "idea-319",
+    "title": "Grafana Dashboard Generator from Metrics",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates Grafana dashboard JSON from a list of metrics and desired visualizations in plain English.",
+    "claude_code_angle": "Claude Code creates panel configurations with appropriate visualization types and query expressions."
+  },
+  {
+    "id": "idea-320",
+    "title": "SSL/TLS Configuration Auditor",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Audits SSL/TLS configuration across all domains and services, flagging weak ciphers and expiring certificates.",
+    "claude_code_angle": "Claude Code generates the audit scripts and produces remediation configurations for each finding."
+  },
+  {
+    "id": "idea-321",
+    "title": "Dotfiles Manager with Machine Profiles",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Git-based dotfiles management with machine-specific profiles, install scripts, and secret handling.",
+    "claude_code_angle": "Claude Code generates the dotfiles repo structure with conditional configs per machine type and OS."
+  },
+  {
+    "id": "idea-322",
+    "title": "Redis Configuration Optimizer",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Analyzes Redis usage patterns and generates optimized redis.conf with memory policies, persistence, and eviction settings.",
+    "claude_code_angle": "Claude Code reads the application's Redis usage and recommends specific configuration tuning."
+  },
+  {
+    "id": "idea-323",
+    "title": "PostgreSQL Performance Tuner",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Analyzes PostgreSQL configuration and query patterns to recommend postgresql.conf tuning for your workload.",
+    "claude_code_angle": "Claude Code evaluates server resources, workload type, and generates optimized PostgreSQL configuration."
+  },
+  {
+    "id": "idea-324",
+    "title": "Firewall Rule Generator from Network Policy",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Translates a network security policy document into iptables, UFW, or security group rules with documentation.",
+    "claude_code_angle": "Claude Code reads the policy requirements and generates the specific firewall rules for the target platform."
+  },
+  {
+    "id": "idea-325",
+    "title": "Automated Staging Environment Provisioner",
+    "category": "Infrastructure & DevOps automation",
+    "description": "One-command staging environment creation from a docker-compose production setup with data sanitization.",
+    "claude_code_angle": "Claude Code generates the provisioning scripts with data masking, SSL setup, and cleanup automation."
+  },
+  {
+    "id": "idea-326",
+    "title": "Crontab Manager and Documentation Tool",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Manages cron jobs across servers with documentation, monitoring, and failure notification for each job.",
+    "claude_code_angle": "Claude Code generates the management scripts, monitoring wrapper, and documentation for all scheduled jobs."
+  },
+  {
+    "id": "idea-327",
+    "title": "Load Testing Script Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates load testing scripts for k6, Locust, or Artillery from API endpoint definitions and usage patterns.",
+    "claude_code_angle": "Claude Code reads the API spec and generates realistic load test scenarios with ramp-up and assertion patterns."
+  },
+  {
+    "id": "idea-328",
+    "title": "VPN and Network Tunnel Manager",
+    "category": "Infrastructure & DevOps automation",
+    "description": "CLI to manage WireGuard or Tailscale VPN configurations across multiple machines with key rotation.",
+    "claude_code_angle": "Claude Code generates the VPN configuration files, key management scripts, and network topology documentation."
+  },
+  {
+    "id": "idea-329",
+    "title": "Container Orchestration Decision Guide",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Interactive tool that recommends the right container orchestration approach based on project requirements and team size.",
+    "claude_code_angle": "Claude Code evaluates requirements and generates a recommendation report with migration path."
+  },
+  {
+    "id": "idea-330",
+    "title": "Infrastructure Documentation Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Reads all infrastructure configs (Terraform, Docker, CI) and generates a comprehensive infrastructure documentation site.",
+    "claude_code_angle": "Claude Code reads IaC files and produces human-readable documentation with diagrams and runbooks."
+  },
+  {
+    "id": "idea-331",
+    "title": "Automated Database Migration Tester",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Tests database migrations against a copy of production data, measuring execution time and validating data integrity.",
+    "claude_code_angle": "Claude Code generates the test harness, data validation queries, and performance measurement scripts."
+  },
+  {
+    "id": "idea-332",
+    "title": "Zero-Downtime Deployment Script Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates blue-green or rolling deployment scripts tailored to your infrastructure with health checks and rollback.",
+    "claude_code_angle": "Claude Code understands the deployment topology and generates deployment scripts with proper orchestration."
+  },
+  {
+    "id": "idea-333",
+    "title": "Cloud Resource Tagging Enforcer",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Audits cloud resources for missing or non-compliant tags and auto-applies correct tags from a policy.",
+    "claude_code_angle": "Claude Code generates the tagging policy, audit script, and remediation automation for AWS/GCP/Azure."
+  },
+  {
+    "id": "idea-334",
+    "title": "Service Mesh Configuration Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates Istio or Linkerd service mesh configs from a service dependency description with traffic policies.",
+    "claude_code_angle": "Claude Code creates mesh configurations with proper retry, timeout, and circuit breaker policies."
+  },
+  {
+    "id": "idea-335",
+    "title": "Automated Cert-Manager Setup for Kubernetes",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates cert-manager installation and configuration for automatic SSL certificates in Kubernetes clusters.",
+    "claude_code_angle": "Claude Code produces the full cert-manager setup with ClusterIssuer, Certificate, and Ingress configs."
+  },
+  {
+    "id": "idea-336",
+    "title": "Multi-Cloud Terraform State Manager",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Manages Terraform state across multiple cloud accounts with locking, encryption, and access control.",
+    "claude_code_angle": "Claude Code generates the state backend configuration with proper IAM policies and encryption setup."
+  },
+  {
+    "id": "idea-337",
+    "title": "Container Image Build Pipeline Optimizer",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Analyzes Docker build times and generates optimized build pipelines with caching, multi-stage, and BuildKit features.",
+    "claude_code_angle": "Claude Code identifies build bottlenecks and restructures the pipeline for maximum cache utilization."
+  },
+  {
+    "id": "idea-338",
+    "title": "SSH Config Manager and Key Rotator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Manages SSH configs, key pairs, and jump hosts with automated key rotation and access audit logging.",
+    "claude_code_angle": "Claude Code generates the SSH config, key rotation scripts, and audit reporting from server inventory."
+  },
+  {
+    "id": "idea-339",
+    "title": "Network Topology Mapper",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Discovers and maps network topology from infrastructure configs, producing a visual network diagram.",
+    "claude_code_angle": "Claude Code reads VPC, subnet, and security group configs to generate accurate network topology diagrams."
+  },
+  {
+    "id": "idea-340",
+    "title": "Automated Security Patch Planner",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Identifies pending security patches across servers and generates a prioritized patching schedule with rollback plans.",
+    "claude_code_angle": "Claude Code evaluates CVE severity, assesses impact, and generates the patching runbook with testing steps."
+  },
+  {
+    "id": "idea-341",
+    "title": "GitHub Branch Protection Policy Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates GitHub branch protection rules from a team policy description with status checks and review requirements.",
+    "claude_code_angle": "Claude Code translates policy requirements into GitHub API calls for branch protection configuration."
+  },
+  {
+    "id": "idea-342",
+    "title": "Automated Smoke Test Suite Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates post-deployment smoke tests that verify critical user paths are working after each release.",
+    "claude_code_angle": "Claude Code reads the app routes and generates smoke test scripts covering critical functionality."
+  },
+  {
+    "id": "idea-343",
+    "title": "Infrastructure Runbook Library",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates a complete runbook library for common infra tasks: scaling, failover, backup restore, and incident response.",
+    "claude_code_angle": "Claude Code creates detailed runbooks tailored to the specific infrastructure stack with copy-paste commands."
+  },
+  {
+    "id": "idea-344",
+    "title": "Automated DNS Failover Manager",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Monitors primary services and automatically updates DNS to failover endpoints when health checks fail.",
+    "claude_code_angle": "Claude Code generates the health check scripts, DNS update automation, and alerting integration."
+  },
+  {
+    "id": "idea-345",
+    "title": "Environment Parity Checker",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Compares development, staging, and production environments to identify configuration drift and inconsistencies.",
+    "claude_code_angle": "Claude Code reads configs across environments and generates a drift report with remediation suggestions."
+  },
+  {
+    "id": "idea-346",
+    "title": "Automated Dependency Vulnerability Scanner",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Scans project dependencies for known vulnerabilities and generates PRs with version bumps for affected packages.",
+    "claude_code_angle": "Claude Code evaluates vulnerability severity, tests upgrade compatibility, and generates safe update PRs."
+  },
+  {
+    "id": "idea-347",
+    "title": "Infrastructure Budget Forecaster",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Projects infrastructure costs based on growth trends and planned changes with monthly budget forecasts.",
+    "claude_code_angle": "Claude Code models cost growth from current usage patterns and planned infrastructure changes."
+  },
+  {
+    "id": "idea-348",
+    "title": "Docker Registry Management Tool",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Manages Docker image lifecycle with tag policies, cleanup schedules, and vulnerability scanning integration.",
+    "claude_code_angle": "Claude Code generates the registry management scripts with retention policies and automated cleanup."
+  },
+  {
+    "id": "idea-349",
+    "title": "Automated Health Check Endpoint Generator",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Generates standardized health check endpoints for FastAPI apps covering DB, Redis, external services, and disk.",
+    "claude_code_angle": "Claude Code reads the app dependencies and generates comprehensive health check routes with proper status codes."
+  },
+  {
+    "id": "idea-350",
+    "title": "Infrastructure Change Request Template System",
+    "category": "Infrastructure & DevOps automation",
+    "description": "Standardized change request templates for infrastructure modifications with risk assessment and approval workflows.",
+    "claude_code_angle": "Claude Code generates change request templates with automated risk scoring based on change type and scope."
+  },
+  {
+    "id": "idea-351",
+    "title": "GitHub Repository Activity Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Dashboard tracking commits, PRs, issues, and contributor activity across all personal and project repos.",
+    "claude_code_angle": "Claude Code builds the GitHub API integration and React dashboard with activity visualizations."
+  },
+  {
+    "id": "idea-352",
+    "title": "Personal Finance Dashboard with Bank API",
+    "category": "Data, dashboards & reporting",
+    "description": "Connects to bank APIs via Plaid and displays spending categories, savings trends, and budget tracking.",
+    "claude_code_angle": "Claude Code builds the FastAPI backend with Plaid integration and generates the React dashboard."
+  },
+  {
+    "id": "idea-353",
+    "title": "Project Time Tracker with Automatic Categorization",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks time spent on projects using Git activity, calendar events, and manual entries with weekly reports.",
+    "claude_code_angle": "Claude Code builds the tracking system that infers project time from git commits and calendar data."
+  },
+  {
+    "id": "idea-354",
+    "title": "Notion Database Analytics Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Pulls data from Notion databases and generates analytics dashboards with charts, trends, and custom metrics.",
+    "claude_code_angle": "Claude Code builds the Notion API integration and generates chart components from database properties."
+  },
+  {
+    "id": "idea-355",
+    "title": "Job Market Salary Data Aggregator",
+    "category": "Data, dashboards & reporting",
+    "description": "Scrapes and aggregates salary data for Support Engineer and DevOps roles in SE Michigan and remote positions.",
+    "claude_code_angle": "Claude Code builds the data collection pipeline and generates salary range visualizations by role and location."
+  },
+  {
+    "id": "idea-356",
+    "title": "Discord Server Growth Analytics",
+    "category": "Data, dashboards & reporting",
+    "description": "Detailed growth analytics for Discord servers with cohort analysis, retention curves, and channel engagement heatmaps.",
+    "claude_code_angle": "Claude Code builds the analytics pipeline from Discord API data with statistical analysis and visualizations."
+  },
+  {
+    "id": "idea-357",
+    "title": "Content ROI Calculator Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Calculates return on investment for content creation by tracking time invested vs engagement, subscribers, and revenue.",
+    "claude_code_angle": "Claude Code builds the ROI model with content production time tracking and engagement metric correlation."
+  },
+  {
+    "id": "idea-358",
+    "title": "API Uptime and Latency Monitor Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Monitors API endpoints for uptime and latency with historical charts and SLA compliance reporting.",
+    "claude_code_angle": "Claude Code generates the monitoring agent, data storage schema, and Grafana dashboard configuration."
+  },
+  {
+    "id": "idea-359",
+    "title": "Automated Weekly Report from Multiple Data Sources",
+    "category": "Data, dashboards & reporting",
+    "description": "Pulls data from GitHub, Notion, email, and calendar to generate a comprehensive weekly activity report.",
+    "claude_code_angle": "Claude Code builds the multi-source aggregation and generates a narrative weekly summary with highlights."
+  },
+  {
+    "id": "idea-360",
+    "title": "Tech Industry Job Posting Trend Analyzer",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks trends in job postings: required skills, salary ranges, remote vs on-site, and emerging role types.",
+    "claude_code_angle": "Claude Code scrapes job boards, extracts structured data, and generates trend reports with visualizations."
+  },
+  {
+    "id": "idea-361",
+    "title": "Personal Productivity Metrics Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks daily productivity metrics: code commits, words written, tasks completed, and focus time blocks.",
+    "claude_code_angle": "Claude Code builds the data collection agents and generates a personal productivity dashboard."
+  },
+  {
+    "id": "idea-362",
+    "title": "Substack Subscriber Cohort Analyzer",
+    "category": "Data, dashboards & reporting",
+    "description": "Analyzes Substack subscriber cohorts by join date, engagement, and content preferences with retention curves.",
+    "claude_code_angle": "Claude Code builds the cohort analysis pipeline and generates actionable retention insights."
+  },
+  {
+    "id": "idea-363",
+    "title": "Cloud Cost Dashboard with Forecasting",
+    "category": "Data, dashboards & reporting",
+    "description": "Real-time cloud spending dashboard with cost attribution, trend analysis, and budget forecasting.",
+    "claude_code_angle": "Claude Code builds the cost data pipeline and generates forecasting models with budget alert thresholds."
+  },
+  {
+    "id": "idea-364",
+    "title": "GitHub Contribution Streak Tracker",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks and visualizes GitHub contribution streaks with achievements, goals, and calendar heatmap.",
+    "claude_code_angle": "Claude Code builds the tracking system with GitHub API and generates motivational streak visualizations."
+  },
+  {
+    "id": "idea-365",
+    "title": "Technical Skill Radar Chart Generator",
+    "category": "Data, dashboards & reporting",
+    "description": "Generates radar charts of technical skills based on project history, certifications, and self-assessment.",
+    "claude_code_angle": "Claude Code analyzes project repos and generates accurate skill radar charts for portfolio or resume use."
+  },
+  {
+    "id": "idea-366",
+    "title": "Competitor Product Feature Matrix Builder",
+    "category": "Data, dashboards & reporting",
+    "description": "Builds feature comparison matrices for products in a category with scoring and positioning analysis.",
+    "claude_code_angle": "Claude Code researches competitor features and generates structured comparison tables with insights."
+  },
+  {
+    "id": "idea-367",
+    "title": "Email Newsletter Performance Tracker",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks open rates, click rates, and growth metrics for email newsletters with A/B test result tracking.",
+    "claude_code_angle": "Claude Code builds the tracking dashboard and generates statistical analysis of email performance."
+  },
+  {
+    "id": "idea-368",
+    "title": "Project Burndown Chart Generator",
+    "category": "Data, dashboards & reporting",
+    "description": "Generates burndown charts from GitHub issues or Notion tasks showing project progress against deadlines.",
+    "claude_code_angle": "Claude Code pulls task data from project management tools and generates accurate burndown visualizations."
+  },
+  {
+    "id": "idea-369",
+    "title": "Social Media Cross-Platform Analytics",
+    "category": "Data, dashboards & reporting",
+    "description": "Unified analytics across Twitter, LinkedIn, and Instagram showing engagement, reach, and best-performing content.",
+    "claude_code_angle": "Claude Code builds API integrations for each platform and generates cross-platform comparison dashboards."
+  },
+  {
+    "id": "idea-370",
+    "title": "Database Query Performance Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Monitors PostgreSQL query performance with slow query identification, index recommendations, and trend tracking.",
+    "claude_code_angle": "Claude Code generates the monitoring queries, collects pg_stat_statements data, and builds the dashboard."
+  },
+  {
+    "id": "idea-371",
+    "title": "OKR Progress Dashboard with Auto-Scoring",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks OKR progress with automated key result scoring from connected data sources and visual progress indicators.",
+    "claude_code_angle": "Claude Code builds the OKR tracking system with data connectors for automatic progress measurement."
+  },
+  {
+    "id": "idea-372",
+    "title": "Customer Support Metrics Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Real-time dashboard showing ticket volume, response times, CSAT scores, and agent workload distribution.",
+    "claude_code_angle": "Claude Code builds the metrics aggregation from ticketing APIs and generates the real-time dashboard."
+  },
+  {
+    "id": "idea-373",
+    "title": "Code Quality Metrics Over Time Tracker",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks code quality metrics (complexity, duplication, test coverage) over time with trend charts per module.",
+    "claude_code_angle": "Claude Code generates the quality measurement scripts and builds the historical trend dashboard."
+  },
+  {
+    "id": "idea-374",
+    "title": "Docker Container Resource Usage Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Monitors Docker container CPU, memory, and disk usage with per-container trends and alert thresholds.",
+    "claude_code_angle": "Claude Code generates the monitoring stack with cAdvisor integration and Grafana dashboard configs."
+  },
+  {
+    "id": "idea-375",
+    "title": "Learning Progress Tracker Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks progress through online courses, books, and tutorials with completion rates and time invested.",
+    "claude_code_angle": "Claude Code builds the Notion-integrated tracking system with progress visualizations and study streaks."
+  },
+  {
+    "id": "idea-376",
+    "title": "Git Statistics Report Generator",
+    "category": "Data, dashboards & reporting",
+    "description": "Generates detailed reports from git history: commit patterns, code churn, file hotspots, and contributor stats.",
+    "claude_code_angle": "Claude Code analyzes git log data and produces insightful reports with visualizations and recommendations."
+  },
+  {
+    "id": "idea-377",
+    "title": "API Usage Analytics Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks API endpoint usage patterns, popular endpoints, error rates, and consumer behavior analytics.",
+    "claude_code_angle": "Claude Code generates the request logging middleware, analytics queries, and visualization dashboard."
+  },
+  {
+    "id": "idea-378",
+    "title": "Habit Tracker with Data Visualization",
+    "category": "Data, dashboards & reporting",
+    "description": "Daily habit tracking app with streak visualization, correlation analysis between habits and outcomes.",
+    "claude_code_angle": "Claude Code builds the tracking app with habit correlation analysis and motivational visualizations."
+  },
+  {
+    "id": "idea-379",
+    "title": "Open Source Project Health Scorer",
+    "category": "Data, dashboards & reporting",
+    "description": "Scores open source projects on health metrics: activity, community, documentation, and maintenance quality.",
+    "claude_code_angle": "Claude Code evaluates GitHub repos on multiple dimensions and produces a quantified health report."
+  },
+  {
+    "id": "idea-380",
+    "title": "Twitch Stream Analytics Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Dashboard for drinkThatOJ Twitch analytics: viewer counts, chat engagement, peak times, and growth trends.",
+    "claude_code_angle": "Claude Code integrates the Twitch API and generates a comprehensive streamer analytics dashboard."
+  },
+  {
+    "id": "idea-381",
+    "title": "Error Budget Tracker for SRE",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks SLO compliance and error budget burn rate with visual indicators and policy violation alerts.",
+    "claude_code_angle": "Claude Code implements the error budget calculation, burn rate analysis, and dashboard generation."
+  },
+  {
+    "id": "idea-382",
+    "title": "Reading List Progress Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks books and articles read with notes, ratings, and reading pace analytics from a Notion reading database.",
+    "claude_code_angle": "Claude Code builds the Notion integration and generates reading analytics with recommendation engine."
+  },
+  {
+    "id": "idea-383",
+    "title": "Dependency Update Impact Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks which dependencies have pending updates, their breaking change risk, and security advisory status.",
+    "claude_code_angle": "Claude Code monitors package registries and generates a prioritized update dashboard with risk scoring."
+  },
+  {
+    "id": "idea-384",
+    "title": "Meeting Time Waste Calculator",
+    "category": "Data, dashboards & reporting",
+    "description": "Analyzes calendar data to calculate time spent in meetings with cost estimation and optimization suggestions.",
+    "claude_code_angle": "Claude Code reads calendar APIs and generates meeting efficiency reports with actionable reduction strategies."
+  },
+  {
+    "id": "idea-385",
+    "title": "CI/CD Pipeline Performance Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks CI/CD pipeline execution times, failure rates, and bottlenecks with improvement recommendations.",
+    "claude_code_angle": "Claude Code collects GitHub Actions metrics and generates performance dashboards with optimization tips."
+  },
+  {
+    "id": "idea-386",
+    "title": "Content Publication Calendar Heatmap",
+    "category": "Data, dashboards & reporting",
+    "description": "Visual heatmap of content publication frequency across all platforms showing consistency and gaps.",
+    "claude_code_angle": "Claude Code aggregates publication dates from all platforms and generates a GitHub-style contribution heatmap."
+  },
+  {
+    "id": "idea-387",
+    "title": "Customer Feedback Sentiment Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Real-time sentiment dashboard from customer feedback channels with trend detection and topic clustering.",
+    "claude_code_angle": "Claude Code builds the sentiment analysis pipeline and generates the interactive dashboard with drill-down."
+  },
+  {
+    "id": "idea-388",
+    "title": "Infrastructure Dependency Map",
+    "category": "Data, dashboards & reporting",
+    "description": "Interactive visualization of all infrastructure dependencies showing service connections and failure impact zones.",
+    "claude_code_angle": "Claude Code reads infrastructure configs and generates an interactive D3.js dependency visualization."
+  },
+  {
+    "id": "idea-389",
+    "title": "SEO Performance Tracker",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks keyword rankings, organic traffic, and backlinks for drinkYourOJ content with trend analysis.",
+    "claude_code_angle": "Claude Code builds the SEO data collection pipeline and generates performance dashboards."
+  },
+  {
+    "id": "idea-390",
+    "title": "Podcast Analytics Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks podcast download numbers, listener demographics, and episode performance with growth projections.",
+    "claude_code_angle": "Claude Code integrates podcast hosting APIs and generates analytics dashboards with audience insights."
+  },
+  {
+    "id": "idea-391",
+    "title": "Revenue and Income Tracking Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks income from multiple sources (freelance, content, products) with tax estimation and financial projections.",
+    "claude_code_angle": "Claude Code builds the multi-source income tracker with tax calculations and financial visualizations."
+  },
+  {
+    "id": "idea-392",
+    "title": "Website Performance Monitoring Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Monitors Core Web Vitals, page load times, and Lighthouse scores across all owned websites.",
+    "claude_code_angle": "Claude Code generates the monitoring scripts and builds a dashboard tracking performance over time."
+  },
+  {
+    "id": "idea-393",
+    "title": "Job Application Pipeline Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Kanban-style dashboard tracking job applications through stages with response rate analytics.",
+    "claude_code_angle": "Claude Code builds the tracking app with pipeline visualization and application outcome analytics."
+  },
+  {
+    "id": "idea-394",
+    "title": "Community Health Metrics Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Aggregates health metrics across all community platforms: Discord, Substack, GitHub with combined health score.",
+    "claude_code_angle": "Claude Code builds the multi-platform data aggregation and generates a unified community health dashboard."
+  },
+  {
+    "id": "idea-395",
+    "title": "A/B Test Results Analyzer",
+    "category": "Data, dashboards & reporting",
+    "description": "Statistical analysis tool for A/B test results with confidence intervals, sample size calculators, and reports.",
+    "claude_code_angle": "Claude Code implements the statistical tests and generates clear, actionable result reports."
+  },
+  {
+    "id": "idea-396",
+    "title": "Tech Stack Popularity Tracker",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks popularity trends of tech stack components using GitHub stars, npm downloads, and job posting frequency.",
+    "claude_code_angle": "Claude Code collects data from multiple sources and generates trend comparison visualizations."
+  },
+  {
+    "id": "idea-397",
+    "title": "Sprint Velocity Tracker",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks sprint velocity over time with predictive capacity planning and team performance insights.",
+    "claude_code_angle": "Claude Code builds the velocity calculation engine and generates predictive planning visualizations."
+  },
+  {
+    "id": "idea-398",
+    "title": "Email Response Time Analyzer",
+    "category": "Data, dashboards & reporting",
+    "description": "Analyzes email response time patterns to identify bottlenecks and suggest inbox management improvements.",
+    "claude_code_angle": "Claude Code processes email metadata and generates response time analytics with improvement recommendations."
+  },
+  {
+    "id": "idea-399",
+    "title": "Network Latency World Map Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Visualizes network latency to services from different global locations on an interactive world map.",
+    "claude_code_angle": "Claude Code generates the latency measurement scripts and builds the interactive map visualization."
+  },
+  {
+    "id": "idea-400",
+    "title": "Technical Debt Dashboard",
+    "category": "Data, dashboards & reporting",
+    "description": "Tracks technical debt items across projects with severity scoring, estimated fix time, and prioritized backlog.",
+    "claude_code_angle": "Claude Code scans codebases for debt indicators and generates a prioritized remediation dashboard."
+  },
+  {
+    "id": "idea-401",
+    "title": "AI Video Clip Selector for ClipForge",
+    "category": "Creative & multimedia",
+    "description": "Enhances ClipForge with AI-powered highlight detection that identifies the most engaging moments in long-form video.",
+    "claude_code_angle": "Claude Code analyzes Whisper transcripts for emotional peaks, laughs, and key moments to auto-select clips."
+  },
+  {
+    "id": "idea-402",
+    "title": "Automated Podcast Intro/Outro Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates podcast intro and outro scripts with music cue suggestions and sponsor read integration points.",
+    "claude_code_angle": "Claude Code writes broadcast-quality scripts with timing marks and tone-appropriate language."
+  },
+  {
+    "id": "idea-403",
+    "title": "FFmpeg Command Builder CLI",
+    "category": "Creative & multimedia",
+    "description": "Natural language to FFmpeg command translator that generates complex video/audio processing pipelines.",
+    "claude_code_angle": "Claude Code understands FFmpeg's filter graph syntax and generates correct, optimized command chains."
+  },
+  {
+    "id": "idea-404",
+    "title": "Twitch Clip to TikTok Pipeline",
+    "category": "Creative & multimedia",
+    "description": "Automated pipeline that takes Twitch clips, adds captions, crops to vertical, and prepares for TikTok upload.",
+    "claude_code_angle": "Claude Code generates the FFmpeg processing pipeline with Whisper captioning and vertical crop logic."
+  },
+  {
+    "id": "idea-405",
+    "title": "AI Thumbnail Generator for YouTube",
+    "category": "Creative & multimedia",
+    "description": "Generates YouTube thumbnail concepts with text overlay, face placement, and click-optimized design principles.",
+    "claude_code_angle": "Claude Code generates thumbnail specifications with text, layout, and color schemes using image generation prompts."
+  },
+  {
+    "id": "idea-406",
+    "title": "Audio Transcription and Cleanup Pipeline",
+    "category": "Creative & multimedia",
+    "description": "Whisper-based transcription with post-processing: filler word removal, speaker diarization, and paragraph formatting.",
+    "claude_code_angle": "Claude Code builds the pipeline and cleans up Whisper output into publication-ready transcripts."
+  },
+  {
+    "id": "idea-407",
+    "title": "Video Chapter Marker Generator",
+    "category": "Creative & multimedia",
+    "description": "Analyzes video transcripts and generates YouTube chapter markers with descriptive titles at topic transitions.",
+    "claude_code_angle": "Claude Code identifies topic shifts in transcripts and generates chapter timestamps with engaging titles."
+  },
+  {
+    "id": "idea-408",
+    "title": "Automated Code Walkthrough Video Script",
+    "category": "Creative & multimedia",
+    "description": "Generates video scripts for code walkthroughs with screen recording cues, narration, and highlight annotations.",
+    "claude_code_angle": "Claude Code reads the actual code and produces a teaching script with file navigation and explanation order."
+  },
+  {
+    "id": "idea-409",
+    "title": "Podcast Episode Cross-Promotion Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates promotional clips, social posts, and audiogram specs for podcast episode marketing.",
+    "claude_code_angle": "Claude Code selects the most shareable quotes from transcripts and generates promotion materials for each platform."
+  },
+  {
+    "id": "idea-410",
+    "title": "Animated Code Demo Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates animated code demos using tools like Motion Canvas or Manim from code snippets with narration timing.",
+    "claude_code_angle": "Claude Code produces the animation scripts with step-by-step code reveals timed to narration."
+  },
+  {
+    "id": "idea-411",
+    "title": "AI Music Bed Selector for Videos",
+    "category": "Creative & multimedia",
+    "description": "Recommends royalty-free music tracks from libraries that match the mood and pacing of video content.",
+    "claude_code_angle": "Claude Code analyzes video transcript tone and recommends music with BPM and mood matching."
+  },
+  {
+    "id": "idea-412",
+    "title": "Batch Image Resizer and Optimizer for Web",
+    "category": "Creative & multimedia",
+    "description": "CLI tool that batch processes images for web: resizing, WebP conversion, lazy-load placeholder generation.",
+    "claude_code_angle": "Claude Code generates the image processing pipeline with Sharp.js and responsive image set generation."
+  },
+  {
+    "id": "idea-413",
+    "title": "Automated Subtitles and Captions Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates SRT/VTT subtitle files from video audio using Whisper with word-level timing and styling.",
+    "claude_code_angle": "Claude Code builds the caption pipeline with Whisper integration, timing correction, and style formatting."
+  },
+  {
+    "id": "idea-414",
+    "title": "Video B-Roll Suggestion Engine",
+    "category": "Creative & multimedia",
+    "description": "Reads a video script and suggests stock footage, screen recordings, or graphics for each section.",
+    "claude_code_angle": "Claude Code analyzes script content and generates specific B-roll suggestions with timing and source recommendations."
+  },
+  {
+    "id": "idea-415",
+    "title": "OBS Scene Switcher Automation",
+    "category": "Creative & multimedia",
+    "description": "Automates OBS scene switching based on triggers: chat commands, game events, or timer-based transitions.",
+    "claude_code_angle": "Claude Code generates the OBS WebSocket automation scripts with trigger configuration and scene logic."
+  },
+  {
+    "id": "idea-416",
+    "title": "Audio Noise Reduction Pipeline",
+    "category": "Creative & multimedia",
+    "description": "Automated audio cleanup pipeline removing background noise, normalizing volume, and enhancing voice clarity.",
+    "claude_code_angle": "Claude Code generates the FFmpeg and Sox processing chain with optimal settings for voice content."
+  },
+  {
+    "id": "idea-417",
+    "title": "Social Media Video Aspect Ratio Converter",
+    "category": "Creative & multimedia",
+    "description": "Batch converts videos between aspect ratios (16:9, 9:16, 1:1) with smart cropping and padding options.",
+    "claude_code_angle": "Claude Code generates the FFmpeg scripts with face-detection-aware cropping for optimal framing."
+  },
+  {
+    "id": "idea-418",
+    "title": "Automated Timelapse Generator for Coding Sessions",
+    "category": "Creative & multimedia",
+    "description": "Records screen during coding sessions and generates a timelapse video with captions showing what was built.",
+    "claude_code_angle": "Claude Code generates the recording automation and adds narration text overlays summarizing each phase."
+  },
+  {
+    "id": "idea-419",
+    "title": "SVG Icon Generator from Descriptions",
+    "category": "Creative & multimedia",
+    "description": "Generates custom SVG icons from text descriptions for use in web projects and documentation.",
+    "claude_code_angle": "Claude Code generates clean SVG code with proper viewBox, paths, and accessibility attributes."
+  },
+  {
+    "id": "idea-420",
+    "title": "Presentation Slide Design System",
+    "category": "Creative & multimedia",
+    "description": "Reusable slide design system with brand colors, typography, and layout templates for tech presentations.",
+    "claude_code_angle": "Claude Code generates the reveal.js or Marp theme with brand-consistent styles and reusable components."
+  },
+  {
+    "id": "idea-421",
+    "title": "Audio Podcast to Blog Post Converter",
+    "category": "Creative & multimedia",
+    "description": "Takes a podcast audio file, transcribes it, and restructures it into a well-formatted blog post.",
+    "claude_code_angle": "Claude Code transforms the conversational transcript into structured prose with headings and key takeaways."
+  },
+  {
+    "id": "idea-422",
+    "title": "Color Palette Generator from Screenshots",
+    "category": "Creative & multimedia",
+    "description": "Extracts color palettes from UI screenshots and generates CSS custom properties and design token files.",
+    "claude_code_angle": "Claude Code analyzes the image, identifies the palette, and generates design tokens in multiple formats."
+  },
+  {
+    "id": "idea-423",
+    "title": "Video Compilation Generator from Twitch Clips",
+    "category": "Creative & multimedia",
+    "description": "Automatically compiles top Twitch clips into a highlight reel with transitions and intro/outro.",
+    "claude_code_angle": "Claude Code generates the FFmpeg concat scripts with transitions and overlay graphics."
+  },
+  {
+    "id": "idea-424",
+    "title": "Branded Social Media Template Pack",
+    "category": "Creative & multimedia",
+    "description": "Generates HTML/CSS social media post templates matching drinkYourOJ brand for consistent visual identity.",
+    "claude_code_angle": "Claude Code creates the template system with brand colors, fonts, and layout variations."
+  },
+  {
+    "id": "idea-425",
+    "title": "Interactive Code Playground Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates embeddable interactive code playgrounds for blog posts with pre-loaded examples and reset capability.",
+    "claude_code_angle": "Claude Code creates the playground framework with sandboxed execution and blog-embeddable widgets."
+  },
+  {
+    "id": "idea-426",
+    "title": "Mermaid Diagram Generator from Descriptions",
+    "category": "Creative & multimedia",
+    "description": "Converts plain English descriptions of systems, flows, or architectures into Mermaid diagram code.",
+    "claude_code_angle": "Claude Code translates verbal descriptions into accurate Mermaid syntax for flowcharts, sequence, and class diagrams."
+  },
+  {
+    "id": "idea-427",
+    "title": "Automated GIF Creator from Screen Recordings",
+    "category": "Creative & multimedia",
+    "description": "Converts screen recording clips into optimized GIFs for documentation, README files, and bug reports.",
+    "claude_code_angle": "Claude Code generates the FFmpeg pipeline with palette optimization and size reduction for web-ready GIFs."
+  },
+  {
+    "id": "idea-428",
+    "title": "Generative Art with Code Project",
+    "category": "Creative & multimedia",
+    "description": "Creative coding project generating algorithmic art with p5.js or Processing, publishable as NFTs or prints.",
+    "claude_code_angle": "Claude Code generates the generative art algorithms with parameterized variations and export capabilities."
+  },
+  {
+    "id": "idea-429",
+    "title": "Voice-Over Script Formatter",
+    "category": "Creative & multimedia",
+    "description": "Formats scripts for voice-over recording with pronunciation guides, timing marks, and breath points.",
+    "claude_code_angle": "Claude Code analyzes script pacing and adds professional voice-over formatting with read-time estimates."
+  },
+  {
+    "id": "idea-430",
+    "title": "CSS Animation Library Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates custom CSS animation libraries for web projects based on described motion effects and timing.",
+    "claude_code_angle": "Claude Code creates performant CSS animations with easing curves and composable animation classes."
+  },
+  {
+    "id": "idea-431",
+    "title": "Terminal Recording and Playback Tool",
+    "category": "Creative & multimedia",
+    "description": "Records terminal sessions and replays them as web-embeddable animations for tutorials and documentation.",
+    "claude_code_angle": "Claude Code generates the recording wrapper and web player with speed controls and copy-paste support."
+  },
+  {
+    "id": "idea-432",
+    "title": "Photo Gallery Static Site Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates a static photo gallery site with lazy loading, EXIF data display, and responsive grid layouts.",
+    "claude_code_angle": "Claude Code builds the Astro-based gallery with image optimization pipeline and filter/sort capabilities."
+  },
+  {
+    "id": "idea-433",
+    "title": "Whiteboard to Structured Diagram Converter",
+    "category": "Creative & multimedia",
+    "description": "Photographs a whiteboard sketch and converts it into a clean digital diagram in Mermaid or Draw.io format.",
+    "claude_code_angle": "Claude Code interprets the whiteboard image and generates structured diagram code from the visual layout."
+  },
+  {
+    "id": "idea-434",
+    "title": "Video Intro Template Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates branded video intro templates with motion graphics specifications for After Effects or DaVinci Resolve.",
+    "claude_code_angle": "Claude Code creates the motion design specifications and generates script files for video editing software."
+  },
+  {
+    "id": "idea-435",
+    "title": "ASCII Art Generator for Terminal UIs",
+    "category": "Creative & multimedia",
+    "description": "Generates ASCII art banners, borders, and decorations for CLI tools and terminal-based dashboards.",
+    "claude_code_angle": "Claude Code creates ASCII art that renders correctly in various terminal widths and character sets."
+  },
+  {
+    "id": "idea-436",
+    "title": "Interactive Tutorial Builder",
+    "category": "Creative & multimedia",
+    "description": "Generates interactive step-by-step tutorials with code sandboxes, quizzes, and progress tracking for web delivery.",
+    "claude_code_angle": "Claude Code creates the tutorial content, interactive elements, and progress system as a React application."
+  },
+  {
+    "id": "idea-437",
+    "title": "Dataviz Component Library",
+    "category": "Creative & multimedia",
+    "description": "Library of reusable React data visualization components with D3.js: charts, graphs, and interactive plots.",
+    "claude_code_angle": "Claude Code generates the component library with TypeScript types, Storybook stories, and usage documentation."
+  },
+  {
+    "id": "idea-438",
+    "title": "Audio Waveform Visualization Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates visual audio waveforms from audio files for embedding in blog posts and social media.",
+    "claude_code_angle": "Claude Code builds the audio processing and SVG waveform generation with brand-colored styling."
+  },
+  {
+    "id": "idea-439",
+    "title": "Responsive Email Template Builder",
+    "category": "Creative & multimedia",
+    "description": "Generates responsive HTML email templates that render correctly across all major email clients.",
+    "claude_code_angle": "Claude Code creates email-client-compatible HTML with inline styles and table-based layouts."
+  },
+  {
+    "id": "idea-440",
+    "title": "Code Screenshot Beautifier",
+    "category": "Creative & multimedia",
+    "description": "Generates beautiful code screenshots with syntax highlighting, custom backgrounds, and watermarks for social sharing.",
+    "claude_code_angle": "Claude Code creates the screenshot generation tool with theme support and brand-consistent styling."
+  },
+  {
+    "id": "idea-441",
+    "title": "Automated Demo Video Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates product demo videos by scripting browser interactions with narration and callout overlays.",
+    "claude_code_angle": "Claude Code generates Playwright scripts for the interactions and overlay specifications for the narration."
+  },
+  {
+    "id": "idea-442",
+    "title": "Font Pairing Recommendation Tool",
+    "category": "Creative & multimedia",
+    "description": "Recommends font pairings for web projects based on brand personality and content type with CSS output.",
+    "claude_code_angle": "Claude Code selects harmonious font pairs and generates the CSS with proper fallback stacks and loading."
+  },
+  {
+    "id": "idea-443",
+    "title": "Slide Deck from Blog Post Generator",
+    "category": "Creative & multimedia",
+    "description": "Converts a blog post into a conference-ready slide deck with speaker notes and visual suggestions.",
+    "claude_code_angle": "Claude Code restructures blog content into slide format with visual hierarchy and speaker guidance."
+  },
+  {
+    "id": "idea-444",
+    "title": "Creative Coding Daily Challenge Generator",
+    "category": "Creative & multimedia",
+    "description": "Generates daily creative coding challenges with starter code, difficulty levels, and community sharing integration.",
+    "claude_code_angle": "Claude Code creates unique challenges with boilerplate code and evaluation criteria."
+  },
+  {
+    "id": "idea-445",
+    "title": "3D Model Viewer for Documentation",
+    "category": "Creative & multimedia",
+    "description": "Embeddable 3D model viewer for technical documentation showing infrastructure, network, or system architecture.",
+    "claude_code_angle": "Claude Code generates Three.js-based 3D architecture visualizations from infrastructure descriptions."
+  },
+  {
+    "id": "idea-446",
+    "title": "Newsletter Design Template System",
+    "category": "Creative & multimedia",
+    "description": "Design system for email newsletters with modular sections, brand colors, and responsive layouts.",
+    "claude_code_angle": "Claude Code generates the modular email HTML template system with section components and theme variables."
+  },
+  {
+    "id": "idea-447",
+    "title": "Video Transcript to Animated Infographic",
+    "category": "Creative & multimedia",
+    "description": "Extracts key statistics and quotes from video transcripts and generates animated infographic specifications.",
+    "claude_code_angle": "Claude Code identifies data points in transcripts and generates infographic specs with data visualization."
+  },
+  {
+    "id": "idea-448",
+    "title": "Custom Emoji Pack Generator for Discord",
+    "category": "Creative & multimedia",
+    "description": "Generates custom emoji concepts and prompts for a branded Discord emoji pack for the drinkYourOJ community.",
+    "claude_code_angle": "Claude Code creates emoji concepts with generation prompts that maintain visual consistency across the pack."
+  },
+  {
+    "id": "idea-449",
+    "title": "Interactive Architecture Decision Explorer",
+    "category": "Creative & multimedia",
+    "description": "Web-based interactive tool for exploring architecture decisions with expandable nodes and trade-off visualizations.",
+    "claude_code_angle": "Claude Code generates the React visualization app with decision tree navigation and trade-off comparisons."
+  },
+  {
+    "id": "idea-450",
+    "title": "Synthwave-Themed Terminal Dashboard",
+    "category": "Creative & multimedia",
+    "description": "Terminal-based system dashboard with synthwave aesthetic displaying system metrics, git status, and task list.",
+    "claude_code_angle": "Claude Code generates the ncurses/Rich-based terminal UI with real-time data feeds and retro styling."
+  },
+  {
+    "id": "idea-451",
+    "title": "AI-Powered Rubber Duck Debugger",
+    "category": "Wild cards",
+    "description": "Claude Code-powered rubber duck that asks probing questions when you describe a bug, guiding you to the solution.",
+    "claude_code_angle": "Claude Code acts as an intelligent rubber duck, asking Socratic questions based on the codebase context."
+  },
+  {
+    "id": "idea-452",
+    "title": "Home Lab Inventory and Documentation System",
+    "category": "Wild cards",
+    "description": "Tracks home lab hardware, network topology, running services, and generates documentation for the setup.",
+    "claude_code_angle": "Claude Code generates the inventory database, network diagrams, and service documentation from scan data."
+  },
+  {
+    "id": "idea-453",
+    "title": "Personal API for Life Metrics",
+    "category": "Wild cards",
+    "description": "API that aggregates personal metrics: steps, sleep, screen time, productivity, and mood into a unified endpoint.",
+    "claude_code_angle": "Claude Code builds the FastAPI aggregation service with multiple health/productivity data source integrations."
+  },
+  {
+    "id": "idea-454",
+    "title": "Startup Name Generator and Domain Checker",
+    "category": "Wild cards",
+    "description": "Generates creative project and startup names based on keywords, then checks domain and social handle availability.",
+    "claude_code_angle": "Claude Code generates creative names and builds the availability checking pipeline across registrars and platforms."
+  },
+  {
+    "id": "idea-455",
+    "title": "Recipe Scaling and Meal Planning App",
+    "category": "Wild cards",
+    "description": "Web app that scales recipes by servings, generates shopping lists, and plans weekly meals with nutrition tracking.",
+    "claude_code_angle": "Claude Code builds the recipe parsing engine, scaling logic, and meal planning UI with nutritional calculations."
+  },
+  {
+    "id": "idea-456",
+    "title": "Local Event Finder for SE Michigan Tech Scene",
+    "category": "Wild cards",
+    "description": "Aggregates tech meetups, hackathons, and networking events in SE Michigan from Meetup, Eventbrite, and local sources.",
+    "claude_code_angle": "Claude Code builds the event scraping pipeline, deduplication logic, and notification system."
+  },
+  {
+    "id": "idea-457",
+    "title": "AI Dungeon Master for Discord",
+    "category": "Wild cards",
+    "description": "Text-based RPG game master bot for Discord that runs D&D-style adventures with persistent character state.",
+    "claude_code_angle": "Claude Code generates the game engine with narrative generation, character management, and dice mechanics."
+  },
+  {
+    "id": "idea-458",
+    "title": "Daily Standup Bot for Solo Developers",
+    "category": "Wild cards",
+    "description": "Bot that prompts daily standup questions, tracks answers over time, and generates weekly progress reports.",
+    "claude_code_angle": "Claude Code builds the standup bot with Notion integration and automated weekly summary generation."
+  },
+  {
+    "id": "idea-459",
+    "title": "Personal Weather Dashboard with Activity Suggestions",
+    "category": "Wild cards",
+    "description": "Local weather dashboard for SE Michigan with outdoor activity suggestions and optimal work-from-home indicators.",
+    "claude_code_angle": "Claude Code integrates weather APIs and generates the dashboard with context-aware activity recommendations."
+  },
+  {
+    "id": "idea-460",
+    "title": "AI Pair Programming Session Recorder",
+    "category": "Wild cards",
+    "description": "Records pair programming sessions with Claude Code, documenting decisions, alternatives considered, and learnings.",
+    "claude_code_angle": "Claude Code generates session summaries from interaction logs with architectural decisions captured."
+  },
+  {
+    "id": "idea-461",
+    "title": "Keyboard Shortcut Trainer App",
+    "category": "Wild cards",
+    "description": "Interactive app that teaches keyboard shortcuts for VS Code, terminal, and other tools through spaced repetition.",
+    "claude_code_angle": "Claude Code generates the shortcut database, quiz engine, and spaced repetition algorithm."
+  },
+  {
+    "id": "idea-462",
+    "title": "Coffee Shop Work Spot Finder",
+    "category": "Wild cards",
+    "description": "Database of coffee shops in SE Michigan rated by WiFi speed, noise level, outlets, and work-friendliness.",
+    "claude_code_angle": "Claude Code builds the review submission system, rating aggregation, and map-based search interface."
+  },
+  {
+    "id": "idea-463",
+    "title": "Parking Lot Ideas Vault",
+    "category": "Wild cards",
+    "description": "Quick-capture system for project ideas with auto-tagging, duplicate detection, and periodic review reminders.",
+    "claude_code_angle": "Claude Code builds the capture interface with semantic deduplication and smart categorization."
+  },
+  {
+    "id": "idea-464",
+    "title": "Tech Salary Negotiation Prep Tool",
+    "category": "Wild cards",
+    "description": "Generates salary negotiation scripts, counter-offer strategies, and market data summaries for job offers.",
+    "claude_code_angle": "Claude Code produces personalized negotiation scripts with data-backed arguments and practice scenarios."
+  },
+  {
+    "id": "idea-465",
+    "title": "Dream Home Lab Configurator",
+    "category": "Wild cards",
+    "description": "Interactive tool to plan and price a home lab setup with servers, networking, and storage recommendations.",
+    "claude_code_angle": "Claude Code generates hardware recommendations, network diagrams, and cost estimates based on use case."
+  },
+  {
+    "id": "idea-466",
+    "title": "AI-Powered Typo and Grammar Fix Git Hook",
+    "category": "Wild cards",
+    "description": "Pre-commit hook that catches typos and grammar issues in code comments, commit messages, and documentation.",
+    "claude_code_angle": "Claude Code checks natural language in code artifacts and suggests fixes while respecting technical terms."
+  },
+  {
+    "id": "idea-467",
+    "title": "Personal Carbon Footprint Calculator for Tech Workers",
+    "category": "Wild cards",
+    "description": "Calculates the carbon footprint of your tech stack: cloud compute, devices, commute, and suggests reductions.",
+    "claude_code_angle": "Claude Code builds the calculator with cloud provider carbon data integration and reduction recommendations."
+  },
+  {
+    "id": "idea-468",
+    "title": "Michigan Tech Meetup Organizer Toolkit",
+    "category": "Wild cards",
+    "description": "Templates and automation for organizing tech meetups: venue outreach, speaker management, and attendee communication.",
+    "claude_code_angle": "Claude Code generates the organizer toolkit with email templates, checklists, and scheduling automation."
+  },
+  {
+    "id": "idea-469",
+    "title": "Developer Burnout Detection Journal",
+    "category": "Wild cards",
+    "description": "Daily journaling app that tracks energy, motivation, and stress with early warning indicators for burnout.",
+    "claude_code_angle": "Claude Code builds the journaling app with sentiment analysis and pattern detection for burnout signals."
+  },
+  {
+    "id": "idea-470",
+    "title": "AI Writing Partner for Fiction",
+    "category": "Wild cards",
+    "description": "Interactive writing tool that assists with fiction writing: plot development, character consistency, and pacing.",
+    "claude_code_angle": "Claude Code generates the writing assistant with context tracking for characters, plot threads, and world-building."
+  },
+  {
+    "id": "idea-471",
+    "title": "Tech Stack Decision Matrix Tool",
+    "category": "Wild cards",
+    "description": "Interactive decision matrix for choosing between tech stacks with weighted criteria and team input aggregation.",
+    "claude_code_angle": "Claude Code generates the decision framework with pre-populated criteria for common stack decisions."
+  },
+  {
+    "id": "idea-472",
+    "title": "Automated Birthday and Anniversary Reminder Bot",
+    "category": "Wild cards",
+    "description": "Discord and Slack bot that tracks team birthdays and work anniversaries with customizable celebration messages.",
+    "claude_code_angle": "Claude Code generates the bot with date tracking, personalized messages, and multi-platform delivery."
+  },
+  {
+    "id": "idea-473",
+    "title": "Developer Excuse Generator (Humorous)",
+    "category": "Wild cards",
+    "description": "Fun web app generating creative developer excuses for missed deadlines, inspired by real sysadmin war stories.",
+    "claude_code_angle": "Claude Code generates humorous but technically plausible excuses drawing from real infrastructure failure patterns."
+  },
+  {
+    "id": "idea-474",
+    "title": "Personal DNS Sinkhole with Analytics",
+    "category": "Wild cards",
+    "description": "Pi-hole alternative with a web dashboard showing blocked domains, query patterns, and network device analytics.",
+    "claude_code_angle": "Claude Code generates the DNS server, blocklist management, and analytics dashboard."
+  },
+  {
+    "id": "idea-475",
+    "title": "Claude Code Project Template Library",
+    "category": "Wild cards",
+    "description": "Curated library of CLAUDE.md templates for different project types: web app, CLI, API, bot, and data pipeline.",
+    "claude_code_angle": "Claude Code generates optimized CLAUDE.md files based on project type with relevant context and instructions."
+  },
+  {
+    "id": "idea-476",
+    "title": "Remote Work Ergonomics Advisor",
+    "category": "Wild cards",
+    "description": "Web app that assesses your workspace setup via questionnaire and recommends ergonomic improvements with product links.",
+    "claude_code_angle": "Claude Code generates the assessment logic and personalized recommendation engine."
+  },
+  {
+    "id": "idea-477",
+    "title": "Tech Podcast Recommendation Engine",
+    "category": "Wild cards",
+    "description": "Recommends tech podcasts based on your interests, listening history, and preferred episode length and format.",
+    "claude_code_angle": "Claude Code builds the recommendation algorithm with podcast RSS parsing and preference matching."
+  },
+  {
+    "id": "idea-478",
+    "title": "GitHub Stars Portfolio Generator",
+    "category": "Wild cards",
+    "description": "Generates a curated portfolio from your GitHub starred repos, organized by category with personal notes.",
+    "claude_code_angle": "Claude Code categorizes starred repos by topic and generates an organized reference with descriptions."
+  },
+  {
+    "id": "idea-479",
+    "title": "AI-Powered Plant Care Reminder",
+    "category": "Wild cards",
+    "description": "Plant care tracking app with watering schedules, sunlight recommendations, and health monitoring from photos.",
+    "claude_code_angle": "Claude Code builds the care schedule logic and generates the plant identification and health assessment features."
+  },
+  {
+    "id": "idea-480",
+    "title": "Retro Computing Emulator Dashboard",
+    "category": "Wild cards",
+    "description": "Web-based dashboard for managing retro computing emulators with ROM library and save state management.",
+    "claude_code_angle": "Claude Code generates the web frontend for managing emulator configurations and ROM organization."
+  },
+  {
+    "id": "idea-481",
+    "title": "Developer Quotes API",
+    "category": "Wild cards",
+    "description": "Public API serving famous developer and sysadmin quotes with search, random, and category filtering.",
+    "claude_code_angle": "Claude Code generates the FastAPI service with curated quote database and full-text search."
+  },
+  {
+    "id": "idea-482",
+    "title": "AI Commit Streak Motivator",
+    "category": "Wild cards",
+    "description": "Bot that tracks your GitHub commit streak and sends encouragement, milestone celebrations, and recovery messages.",
+    "claude_code_angle": "Claude Code generates the streak tracking logic with personalized motivational message generation."
+  },
+  {
+    "id": "idea-483",
+    "title": "Tech Debt Poker Planning Tool",
+    "category": "Wild cards",
+    "description": "Online planning poker variant specifically designed for estimating and prioritizing technical debt items.",
+    "claude_code_angle": "Claude Code builds the web app with real-time voting, debt categorization, and priority scoring."
+  },
+  {
+    "id": "idea-484",
+    "title": "Dad Joke API with Tech Flavor",
+    "category": "Wild cards",
+    "description": "API serving tech-themed dad jokes, puns, and one-liners for Slack bots, Discord bots, and CLI tools.",
+    "claude_code_angle": "Claude Code generates the joke database with tech context and builds the API with joke rating system."
+  },
+  {
+    "id": "idea-485",
+    "title": "Local First Bookmarks Manager",
+    "category": "Wild cards",
+    "description": "Privacy-focused bookmark manager that stores data locally with full-text search and automated categorization.",
+    "claude_code_angle": "Claude Code builds the local-first web app with IndexedDB storage and AI-powered auto-categorization."
+  },
+  {
+    "id": "idea-486",
+    "title": "Weekend Project Idea Generator",
+    "category": "Wild cards",
+    "description": "Interactive tool that generates weekend project ideas based on available time, skill level, and learning goals.",
+    "claude_code_angle": "Claude Code generates project ideas calibrated to the specified constraints with step-by-step build plans."
+  },
+  {
+    "id": "idea-487",
+    "title": "Michigan Tech Job Board Aggregator",
+    "category": "Wild cards",
+    "description": "Aggregates tech job postings specific to Michigan and remote-friendly companies with customizable alerts.",
+    "claude_code_angle": "Claude Code builds the scraping pipeline, job matching algorithm, and notification system."
+  },
+  {
+    "id": "idea-488",
+    "title": "Developer Workspace Photo Gallery",
+    "category": "Wild cards",
+    "description": "Community-submitted developer workspace photo gallery with setup details, gear lists, and inspiration voting.",
+    "claude_code_angle": "Claude Code generates the submission system, photo gallery, and gear list extraction from descriptions."
+  },
+  {
+    "id": "idea-489",
+    "title": "AI-Powered Typing Speed Trainer for Developers",
+    "category": "Wild cards",
+    "description": "Typing speed trainer with code-specific exercises: syntax, keywords, and common patterns in Python and JavaScript.",
+    "claude_code_angle": "Claude Code generates the training exercises with real code patterns and progressive difficulty."
+  },
+  {
+    "id": "idea-490",
+    "title": "Personal Server Status Page",
+    "category": "Wild cards",
+    "description": "Self-hosted status page for personal projects and services with uptime tracking and incident history.",
+    "claude_code_angle": "Claude Code generates the status page with health check integration and incident management features."
+  },
+  {
+    "id": "idea-491",
+    "title": "Developer Fortune Cookie CLI",
+    "category": "Wild cards",
+    "description": "CLI tool that displays a random developer wisdom, tip, or motivational quote each time the terminal opens.",
+    "claude_code_angle": "Claude Code generates the fortune database with curated developer wisdom and shell integration."
+  },
+  {
+    "id": "idea-492",
+    "title": "AI Study Group Facilitator Bot",
+    "category": "Wild cards",
+    "description": "Discord bot that facilitates study groups: topic selection, resource sharing, quiz generation, and progress tracking.",
+    "claude_code_angle": "Claude Code generates the study group management bot with quiz generation and knowledge assessment."
+  },
+  {
+    "id": "idea-493",
+    "title": "Personal Data Export and Backup Orchestrator",
+    "category": "Wild cards",
+    "description": "Automated backup of personal data from cloud services: Notion, GitHub, Google Drive, and Substack.",
+    "claude_code_angle": "Claude Code generates the backup scripts for each service with scheduling and integrity verification."
+  },
+  {
+    "id": "idea-494",
+    "title": "Developer Advent Calendar Generator",
+    "category": "Wild cards",
+    "description": "Generates a 25-day developer advent calendar with daily coding challenges, tips, and mini-projects.",
+    "claude_code_angle": "Claude Code creates 25 unique daily challenges calibrated to different skill areas and difficulty levels."
+  },
+  {
+    "id": "idea-495",
+    "title": "AI Conference Networking Prep Tool",
+    "category": "Wild cards",
+    "description": "Researches conference speakers and attendees to generate conversation starters and networking strategies.",
+    "claude_code_angle": "Claude Code researches attendee profiles and generates personalized talking points and connection strategies."
+  },
+  {
+    "id": "idea-496",
+    "title": "Tech Community Discord Server Directory",
+    "category": "Wild cards",
+    "description": "Searchable directory of tech-focused Discord servers with activity ratings, topic tags, and invite links.",
+    "claude_code_angle": "Claude Code builds the directory site with server health monitoring and community-submitted listings."
+  },
+  {
+    "id": "idea-497",
+    "title": "Automated Thank You Note Generator",
+    "category": "Wild cards",
+    "description": "Generates personalized thank you notes for interviews, collaborations, and professional interactions.",
+    "claude_code_angle": "Claude Code writes genuine, personalized thank you messages referencing specific conversation details."
+  },
+  {
+    "id": "idea-498",
+    "title": "Developer Bingo Card Generator",
+    "category": "Wild cards",
+    "description": "Generates themed bingo cards for developer events: meeting bingo, standup bingo, conference talk bingo.",
+    "claude_code_angle": "Claude Code generates contextually funny bingo squares and builds the interactive card web app."
+  },
+  {
+    "id": "idea-499",
+    "title": "AI-Powered Decision Journal",
+    "category": "Wild cards",
+    "description": "Journal for recording and reviewing important decisions with outcome tracking and pattern identification.",
+    "claude_code_angle": "Claude Code builds the journal app with decision framework prompts and retrospective analysis."
+  },
+  {
+    "id": "idea-500",
+    "title": "The Meta Project: Claude Code Building Claude Code Projects",
+    "category": "Wild cards",
+    "description": "A Substack series and live-streamed project where Claude Code agents debate and build the top 20 projects from this very list.",
+    "claude_code_angle": "Claude Code is both the subject and the tool, creating a recursive content loop documenting its own capabilities."
+  }
+]
